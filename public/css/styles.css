@@ -296,3 +296,23 @@ button { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-colo
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+select.select option,
+select.select optgroup {
+  background-color: #131c31;
+  color: #f8fafc;
+}
+
+[data-theme="light"] select.select option,
+[data-theme="light"] select.select optgroup {
+  background-color: #ffffff;
+  color: #0f172a;
+}
