@@ -47,7 +47,7 @@ let FALLBACK_FROM = "camin1";
   checkAI();
   loadWeather();
   loadCampus();
-  loadDefaultSchedule("med2");
+  loadDefaultSchedule("med", "mon");
   addBotMessage(t().welcome, { welcome: true });
   if (state.from === "gps" || state.to === "gps") locate(); else plan();
 })();
@@ -92,6 +92,7 @@ function applyI18n() {
   if (state.plan) { renderOptions(); renderSummary(); }
   if (state.tab === "places") renderPlaces();
   if (state.tab === "data") renderInsights();
+  if (state.tab === "campus") renderCampus();
   const first = $("#chatLog .msg.bot[data-welcome]");
   if (first && state.chat.length === 0) first.innerHTML = md(L.welcome);
 }
@@ -365,7 +366,7 @@ class Toggle3D {
     c.appendChild(btn3d);
     return c;
   }
-  onRemove() {}
+  onRemove() { }
 }
 
 function initMap() {
@@ -536,7 +537,8 @@ function drawRoute(fit) {
   endMarkers.forEach((m) => m.remove()); endMarkers = [];
   const o = selectedOption();
   if (!o) { map.getSource("um-route").setData(fc([])); return; }
-  const colorFor = (s) => s.kind === "bus" ? s.color : s.kind === "rideshare" ? "#8B5CF6" : s.kind === "bike" ? "#16A34A" : s.kind === "car" ? "#EA580C" : "#A855F7";  map.getSource("um-route").setData(fc(o.segments.map((s) => ({ type: "Feature", properties: { kind: s.kind, color: colorFor(s) }, geometry: { type: "LineString", coordinates: s.coords } }))));
+  const colorFor = (s) => s.kind === "bus" ? s.color : s.kind === "rideshare" ? "#8B5CF6" : s.kind === "bike" ? "#16A34A" : s.kind === "car" ? "#EA580C" : "#A855F7";
+  map.getSource("um-route").setData(fc(o.segments.map((s) => ({ type: "Feature", properties: { kind: s.kind, color: colorFor(s) }, geometry: { type: "LineString", coordinates: s.coords } }))));
   const p = state.plan;
   for (const [pt, cls] of [[p.from, "a"], [p.to, "b"]]) {
     if (markers[pt.id] || pt.id === "gps") continue;
@@ -747,7 +749,7 @@ function locate() {
           setGps(p2);
           if (moved > 150 && (state.from === "gps" || state.to === "gps")) { fillSelects(); renderGps(); plan(); }
           else renderGps();
-        }, () => {}, { enableHighAccuracy: true, maximumAge: 15000 });
+        }, () => { }, { enableHighAccuracy: true, maximumAge: 15000 });
       }
     },
     (err) => gpsFail(err.code === 1 ? "denied" : "unavailable"),
@@ -796,23 +798,138 @@ function renderGps() {
 
 // ---------- SMART CAMPUS: ORAR (.ics), RIDESHARING & SHUTTLE BUS ----------
 const PRESET_SCHEDULES = {
-  med2: [
-    { course: "Anatomie și Embriologie (Curs)", room: "Amfiteatrul Mare • Corp Central", toId: "umfst-main", time: "08:00" },
-    { course: "Fiziologie (Lucrări Practice)", room: "Lab. Fiziologie • Etaj 2", toId: "umfst-main", time: "10:00" },
-    { course: "Semiologie Medicală (Stagiu)", room: "Spitalul Clinic Județean", toId: "spital-jud", time: "12:00" },
-  ],
-  farm3: [
-    { course: "Chimie Farmaceutică", room: "Corp Farmacie • Sala F1", toId: "umfst-main", time: "08:00" },
-    { course: "Farmacologie", room: "Corp Central • Sala 14", toId: "umfst-main", time: "11:00" },
-  ],
-  ing1: [
-    { course: "Programarea Calculatoarelor", room: "Campus Nicolae Iorga • Lab C3", toId: "umfst-iorga", time: "08:00" },
-    { course: "Matematici Speciale", room: "Campus Nicolae Iorga • Aula", toId: "umfst-iorga", time: "10:00" },
-  ],
+  med: {
+    mon: [
+      { course: "Anatomie și Embriologie (Curs)", room: "Amfiteatrul Mare • Corp Central", toId: "umfst-main", time: "08:00" },
+      { course: "Fiziologie (Lucrări Practice)", room: "Lab. Fiziologie • Etaj 2", toId: "umfst-main", time: "10:00" },
+      { course: "Semiologie Medicală (Stagiu)", room: "Spitalul Clinic Județean", toId: "spital-jud", time: "12:00" },
+    ],
+    tue: [
+      { course: "Biochimie Medicală", room: "Corp Central • Sala B4", toId: "umfst-main", time: "08:00" },
+      { course: "Histologie și Biologie Celulară", room: "Corp Central • Lab. H2", toId: "umfst-main", time: "11:00" },
+      { course: "Urgențe Medico-Chirurgicale", room: "Spitalul Clinic de Urgență (SMURD)", toId: "spital-urg", time: "14:00" },
+    ],
+    wed: [
+      { course: "Microbiologie și Virusologie", room: "Corp Central • Lab. M1", toId: "umfst-main", time: "08:00" },
+      { course: "Fiziopatologie", room: "Amfiteatrul Mic • Corp Central", toId: "umfst-main", time: "10:00" },
+    ],
+    thu: [
+      { course: "Farmacologie Clinică", room: "Corp Central • Sala 12", toId: "umfst-main", time: "08:00" },
+      { course: "Chirurgie Generală (Stagiu)", room: "Spitalul Clinic Județean", toId: "spital-jud", time: "11:00" },
+    ],
+    fri: [
+      { course: "Genetica Medicală", room: "Centrul de Cercetări • Corp Central", toId: "umfst-main", time: "09:00" },
+      { course: "Cardiologie (Stagiu Clinic)", room: "Spitalul Clinic de Urgență", toId: "spital-urg", time: "12:00" },
+    ],
+  },
+  dent: {
+    mon: [
+      { course: "Morfologia Dinților și Arcadelor", room: "Fac. Medicină Dentară • Lab 1", toId: "umfst-main", time: "08:00" },
+      { course: "Materiale Dentare", room: "Corp Central • Sala D3", toId: "umfst-main", time: "10:00" },
+    ],
+    tue: [
+      { course: "Protetică Dentară Fixă", room: "Clinica Stomatologică • Centru", toId: "centru", time: "08:00" },
+      { course: "Odontoterapie Restauratoare", room: "Corp Central • Lab D2", toId: "umfst-main", time: "12:00" },
+    ],
+    wed: [
+      { course: "Ortodonție și Ortopedie Dento-Facială", room: "Clinica Stomatologică • Centru", toId: "centru", time: "09:00" },
+      { course: "Radiologie Dentară", room: "Corp Central • Sala R1", toId: "umfst-main", time: "12:00" },
+    ],
+    thu: [
+      { course: "Chirurgie Orală și Maxilo-Facială", room: "Spitalul Clinic Județean", toId: "spital-jud", time: "08:00" },
+      { course: "Parodontologie", room: "Corp Central • Sala D4", toId: "umfst-main", time: "11:00" },
+    ],
+    fri: [
+      { course: "Endodonție Clinică", room: "Clinica Stomatologică • Centru", toId: "centru", time: "10:00" },
+    ],
+  },
+  farm: {
+    mon: [
+      { course: "Chimie Farmaceutică", room: "Corp Farmacie • Sala F1", toId: "umfst-main", time: "08:00" },
+      { course: "Farmacognozie și Fitoterapie", room: "Grădina Botanică / Corp Farmacie", toId: "umfst-main", time: "10:00" },
+    ],
+    tue: [
+      { course: "Tehnologie Farmaceutică", room: "Corp Farmacie • Lab T2", toId: "umfst-main", time: "08:00" },
+      { course: "Toxicologie", room: "Corp Central • Sala 14", toId: "umfst-main", time: "12:00" },
+    ],
+    wed: [
+      { course: "Chimie Analitică Instrumentală", room: "Corp Farmacie • Lab A1", toId: "umfst-main", time: "09:00" },
+      { course: "Farmacie Clinică", room: "Spitalul Clinic Județean", toId: "spital-jud", time: "12:00" },
+    ],
+    thu: [
+      { course: "Biofarmacie și Farmacocinetică", room: "Corp Farmacie • Sala F2", toId: "umfst-main", time: "08:00" },
+    ],
+    fri: [
+      { course: "Legislație și Management Farmaceutic", room: "Corp Central • Amfiteatrul 2", toId: "umfst-main", time: "10:00" },
+    ],
+  },
+  ing: {
+    mon: [
+      { course: "Programarea Calculatoarelor & Algoritmi", room: "Campus Nicolae Iorga • Lab C3", toId: "umfst-iorga", time: "08:00" },
+      { course: "Matematici Speciale", room: "Campus Nicolae Iorga • Aula", toId: "umfst-iorga", time: "10:00" },
+      { course: "Baze de Date Relaționale", room: "Campus Nicolae Iorga • Lab C1", toId: "umfst-iorga", time: "14:00" },
+    ],
+    tue: [
+      { course: "Sisteme de Operare (Linux)", room: "Campus Nicolae Iorga • Lab C2", toId: "umfst-iorga", time: "08:00" },
+      { course: "Rețele de Calculatoare", room: "Campus Nicolae Iorga • Sala 204", toId: "umfst-iorga", time: "10:00" },
+    ],
+    wed: [
+      { course: "Ingineria Programării (Software Engineering)", room: "Campus Nicolae Iorga • Aula", toId: "umfst-iorga", time: "10:00" },
+      { course: "Inteligență Artificială", room: "Campus Nicolae Iorga • Lab AI", toId: "umfst-iorga", time: "12:00" },
+    ],
+    thu: [
+      { course: "Electrotehnică și Electronică Aplicată", room: "Campus Nicolae Iorga • Lab E1", toId: "umfst-iorga", time: "08:00" },
+      { course: "Tehnologii Web", room: "Campus Nicolae Iorga • Lab C3", toId: "umfst-iorga", time: "12:00" },
+    ],
+    fri: [
+      { course: "Proiect Colectiv / Practică IT", room: "Campus Nicolae Iorga • Hub", toId: "umfst-iorga", time: "10:00" },
+    ],
+  },
+  lit: {
+    mon: [
+      { course: "Literatură Română Contemporană", room: "Campus Nicolae Iorga • Sala 102", toId: "umfst-iorga", time: "10:00" },
+      { course: "Istoria Ideilor Politice", room: "Campus Nicolae Iorga • Sala 105", toId: "umfst-iorga", time: "12:00" },
+    ],
+    tue: [
+      { course: "Limba Engleză Aplicată / Traductologie", room: "Campus Nicolae Iorga • Lab L1", toId: "umfst-iorga", time: "08:00" },
+      { course: "Comunicare și Relații Publice", room: "Campus Nicolae Iorga • Aula", toId: "umfst-iorga", time: "10:00" },
+    ],
+    wed: [
+      { course: "Istorie Contemporană Universală", room: "Campus Nicolae Iorga • Sala 201", toId: "umfst-iorga", time: "10:00" },
+    ],
+    thu: [
+      { course: "Jurnalism Digital și Media", room: "Campus Nicolae Iorga • Studio", toId: "umfst-iorga", time: "12:00" },
+    ],
+    fri: [
+      { course: "Seminar de Cercetare Filologică", room: "Campus Nicolae Iorga • Sala 104", toId: "umfst-iorga", time: "09:00" },
+    ],
+  },
+  econ: {
+    mon: [
+      { course: "Drept Civil • Partea Generală", room: "Campus Livezeni • Amfiteatrul L1", toId: "umfst-livezeni", time: "08:00" },
+      { course: "Microeconomie și Macroeconomie", room: "Campus Livezeni • Sala 12", toId: "umfst-livezeni", time: "10:00" },
+    ],
+    tue: [
+      { course: "Contabilitate Financiară", room: "Campus Livezeni • Lab EC1", toId: "umfst-livezeni", time: "08:00" },
+      { course: "Drept Constituțional", room: "Campus Livezeni • Amfiteatrul L2", toId: "umfst-livezeni", time: "12:00" },
+    ],
+    wed: [
+      { course: "Finanțe Publice și Corporate", room: "Campus Livezeni • Sala 08", toId: "umfst-livezeni", time: "10:00" },
+      { course: "Marketing Strategic", room: "Campus Livezeni • Sala 15", toId: "umfst-livezeni", time: "14:00" },
+    ],
+    thu: [
+      { course: "Drept Penal • Partea Specială", room: "Campus Livezeni • Amfiteatrul L1", toId: "umfst-livezeni", time: "08:00" },
+      { course: "Managementul Proiectelor Europene", room: "Campus Livezeni • Sala 10", toId: "umfst-livezeni", time: "10:00" },
+    ],
+    fri: [
+      { course: "Clinică Juridică / Proces Simulat", room: "Campus Livezeni • Sala de Judecată", toId: "umfst-livezeni", time: "10:00" },
+    ],
+  },
 };
 
-function loadDefaultSchedule(presetKey) {
-  state.schedule = PRESET_SCHEDULES[presetKey] || PRESET_SCHEDULES.med2;
+function loadDefaultSchedule(facKey = "med", dayKey = "mon") {
+  const fac = PRESET_SCHEDULES[facKey] || PRESET_SCHEDULES.med;
+  state.schedule = fac[dayKey] || fac.mon;
   renderCampus();
 }
 
@@ -828,7 +945,7 @@ function parseIcsText(text) {
     const resolved = engine.resolvePlace(loc) || engine.placeById["umfst-main"];
     events.push({ course: sum, room: loc, toId: resolved.id, time });
   }
-  return events.length ? events.slice(0, 8) : PRESET_SCHEDULES.med2;
+  return events.length ? events.slice(0, 8) : PRESET_SCHEDULES.med.mon;
 }
 
 async function loadCampus() {
@@ -848,7 +965,20 @@ function bindCampusForm() {
   if (campusBound) return;
   campusBound = true;
 
-  $("#groupPresetSel")?.addEventListener("change", (e) => loadDefaultSchedule(e.target.value));
+  const updateSchedFromSelects = () => {
+    const f = $("#groupPresetSel")?.value || "med";
+    const d = $("#dayPresetSel")?.value || "mon";
+    loadDefaultSchedule(f, d);
+  };
+  $("#groupPresetSel")?.addEventListener("change", updateSchedFromSelects);
+  $("#dayPresetSel")?.addEventListener("change", updateSchedFromSelects);
+
+  $("#resetDemoBtn")?.addEventListener("click", async () => {
+    state.campus = await fetch("data/campus_rides.json").then((x) => x.json());
+    renderCampus();
+    plan();
+  });
+
   $("#icsFileInput")?.addEventListener("change", async (e) => {
     const file = e.target.files?.[0];
     if (!file) return;

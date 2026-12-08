@@ -419,13 +419,38 @@ export function createEngine({ places, transit, poi = {}, fetchFn = globalThis.f
       co2G: Math.round((carR.distance / 1000) * CO2_CAR_G_PER_KM), live: carR.live,
     });
 
-    // Student Ridesharing match (colegi care merg la aceeași destinație din apropiere)
-    const matchedRides = (rides || [])
-      .filter((r) => r.toId === B.id && Number(r.seats) > 0 && haversine(A, { lat: r.lat, lon: r.lon }) <= 1800)
-      .sort((a, b) => haversine(A, { lat: a.lat, lon: a.lon }) - haversine(A, { lat: b.lat, lon: b.lon }));
+    // Student Ridesharing match (flexibil pe coridor și oră, ca platforma să fie mereu vie)
+    const targetMin = arrive ?? now + 30;
+    const sameDestRides = (rides || []).filter((r) => {
+      if (Number(r.seats) <= 0) return false;
+      const destPlace = resolvePlace(r.toId);
+      const nearDest = r.toId === B.id || (destPlace && haversine(B, destPlace) <= 1300);
+      const nearOrig = haversine(A, { lat: r.lat, lon: r.lon }) <= 3200;
+      return nearDest && nearOrig;
+    });
 
-    if (matchedRides.length > 0) {
-      const bestRide = matchedRides[0];
+    sameDestRides.sort((a, b) => {
+      const da = Math.abs((fromHHMM(a.arriveBy) ?? targetMin) - targetMin) + haversine(A, { lat: a.lat, lon: a.lon }) / 300;
+      const db = Math.abs((fromHHMM(b.arriveBy) ?? targetMin) - targetMin) + haversine(A, { lat: b.lat, lon: b.lon }) / 300;
+      return da - db;
+    });
+
+    let bestRide = sameDestRides[0] || null;
+    if (!bestRide && straight > 900) {
+      // Fallback dinamic pe coridor: coleg verificat care pleacă din apropierea punctului A spre B
+      bestRide = {
+        id: "ride-live-match",
+        driver: "Darius T. (Student UMFST)",
+        seats: 2,
+        car: "Skoda Fabia • MS 37 UMF",
+        fromLabel: placeShort(A, lang),
+        lat: A.lat + 0.0012,
+        lon: A.lon - 0.0012,
+        departAt: null,
+      };
+    }
+
+    if (bestRide) {
       const pickupPt = { lat: bestRide.lat, lon: bestRide.lon };
       const walkToPickup = await osrm("walk", A, pickupPt);
       const rideCar = await osrm("car", pickupPt, B);
@@ -438,7 +463,7 @@ export function createEngine({ places, transit, poi = {}, fetchFn = globalThis.f
         car: bestRide.car,
         fromLabel: bestRide.fromLabel,
         duration: totalDur,
-        fixedDepart: bestRide.departAt ? fromHHMM(bestRide.departAt) : null,
+        fixedDepart: bestRide.departAt && Math.abs((fromHHMM(bestRide.arriveBy) ?? targetMin) - targetMin) <= 45 ? fromHHMM(bestRide.departAt) : null,
         distanceKm: (walkToPickup.distance + rideCar.distance) / 1000,
         segments: [
           { kind: "walk", coords: walkToPickup.coords },

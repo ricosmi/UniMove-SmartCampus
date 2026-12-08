@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="ro" data-theme="dark">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>UniMove – Mobilitate pentru studenți • Târgu Mureș</title>
-  <meta name="description" content="Hartă de mobilitate și asistent AI pentru studenții din Târgu Mureș (UMFST): autobuz, bicicletă, pe jos, parcări." />
+  <meta name="description"
+    content="Hartă de mobilitate și asistent AI pentru studenții din Târgu Mureș (UMFST): autobuz, bicicletă, pe jos, parcări." />
   <meta name="theme-color" content="#0B1120" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M9 10l5-2 4 2 5-2v14l-5 2-4-2-5 2z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M9 10l5-2 4 2 5-2v14l-5 2-4-2-5 2z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
   <link rel="preconnect" href="https://unpkg.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,6 +26,7 @@
     })();
   </script>
 </head>
+
 <body>
   <a class="skip" href="#panel" data-i18n="skip">Sari la conținut</a>
 
@@ -39,7 +43,8 @@
         <button type="button" class="seg-btn" data-lang="hu" aria-pressed="false">HU</button>
         <button type="button" class="seg-btn" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <button class="icon-btn" id="themeBtn" type="button" data-i18n-aria="theme" aria-label="Schimbă tema"><span id="themeIcon"></span></button>
+      <button class="icon-btn" id="themeBtn" type="button" data-i18n-aria="theme" aria-label="Schimbă tema"><span
+          id="themeIcon"></span></button>
     </div>
   </header>
 
@@ -47,14 +52,20 @@
     <div id="map" role="region" aria-label="Map"></div>
 
     <aside class="panel" id="panel" data-sheet="half" aria-label="UniMove">
-      <button type="button" class="sheet-handle" id="sheetHandle" data-i18n-aria="sheet" aria-label="Redimensionează panoul"><span></span></button>
+      <button type="button" class="sheet-handle" id="sheetHandle" data-i18n-aria="sheet"
+        aria-label="Redimensionează panoul"><span></span></button>
 
       <nav class="tabs" role="tablist" aria-label="Menu">
-        <button type="button" class="tab" role="tab" id="tab-route" data-tab="route" aria-controls="view-route" aria-selected="true"><span data-icon="nav"></span><span data-i18n="tabRoute">Traseu</span></button>
-        <button type="button" class="tab" role="tab" id="tab-campus" data-tab="campus" aria-controls="view-campus" aria-selected="false"><span data-icon="car"></span><span data-i18n="tabCampus">Campus</span></button>
-        <button type="button" class="tab" role="tab" id="tab-places" data-tab="places" aria-controls="view-places" aria-selected="false"><span data-icon="landmark"></span><span data-i18n="tabPlaces">Locuri</span></button>
-        <button type="button" class="tab tab-ai" data-open-ai><span class="tab-ai-ic" data-icon="sparkles"></span><span data-i18n="aiShort">Întreabă AI</span></button>
-        <button type="button" class="tab" role="tab" id="tab-data" data-tab="data" aria-controls="view-data" aria-selected="false"><span data-icon="chart"></span><span data-i18n="tabData">Date</span></button>
+        <button type="button" class="tab" role="tab" id="tab-route" data-tab="route" aria-controls="view-route"
+          aria-selected="true"><span data-icon="nav"></span><span data-i18n="tabRoute">Traseu</span></button>
+        <button type="button" class="tab" role="tab" id="tab-campus" data-tab="campus" aria-controls="view-campus"
+          aria-selected="false"><span data-icon="book"></span><span data-i18n="tabCampus">Campus</span></button>
+        <button type="button" class="tab" role="tab" id="tab-places" data-tab="places" aria-controls="view-places"
+          aria-selected="false"><span data-icon="landmark"></span><span data-i18n="tabPlaces">Locuri</span></button>
+        <button type="button" class="tab tab-ai" data-open-ai><span class="tab-ai-ic" data-icon="sparkles"></span><span
+            data-i18n="aiShort">Întreabă AI</span></button>
+        <button type="button" class="tab" role="tab" id="tab-data" data-tab="data" aria-controls="view-data"
+          aria-selected="false"><span data-icon="chart"></span><span data-i18n="tabData">Date</span></button>
       </nav>
 
       <div class="panel-body" id="panelBody">
@@ -70,8 +81,10 @@
               <span class="from-dot" aria-hidden="true"></span>
               <label class="sr-only" for="fromSel" data-i18n="from">De unde pleci</label>
               <select id="fromSel" class="select select-sm"></select>
-              <button type="button" class="icon-btn sm gps-btn" id="gpsBtn" data-i18n-aria="useMyLocation" aria-label="Pornește de la locația mea"><span data-icon="locate"></span></button>
-              <button type="button" class="icon-btn sm" id="swapBtn" data-i18n-aria="swap" aria-label="Inversează"><span data-icon="swap"></span></button>
+              <button type="button" class="icon-btn sm gps-btn" id="gpsBtn" data-i18n-aria="useMyLocation"
+                aria-label="Pornește de la locația mea"><span data-icon="locate"></span></button>
+              <button type="button" class="icon-btn sm" id="swapBtn" data-i18n-aria="swap" aria-label="Inversează"><span
+                  data-icon="swap"></span></button>
             </div>
             <p class="gps-status" id="gpsStatus" role="status" hidden></p>
 
@@ -81,17 +94,23 @@
               <button type="button" class="chip-sm" data-time="08:00">08:00</button>
               <button type="button" class="chip-sm" data-time="10:00">10:00</button>
               <button type="button" class="chip-sm" data-time="12:00">12:00</button>
-              <input id="timeInp" class="input input-time" type="time" value="08:00" step="300" data-i18n-aria="arriveBy" aria-label="Ora" />
+              <input id="timeInp" class="input input-time" type="time" value="08:00" step="300"
+                data-i18n-aria="arriveBy" aria-label="Ora" />
             </div>
 
             <details class="more" id="moreOpts">
-              <summary><span data-icon="alert"></span><span data-i18n="moreOptions">Vreme & întârzieri</span><span class="more-state" id="moreState"></span></summary>
+              <summary><span data-icon="alert"></span><span data-i18n="moreOptions">Vreme & întârzieri</span><span
+                  class="more-state" id="moreState"></span></summary>
               <div class="cond-row" role="radiogroup" data-i18n-aria="conditions" aria-label="Condiții">
-                <button type="button" class="cond" role="radio" data-weather="live" aria-checked="true"><span data-icon="globe"></span><span data-i18n="live">Vreme live</span></button>
-                <button type="button" class="cond" role="radio" data-weather="good" aria-checked="false"><span data-icon="sun"></span><span data-i18n="good">Vreme bună</span></button>
-                <button type="button" class="cond" role="radio" data-weather="rain" aria-checked="false"><span data-icon="rain"></span><span data-i18n="rain">Plouă</span></button>
+                <button type="button" class="cond" role="radio" data-weather="live" aria-checked="true"><span
+                    data-icon="globe"></span><span data-i18n="live">Vreme live</span></button>
+                <button type="button" class="cond" role="radio" data-weather="good" aria-checked="false"><span
+                    data-icon="sun"></span><span data-i18n="good">Vreme bună</span></button>
+                <button type="button" class="cond" role="radio" data-weather="rain" aria-checked="false"><span
+                    data-icon="rain"></span><span data-i18n="rain">Plouă</span></button>
               </div>
-              <button type="button" class="cond cond-wide" id="delayBtn" aria-pressed="false"><span data-icon="bus"></span><span data-i18n="delayed">Bus întârziat</span></button>
+              <button type="button" class="cond cond-wide" id="delayBtn" aria-pressed="false"><span
+                  data-icon="bus"></span><span data-i18n="delayed">Bus întârziat</span></button>
             </details>
           </div>
 
@@ -102,27 +121,42 @@
           <div id="options" class="options" aria-live="polite"></div>
           <p class="note" id="estNote"><span data-icon="info"></span><span data-i18n="estimatedNote"></span></p>
         </section>
-        
+
         <!-- CAMPUS: ORAR, RIDESHARING & SHUTTLE BUS -->
         <section class="view" id="view-campus" role="tabpanel" aria-labelledby="tab-campus" hidden>
           <h2 class="view-title" data-i18n="campusTitle">Smart Campus UMFST</h2>
-          <p class="view-sub" data-i18n="campusSub">Orarul tău, ridesharing între studenți verificați și autobuze speciale la
-            cerere.</p>
-        
-          <div class="label" data-i18n="mySchedule">1. Orarul meu (cursuri & săli)</div>
-          <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
-            <select id="groupPresetSel" class="select select-sm" style="flex:1;">
-              <option value="med2">Medicină An II • Grupa 4</option>
-              <option value="farm3">Farmacie An III • Grupa 2</option>
-              <option value="ing1">Inginerie Info An I • Grupa 1</option>
+          <p class="view-sub" data-i18n="campusSub">Orarul tău, ridesharing între studenți verificați și autobuze
+            speciale la cerere.</p>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <div class="label" style="margin:0;" data-i18n="mySchedule">1. Orarul meu (facultate & zi)</div>
+            <button type="button" id="resetDemoBtn" class="btn btn-ghost" style="padding:4px 8px;font-size:0.75rem;"
+              title="Reface locurile libere pentru prezentare">↻ Reset Demo</button>
+          </div>
+          <div style="display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap;">
+            <select id="groupPresetSel" class="select select-sm" style="flex:2;min-width:150px;">
+              <option value="med">Medicină Generală (An II–IV)</option>
+              <option value="dent">Medicină Dentară (An III)</option>
+              <option value="farm">Farmacie (An III)</option>
+              <option value="ing">Inginerie & IT (An I–II)</option>
+              <option value="lit">Științe & Litere (An II)</option>
+              <option value="econ">Economie & Drept (An I–III)</option>
             </select>
-            <label class="btn btn-soft" style="cursor:pointer;margin:0;padding:8px 12px;font-size:0.82rem;">
+            <select id="dayPresetSel" class="select select-sm" style="flex:1;min-width:95px;">
+              <option value="mon">Luni</option>
+              <option value="tue">Marți</option>
+              <option value="wed">Miercuri</option>
+              <option value="thu">Joi</option>
+              <option value="fri">Vineri</option>
+            </select>
+            <label class="btn btn-soft" style="cursor:pointer;margin:0;padding:8px 10px;font-size:0.8rem;"
+              title="Încarcă orar .ics">
               📂 .ics
               <input type="file" id="icsFileInput" accept=".ics" hidden />
             </label>
           </div>
           <div id="scheduleList" class="cov" style="margin-bottom:14px;"></div>
-        
+
           <div class="label" data-i18n="rideshareTitle">2. Student Ridesharing (@stud.umfst.ro)</div>
           <details class="more" style="margin-bottom:10px;">
             <summary><span data-icon="car"></span><span data-i18n="offerRide">Oferă locuri în mașina ta</span></summary>
@@ -140,7 +174,7 @@
             </form>
           </details>
           <div id="ridesList" class="cov" style="margin-bottom:14px;"></div>
-        
+
           <div class="label" data-i18n="shuttleTitle">3. Autobuz Special UMFST (Shuttle la cerere)</div>
           <div id="shuttleList" class="cov"></div>
         </section>
@@ -149,10 +183,14 @@
         <section class="view" id="view-places" role="tabpanel" aria-labelledby="tab-places" hidden>
           <div class="label" data-i18n="mapLayers">Straturi pe hartă</div>
           <div class="layer-grid" id="layerGrid">
-            <label class="layer-chip"><input type="checkbox" data-layer="stops" /><span data-icon="stop"></span><span data-i18n="lyrStops">Stații</span></label>
-            <label class="layer-chip"><input type="checkbox" data-layer="lines" /><span data-icon="bus"></span><span data-i18n="lyrLines">Linii</span></label>
-            <label class="layer-chip"><input type="checkbox" data-layer="bike" /><span data-icon="bike"></span><span data-i18n="lyrBike">Piste</span></label>
-            <label class="layer-chip"><input type="checkbox" data-layer="parking" /><span data-icon="parking"></span><span data-i18n="lyrParking">Parcări</span></label>
+            <label class="layer-chip"><input type="checkbox" data-layer="stops" /><span data-icon="stop"></span><span
+                data-i18n="lyrStops">Stații</span></label>
+            <label class="layer-chip"><input type="checkbox" data-layer="lines" /><span data-icon="bus"></span><span
+                data-i18n="lyrLines">Linii</span></label>
+            <label class="layer-chip"><input type="checkbox" data-layer="bike" /><span data-icon="bike"></span><span
+                data-i18n="lyrBike">Piste</span></label>
+            <label class="layer-chip"><input type="checkbox" data-layer="parking" /><span
+                data-icon="parking"></span><span data-i18n="lyrParking">Parcări</span></label>
           </div>
           <label class="label" for="placeSearch" data-i18n="placesTitle">Locuri</label>
           <input id="placeSearch" class="input" type="search" autocomplete="off" />
@@ -170,7 +208,8 @@
       </div>
     </aside>
 
-    <button type="button" class="ai-fab" id="aiFab" data-open-ai><span data-icon="sparkles"></span><span data-i18n="askAi">Întreabă AI</span></button>
+    <button type="button" class="ai-fab" id="aiFab" data-open-ai><span data-icon="sparkles"></span><span
+        data-i18n="askAi">Întreabă AI</span></button>
 
     <section class="ai-panel" id="aiPanel" role="dialog" aria-labelledby="chatTitle" hidden>
       <div class="chat-head">
@@ -179,14 +218,16 @@
           <h2 id="chatTitle" class="chat-title" data-i18n="askAi">Întreabă AI</h2>
           <span class="engine-badge" id="engineBadge"></span>
         </div>
-        <button class="icon-btn" type="button" id="aiClose" data-i18n-aria="close" aria-label="Închide"><span data-icon="x"></span></button>
+        <button class="icon-btn" type="button" id="aiClose" data-i18n-aria="close" aria-label="Închide"><span
+            data-icon="x"></span></button>
       </div>
       <div class="chat-log" id="chatLog" aria-live="polite"></div>
       <div class="chat-chips" id="chatChips"></div>
       <form class="chat-form" id="chatForm">
         <label for="chatInput" class="sr-only" data-i18n="askAi">Întreabă AI</label>
         <input id="chatInput" class="input chat-input" autocomplete="off" enterkeyhint="send" />
-        <button type="submit" class="btn btn-primary send-btn" id="sendBtn" data-i18n-aria="send" aria-label="Trimite"><span data-icon="send"></span></button>
+        <button type="submit" class="btn btn-primary send-btn" id="sendBtn" data-i18n-aria="send"
+          aria-label="Trimite"><span data-icon="send"></span></button>
       </form>
     </section>
   </main>
@@ -194,4 +235,5 @@
   <script defer src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
   <script type="module" src="js/app.js?v=4"></script>
 </body>
+
 </html>
