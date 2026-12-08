@@ -1,0 +1,15 @@
+{
+  "name": "unimove-targu-mures",
+  "version": "1.0.0",
+  "description": "UniMove – hartă de mobilitate + asistent AI pentru studenții din Târgu Mureș (UMFST)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "data": "python3 tools/build_data.py"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest"
+  }
+}

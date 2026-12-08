@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "unimove", "runtimeExecutable": "node", "runtimeArgs": ["server.js"], "port": 5173 },
+    { "name": "unimove-test", "runtimeExecutable": "env", "runtimeArgs": ["PORT=5180", "node", "server.js"], "port": 5180 }
+  ]
+}

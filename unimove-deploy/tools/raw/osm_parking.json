@@ -1,0 +1,5806 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-07T16:51:45Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 355214709,
+  "lat": 46.5478336,
+  "lon": 24.5611201,
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 699795421,
+  "lat": 46.5529525,
+  "lon": 24.5747390,
+  "tags": {
+    "amenity": "parking",
+    "operator": "T-Park",
+    "parking": "street_side",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 699795446,
+  "lat": 46.5528825,
+  "lon": 24.5748957,
+  "tags": {
+    "amenity": "parking",
+    "operator": "T-Park",
+    "parking": "street_side",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 1855284784,
+  "lat": 46.5322035,
+  "lon": 24.5583819,
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "node",
+  "id": 2753926628,
+  "lat": 46.5469201,
+  "lon": 24.5876173,
+  "tags": {
+    "amenity": "parking",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "node",
+  "id": 2753926629,
+  "lat": 46.5460553,
+  "lon": 24.5885878,
+  "tags": {
+    "amenity": "parking",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "node",
+  "id": 2753926630,
+  "lat": 46.5466570,
+  "lon": 24.5880450,
+  "tags": {
+    "amenity": "parking",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "node",
+  "id": 2753926631,
+  "lat": 46.5457610,
+  "lon": 24.5888173,
+  "tags": {
+    "amenity": "parking",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "node",
+  "id": 2875850645,
+  "lat": 46.5461483,
+  "lon": 24.5608240,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "name": "Parcare subterană",
+    "parking": "underground",
+    "surface": "paved"
+  }
+},
+{
+  "type": "node",
+  "id": 3447973719,
+  "lat": 46.5396141,
+  "lon": 24.5572844,
+  "tags": {
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "name": "Parcare subterană Mureș Mall",
+    "parking": "underground",
+    "payment:cash": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3699614770,
+  "lat": 46.5325026,
+  "lon": 24.5583569,
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "node",
+  "id": 4355091584,
+  "lat": 46.5507046,
+  "lon": 24.5554717,
+  "tags": {
+    "access": "permissive",
+    "amenity": "parking",
+    "capacity": "4",
+    "fee": "yes",
+    "parking": "surface",
+    "supervised": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 9990312910,
+  "lat": 46.5398873,
+  "lon": 24.5926836,
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "node",
+  "id": 10881608212,
+  "lat": 46.5446847,
+  "lon": 24.5816965,
+  "tags": {
+    "amenity": "parking",
+    "capacity": "6",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "node",
+  "id": 12365411601,
+  "lat": 46.5530323,
+  "lon": 24.5752992,
+  "tags": {
+    "amenity": "parking",
+    "operator": "T-Park",
+    "parking": "street_side",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 23113306,
+  "center": {
+    "lat": 46.5388092,
+    "lon": 24.5586934
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 23113308,
+  "center": {
+    "lat": 46.5391046,
+    "lon": 24.5594914
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23131912,
+  "center": {
+    "lat": 46.5381596,
+    "lon": 24.5622713
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23131921,
+  "center": {
+    "lat": 46.5342896,
+    "lon": 24.5710764
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 23137928,
+  "center": {
+    "lat": 46.5351723,
+    "lon": 24.5826593
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23167276,
+  "center": {
+    "lat": 46.5264468,
+    "lon": 24.5436395
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "operator": "Surtec"
+  }
+},
+{
+  "type": "way",
+  "id": 23167281,
+  "center": {
+    "lat": 46.5276666,
+    "lon": 24.5442686
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "operator": "Voiajor"
+  }
+},
+{
+  "type": "way",
+  "id": 23295082,
+  "center": {
+    "lat": 46.5354179,
+    "lon": 24.5615967
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23295092,
+  "center": {
+    "lat": 46.5347321,
+    "lon": 24.5624194
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23295107,
+  "center": {
+    "lat": 46.5331143,
+    "lon": 24.5611969
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23295109,
+  "center": {
+    "lat": 46.5331005,
+    "lon": 24.5619449
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 23376623,
+  "center": {
+    "lat": 46.5338015,
+    "lon": 24.5711216
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 23866134,
+  "center": {
+    "lat": 46.5333706,
+    "lon": 24.5499273
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 23902200,
+  "center": {
+    "lat": 46.5298348,
+    "lon": 24.5588787
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23902202,
+  "center": {
+    "lat": 46.5279522,
+    "lon": 24.5588568
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 23902203,
+  "center": {
+    "lat": 46.5254231,
+    "lon": 24.5538170
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 24417827,
+  "center": {
+    "lat": 46.5604886,
+    "lon": 24.5817068
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity:disabled": "5",
+    "fee": "no",
+    "is_in:city": "Târgu Mureș",
+    "opening_hours": "24/7",
+    "parking": "surface",
+    "supervised": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 24482615,
+  "center": {
+    "lat": 46.5469846,
+    "lon": 24.5597853
+  },
+  "tags": {
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "supervised": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 24689575,
+  "center": {
+    "lat": 46.5310425,
+    "lon": 24.5527794
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 24800231,
+  "center": {
+    "lat": 46.5387296,
+    "lon": 24.5989383
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 24863963,
+  "center": {
+    "lat": 46.5324911,
+    "lon": 24.5457323
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 24879691,
+  "center": {
+    "lat": 46.5304148,
+    "lon": 24.5973678
+  },
+  "tags": {
+    "access": "destination",
+    "addr:city": "Târgu Mureș",
+    "amenity": "parking",
+    "covered": "no",
+    "fee": "no",
+    "is_in:city": "Târgu Mureș",
+    "operator": "Auchan",
+    "operator:type": "public",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 24879693,
+  "center": {
+    "lat": 46.5317639,
+    "lon": 24.5967237
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș",
+    "operator": "Praktiker",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 28829607,
+  "center": {
+    "lat": 46.5600432,
+    "lon": 24.5756202
+  },
+  "tags": {
+    "amenity": "parking",
+    "fee": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 28857382,
+  "center": {
+    "lat": 46.5606123,
+    "lon": 24.5691732
+  },
+  "tags": {
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 35145688,
+  "center": {
+    "lat": 46.5418459,
+    "lon": 24.5578630
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 37768897,
+  "center": {
+    "lat": 46.5421948,
+    "lon": 24.5656634
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "is_in:city": "Târgu Mureș",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 39495913,
+  "center": {
+    "lat": 46.5577153,
+    "lon": 24.5818821
+  },
+  "tags": {
+    "amenity": "parking",
+    "fee": "no",
+    "is_in:city": "Târgu Mureș",
+    "parking": "surface",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 41338672,
+  "center": {
+    "lat": 46.5286473,
+    "lon": 24.5598202
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 41339796,
+  "center": {
+    "lat": 46.5532118,
+    "lon": 24.5637299
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 42864989,
+  "center": {
+    "lat": 46.5263779,
+    "lon": 24.6004743
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "operator": "Sandoria"
+  }
+},
+{
+  "type": "way",
+  "id": 58643633,
+  "center": {
+    "lat": 46.5479255,
+    "lon": 24.5682491
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 72742050,
+  "center": {
+    "lat": 46.5364262,
+    "lon": 24.5533670
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 83074080,
+  "center": {
+    "lat": 46.5471442,
+    "lon": 24.5611613
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "operator": "Hotel Continental"
+  }
+},
+{
+  "type": "way",
+  "id": 84428631,
+  "center": {
+    "lat": 46.5337799,
+    "lon": 24.5907756
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 84891699,
+  "center": {
+    "lat": 46.5294038,
+    "lon": 24.5571257
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 87806095,
+  "center": {
+    "lat": 46.5580155,
+    "lon": 24.5740906
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "11",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 88286901,
+  "center": {
+    "lat": 46.5356928,
+    "lon": 24.5913980
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 90430079,
+  "center": {
+    "lat": 46.5302576,
+    "lon": 24.5470610
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 105910409,
+  "center": {
+    "lat": 46.5244603,
+    "lon": 24.5371302
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 106692400,
+  "center": {
+    "lat": 46.5385264,
+    "lon": 24.5765697
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 164673289,
+  "center": {
+    "lat": 46.5339506,
+    "lon": 24.5640922
+  },
+  "tags": {
+    "amenity": "parking",
+    "is_in:city": "Târgu Mureș"
+  }
+},
+{
+  "type": "way",
+  "id": 167410216,
+  "center": {
+    "lat": 46.5598736,
+    "lon": 24.5682970
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 167612267,
+  "center": {
+    "lat": 46.5348663,
+    "lon": 24.5814167
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "7",
+    "capacity:disabled": "7",
+    "height": "2.5",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 167612290,
+  "center": {
+    "lat": 46.5297213,
+    "lon": 24.5615557
+  },
+  "tags": {
+    "amenity": "parking",
+    "height": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 167636515,
+  "center": {
+    "lat": 46.5278279,
+    "lon": 24.5978324
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 167636516,
+  "center": {
+    "lat": 46.5246281,
+    "lon": 24.6033726
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 167636517,
+  "center": {
+    "lat": 46.5311595,
+    "lon": 24.5953763
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 167636519,
+  "center": {
+    "lat": 46.5235299,
+    "lon": 24.6029748
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 167636521,
+  "center": {
+    "lat": 46.5235882,
+    "lon": 24.5984461
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 167636523,
+  "center": {
+    "lat": 46.5275564,
+    "lon": 24.5987164
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 173315278,
+  "center": {
+    "lat": 46.5281067,
+    "lon": 24.5574443
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 180948422,
+  "center": {
+    "lat": 46.5480224,
+    "lon": 24.5504133
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 182974497,
+  "center": {
+    "lat": 46.5361898,
+    "lon": 24.5538509
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "way",
+  "id": 183258637,
+  "center": {
+    "lat": 46.5358613,
+    "lon": 24.5542173
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 183258638,
+  "center": {
+    "lat": 46.5352597,
+    "lon": 24.5495567
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 192452641,
+  "center": {
+    "lat": 46.5543857,
+    "lon": 24.5571805
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 193869957,
+  "center": {
+    "lat": 46.5494767,
+    "lon": 24.5563294
+  },
+  "tags": {
+    "access": "destination",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 195288849,
+  "center": {
+    "lat": 46.5397950,
+    "lon": 24.5574451
+  },
+  "tags": {
+    "amenity": "parking",
+    "layer": "1",
+    "name": "Parcare Mureș Mall",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 196302480,
+  "center": {
+    "lat": 46.5615264,
+    "lon": 24.5808600
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 197124827,
+  "center": {
+    "lat": 46.5417052,
+    "lon": 24.5568857
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 197332031,
+  "center": {
+    "lat": 46.5511769,
+    "lon": 24.5533826
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 198049345,
+  "center": {
+    "lat": 46.5405997,
+    "lon": 24.5388259
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 198049425,
+  "center": {
+    "lat": 46.5406916,
+    "lon": 24.5390016
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 198049431,
+  "center": {
+    "lat": 46.5405069,
+    "lon": 24.5386484
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 205661488,
+  "center": {
+    "lat": 46.5502851,
+    "lon": 24.5527046
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 205674625,
+  "center": {
+    "lat": 46.5555856,
+    "lon": 24.5594132
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 205674627,
+  "center": {
+    "lat": 46.5563504,
+    "lon": 24.5609977
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 219654868,
+  "center": {
+    "lat": 46.5368795,
+    "lon": 24.5609119
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "capacity": "10"
+  }
+},
+{
+  "type": "way",
+  "id": 244126304,
+  "center": {
+    "lat": 46.5351000,
+    "lon": 24.5558676
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 244588254,
+  "center": {
+    "lat": 46.5483945,
+    "lon": 24.5742208
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 247901223,
+  "center": {
+    "lat": 46.5595330,
+    "lon": 24.5455003
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "fee": "no",
+    "height": "2.5",
+    "parking": "sheds",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 247901230,
+  "center": {
+    "lat": 46.5638970,
+    "lon": 24.5491917
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "fee": "no",
+    "height": "2.5",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 247901232,
+  "center": {
+    "lat": 46.5602628,
+    "lon": 24.5468399
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "height": "2.5",
+    "parking": "sheds",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 247901241,
+  "center": {
+    "lat": 46.5599289,
+    "lon": 24.5464692
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "fee": "no",
+    "height": "2.5",
+    "parking": "sheds",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 247901250,
+  "center": {
+    "lat": 46.5603349,
+    "lon": 24.5466675
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "sheds",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 247901253,
+  "center": {
+    "lat": 46.5597072,
+    "lon": 24.5459622
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "fee": "no",
+    "height": "2.5",
+    "parking": "sheds",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 247911549,
+  "center": {
+    "lat": 46.5636752,
+    "lon": 24.5489978
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "2",
+    "fee": "no",
+    "height": "2.5",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 253837527,
+  "center": {
+    "lat": 46.5310489,
+    "lon": 24.5574672
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 253837558,
+  "center": {
+    "lat": 46.5308707,
+    "lon": 24.5577464
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 257659862,
+  "center": {
+    "lat": 46.5275973,
+    "lon": 24.5997180
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "capacity": "392",
+    "operator": "Dedeman",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 264110694,
+  "center": {
+    "lat": 46.5208248,
+    "lon": 24.5336127
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes",
+    "height": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 266787361,
+  "center": {
+    "lat": 46.5373470,
+    "lon": 24.5740291
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 318988937,
+  "center": {
+    "lat": 46.5345234,
+    "lon": 24.5928372
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 318988959,
+  "center": {
+    "lat": 46.5344705,
+    "lon": 24.5935280
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 318988961,
+  "center": {
+    "lat": 46.5345301,
+    "lon": 24.5946599
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 354178310,
+  "center": {
+    "lat": 46.5375130,
+    "lon": 24.5619000
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 375497954,
+  "center": {
+    "lat": 46.5370881,
+    "lon": 24.5776268
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "10",
+    "fee": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 375497957,
+  "center": {
+    "lat": 46.5369965,
+    "lon": 24.5799079
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379689656,
+  "center": {
+    "lat": 46.5606800,
+    "lon": 24.5445523
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379689657,
+  "center": {
+    "lat": 46.5603768,
+    "lon": 24.5450067
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379689658,
+  "center": {
+    "lat": 46.5580991,
+    "lon": 24.5455872
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379689659,
+  "center": {
+    "lat": 46.5577920,
+    "lon": 24.5451940
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379690993,
+  "center": {
+    "lat": 46.5506958,
+    "lon": 24.5476643
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379690994,
+  "center": {
+    "lat": 46.5495210,
+    "lon": 24.5444829
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379691514,
+  "center": {
+    "lat": 46.5603244,
+    "lon": 24.5434147
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379691515,
+  "center": {
+    "lat": 46.5605562,
+    "lon": 24.5433399
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379691523,
+  "center": {
+    "lat": 46.5611031,
+    "lon": 24.5455692
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 379853897,
+  "center": {
+    "lat": 46.5548024,
+    "lon": 24.5476812
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 437334678,
+  "center": {
+    "lat": 46.5358746,
+    "lon": 24.5601850
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 437718596,
+  "center": {
+    "lat": 46.5209861,
+    "lon": 24.5345999
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 437718597,
+  "center": {
+    "lat": 46.5210713,
+    "lon": 24.5348198
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 438233180,
+  "center": {
+    "lat": 46.5214969,
+    "lon": 24.5347260
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 438234297,
+  "center": {
+    "lat": 46.5217821,
+    "lon": 24.5344145
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 441760813,
+  "center": {
+    "lat": 46.5317445,
+    "lon": 24.5494423
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 461159800,
+  "center": {
+    "lat": 46.5389416,
+    "lon": 24.5707327
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "capacity": "10",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 499695133,
+  "center": {
+    "lat": 46.5353170,
+    "lon": 24.5776678
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 548307819,
+  "center": {
+    "lat": 46.5558440,
+    "lon": 24.5468247
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 644447263,
+  "center": {
+    "lat": 46.5522007,
+    "lon": 24.5579568
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 689291317,
+  "center": {
+    "lat": 46.5336025,
+    "lon": 24.5516010
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 744344531,
+  "center": {
+    "lat": 46.5572368,
+    "lon": 24.5412675
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 744344532,
+  "center": {
+    "lat": 46.5584137,
+    "lon": 24.5426219
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 744344612,
+  "center": {
+    "lat": 46.5580723,
+    "lon": 24.5415543
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 781374263,
+  "center": {
+    "lat": 46.5225054,
+    "lon": 24.5979163
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 823425257,
+  "center": {
+    "lat": 46.5576928,
+    "lon": 24.5673224
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 834168220,
+  "center": {
+    "lat": 46.5471692,
+    "lon": 24.5606615
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 837596675,
+  "center": {
+    "lat": 46.5220326,
+    "lon": 24.5350788
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 837596677,
+  "center": {
+    "lat": 46.5219094,
+    "lon": 24.5342705
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 837596678,
+  "center": {
+    "lat": 46.5222491,
+    "lon": 24.5325952
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 837596679,
+  "center": {
+    "lat": 46.5226336,
+    "lon": 24.5332418
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 837596683,
+  "center": {
+    "lat": 46.5193899,
+    "lon": 24.5326034
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 837596684,
+  "center": {
+    "lat": 46.5203865,
+    "lon": 24.5335221
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 837596685,
+  "center": {
+    "lat": 46.5215050,
+    "lon": 24.5325485
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes",
+    "height": "2.5",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "way",
+  "id": 837596686,
+  "center": {
+    "lat": 46.5214182,
+    "lon": 24.5329324
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes",
+    "height": "2.5"
+  }
+},
+{
+  "type": "way",
+  "id": 837596687,
+  "center": {
+    "lat": 46.5212018,
+    "lon": 24.5331770
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 837596688,
+  "center": {
+    "lat": 46.5212935,
+    "lon": 24.5338158
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 837596692,
+  "center": {
+    "lat": 46.5213039,
+    "lon": 24.5317898
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 844402025,
+  "center": {
+    "lat": 46.5226337,
+    "lon": 24.5982083
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 853760973,
+  "center": {
+    "lat": 46.5267021,
+    "lon": 24.5761679
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 867391243,
+  "center": {
+    "lat": 46.5484678,
+    "lon": 24.5860991
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 867412176,
+  "center": {
+    "lat": 46.5314237,
+    "lon": 24.5633577
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 867412177,
+  "center": {
+    "lat": 46.5313012,
+    "lon": 24.5633869
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 884188686,
+  "center": {
+    "lat": 46.5283329,
+    "lon": 24.5563682
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "17",
+    "capacity:disabled": "17",
+    "covered": "no",
+    "fee": "no",
+    "parking": "carports",
+    "supervised": "no",
+    "surface": "grass_paver",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 884188687,
+  "center": {
+    "lat": 46.5286512,
+    "lon": 24.5563725
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "20",
+    "capacity:disabled": "20",
+    "fee": "no",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 884188688,
+  "center": {
+    "lat": 46.5283240,
+    "lon": 24.5564853
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "18",
+    "capacity:disabled": "18",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 884188689,
+  "center": {
+    "lat": 46.5282959,
+    "lon": 24.5565381
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "18",
+    "capacity:disabled": "18",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 884334550,
+  "center": {
+    "lat": 46.5333416,
+    "lon": 24.5941386
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 884337063,
+  "center": {
+    "lat": 46.5394228,
+    "lon": 24.5788237
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 884337074,
+  "center": {
+    "lat": 46.5392825,
+    "lon": 24.5775333
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 886487785,
+  "center": {
+    "lat": 46.5317546,
+    "lon": 24.5567279
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 886487786,
+  "center": {
+    "lat": 46.5300692,
+    "lon": 24.5545172
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 890183967,
+  "center": {
+    "lat": 46.5579637,
+    "lon": 24.5646022
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 890500373,
+  "center": {
+    "lat": 46.5301917,
+    "lon": 24.5618986
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 907282300,
+  "center": {
+    "lat": 46.5693092,
+    "lon": 24.5468594
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "capacity": "35",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 907309821,
+  "center": {
+    "lat": 46.5566106,
+    "lon": 24.5501767
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 907311860,
+  "center": {
+    "lat": 46.5594067,
+    "lon": 24.5493921
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 909582935,
+  "center": {
+    "lat": 46.5328779,
+    "lon": 24.5922678
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 909582936,
+  "center": {
+    "lat": 46.5333832,
+    "lon": 24.5938806
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 909582937,
+  "center": {
+    "lat": 46.5330153,
+    "lon": 24.5935659
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 909582949,
+  "center": {
+    "lat": 46.5327066,
+    "lon": 24.5913033
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 909691812,
+  "center": {
+    "lat": 46.5521219,
+    "lon": 24.5620851
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 909691813,
+  "center": {
+    "lat": 46.5520250,
+    "lon": 24.5621200
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 909691814,
+  "center": {
+    "lat": 46.5522119,
+    "lon": 24.5627545
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 911571437,
+  "center": {
+    "lat": 46.5535485,
+    "lon": 24.5618065
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 912465574,
+  "center": {
+    "lat": 46.5322383,
+    "lon": 24.5708752
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 915541318,
+  "center": {
+    "lat": 46.5598140,
+    "lon": 24.5484524
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "capacity": "30",
+    "fee": "no",
+    "maxstay": "1 hour",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 920241042,
+  "center": {
+    "lat": 46.5374352,
+    "lon": 24.5904143
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 921314215,
+  "center": {
+    "lat": 46.5705397,
+    "lon": 24.5331944
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 922267567,
+  "center": {
+    "lat": 46.5520058,
+    "lon": 24.5749382
+  },
+  "tags": {
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 922267569,
+  "center": {
+    "lat": 46.5517842,
+    "lon": 24.5748075
+  },
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 932092550,
+  "center": {
+    "lat": 46.5406480,
+    "lon": 24.5629663
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "disused": "yes",
+    "fee": "no",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 932500949,
+  "center": {
+    "lat": 46.5598283,
+    "lon": 24.5465207
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 932500952,
+  "center": {
+    "lat": 46.5611292,
+    "lon": 24.5447298
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "sheds",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 932500953,
+  "center": {
+    "lat": 46.5610803,
+    "lon": 24.5446667
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "sheds",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 970492256,
+  "center": {
+    "lat": 46.5492966,
+    "lon": 24.5483025
+  },
+  "tags": {
+    "amenity": "parking",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 973554590,
+  "center": {
+    "lat": 46.5250023,
+    "lon": 24.5542961
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 989332259,
+  "center": {
+    "lat": 46.5476020,
+    "lon": 24.5685539
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 989332260,
+  "center": {
+    "lat": 46.5468709,
+    "lon": 24.5686335
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 989380149,
+  "center": {
+    "lat": 46.5387407,
+    "lon": 24.5606815
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1069024151,
+  "center": {
+    "lat": 46.5627345,
+    "lon": 24.5510335
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "capacity": "15",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1069024174,
+  "center": {
+    "lat": 46.5496332,
+    "lon": 24.5525078
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1069024175,
+  "center": {
+    "lat": 46.5494916,
+    "lon": 24.5525259
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1069024176,
+  "center": {
+    "lat": 46.5493694,
+    "lon": 24.5521972
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1069024177,
+  "center": {
+    "lat": 46.5493295,
+    "lon": 24.5520264
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1069024178,
+  "center": {
+    "lat": 46.5494875,
+    "lon": 24.5526801
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1069024191,
+  "center": {
+    "lat": 46.5304462,
+    "lon": 24.5452535
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1070004916,
+  "center": {
+    "lat": 46.5330938,
+    "lon": 24.5710218
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1070004917,
+  "center": {
+    "lat": 46.5329369,
+    "lon": 24.5709020
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1070004918,
+  "center": {
+    "lat": 46.5329367,
+    "lon": 24.5708269
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1070716855,
+  "center": {
+    "lat": 46.5237935,
+    "lon": 24.5345848
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1073611037,
+  "center": {
+    "lat": 46.5410660,
+    "lon": 24.5597530
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1078982085,
+  "center": {
+    "lat": 46.5421421,
+    "lon": 24.5757736
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1079218443,
+  "center": {
+    "lat": 46.5356209,
+    "lon": 24.5783027
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "4",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1079218444,
+  "center": {
+    "lat": 46.5357660,
+    "lon": 24.5781412
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "10",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1079218445,
+  "center": {
+    "lat": 46.5559844,
+    "lon": 24.5473105
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "5",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1082643636,
+  "center": {
+    "lat": 46.5633960,
+    "lon": 24.5498150
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1090743251,
+  "center": {
+    "lat": 46.5413370,
+    "lon": 24.5663728
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1090752843,
+  "center": {
+    "lat": 46.5481875,
+    "lon": 24.5668973
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1092477174,
+  "center": {
+    "lat": 46.5637124,
+    "lon": 24.5860148
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1095454546,
+  "center": {
+    "lat": 46.5431649,
+    "lon": 24.5719257
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "3",
+    "capacity:disabled": "0",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1095454551,
+  "center": {
+    "lat": 46.5386115,
+    "lon": 24.5617174
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "6",
+    "capacity:disabled": "0",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1101691280,
+  "center": {
+    "lat": 46.5227522,
+    "lon": 24.5317526
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753204,
+  "center": {
+    "lat": 46.5683086,
+    "lon": 24.5430869
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753205,
+  "center": {
+    "lat": 46.5686200,
+    "lon": 24.5434980
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753206,
+  "center": {
+    "lat": 46.5690724,
+    "lon": 24.5419638
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753207,
+  "center": {
+    "lat": 46.5692497,
+    "lon": 24.5413376
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753208,
+  "center": {
+    "lat": 46.5697600,
+    "lon": 24.5399538
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753209,
+  "center": {
+    "lat": 46.5700698,
+    "lon": 24.5398582
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753210,
+  "center": {
+    "lat": 46.5702012,
+    "lon": 24.5391410
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753212,
+  "center": {
+    "lat": 46.5704923,
+    "lon": 24.5383190
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1101753213,
+  "center": {
+    "lat": 46.5711035,
+    "lon": 24.5370432
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1125389557,
+  "center": {
+    "lat": 46.5749585,
+    "lon": 24.6066486
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1125389558,
+  "center": {
+    "lat": 46.5742189,
+    "lon": 24.6034243
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1134655601,
+  "center": {
+    "lat": 46.5626683,
+    "lon": 24.5487430
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146516913,
+  "center": {
+    "lat": 46.5687327,
+    "lon": 24.5463486
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146746572,
+  "center": {
+    "lat": 46.5292411,
+    "lon": 24.5305241
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755788,
+  "center": {
+    "lat": 46.5337359,
+    "lon": 24.5425620
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755789,
+  "center": {
+    "lat": 46.5337709,
+    "lon": 24.5415888
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755790,
+  "center": {
+    "lat": 46.5344661,
+    "lon": 24.5418140
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755791,
+  "center": {
+    "lat": 46.5346287,
+    "lon": 24.5409420
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755792,
+  "center": {
+    "lat": 46.5353735,
+    "lon": 24.5402889
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755793,
+  "center": {
+    "lat": 46.5354516,
+    "lon": 24.5398001
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755794,
+  "center": {
+    "lat": 46.5358566,
+    "lon": 24.5405123
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146755795,
+  "center": {
+    "lat": 46.5352802,
+    "lon": 24.5411983
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146772442,
+  "center": {
+    "lat": 46.5367312,
+    "lon": 24.6031912
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1146772443,
+  "center": {
+    "lat": 46.5358651,
+    "lon": 24.6027392
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1156359627,
+  "center": {
+    "lat": 46.5511858,
+    "lon": 24.5554164
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157916741,
+  "center": {
+    "lat": 46.5294545,
+    "lon": 24.5925059
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1157916742,
+  "center": {
+    "lat": 46.5293787,
+    "lon": 24.5923837
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1157916743,
+  "center": {
+    "lat": 46.5293459,
+    "lon": 24.5923343
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1157916744,
+  "center": {
+    "lat": 46.5292710,
+    "lon": 24.5922206
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "9"
+  }
+},
+{
+  "type": "way",
+  "id": 1157916765,
+  "center": {
+    "lat": 46.5295426,
+    "lon": 24.5944083
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "14",
+    "parking": "multi-storey",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157916766,
+  "center": {
+    "lat": 46.5296749,
+    "lon": 24.5946532
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931056,
+  "center": {
+    "lat": 46.5302441,
+    "lon": 24.5935287
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "13",
+    "capacity:disabled": "0",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931059,
+  "center": {
+    "lat": 46.5301933,
+    "lon": 24.5936569
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "17",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931060,
+  "center": {
+    "lat": 46.5301839,
+    "lon": 24.5937428
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "20",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931064,
+  "center": {
+    "lat": 46.5301544,
+    "lon": 24.5939032
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "24",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931065,
+  "center": {
+    "lat": 46.5301254,
+    "lon": 24.5939538
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "26",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931067,
+  "center": {
+    "lat": 46.5300928,
+    "lon": 24.5941156
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "26",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931068,
+  "center": {
+    "lat": 46.5298959,
+    "lon": 24.5939315
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931069,
+  "center": {
+    "lat": 46.5301221,
+    "lon": 24.5942697
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "20",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931072,
+  "center": {
+    "lat": 46.5300733,
+    "lon": 24.5944145
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931073,
+  "center": {
+    "lat": 46.5300454,
+    "lon": 24.5944723
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931076,
+  "center": {
+    "lat": 46.5300230,
+    "lon": 24.5946454
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "20",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157931077,
+  "center": {
+    "lat": 46.5300090,
+    "lon": 24.5947171
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "20",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1157932496,
+  "center": {
+    "lat": 46.5299801,
+    "lon": 24.5948763
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "19"
+  }
+},
+{
+  "type": "way",
+  "id": 1157932497,
+  "center": {
+    "lat": 46.5299670,
+    "lon": 24.5949563
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983002,
+  "center": {
+    "lat": 46.5299207,
+    "lon": 24.5950941
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983003,
+  "center": {
+    "lat": 46.5298974,
+    "lon": 24.5951468
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983006,
+  "center": {
+    "lat": 46.5298516,
+    "lon": 24.5952785
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983007,
+  "center": {
+    "lat": 46.5298274,
+    "lon": 24.5953347
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983010,
+  "center": {
+    "lat": 46.5297616,
+    "lon": 24.5954539
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983011,
+  "center": {
+    "lat": 46.5297329,
+    "lon": 24.5954988
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983015,
+  "center": {
+    "lat": 46.5296691,
+    "lon": 24.5956085
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983016,
+  "center": {
+    "lat": 46.5296392,
+    "lon": 24.5956543
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983019,
+  "center": {
+    "lat": 46.5295704,
+    "lon": 24.5957672
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983020,
+  "center": {
+    "lat": 46.5295436,
+    "lon": 24.5958150
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983025,
+  "center": {
+    "lat": 46.5293630,
+    "lon": 24.5960599
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983026,
+  "center": {
+    "lat": 46.5293258,
+    "lon": 24.5961043
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983028,
+  "center": {
+    "lat": 46.5291793,
+    "lon": 24.5961909
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983029,
+  "center": {
+    "lat": 46.5292316,
+    "lon": 24.5961692
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983030,
+  "center": {
+    "lat": 46.5294849,
+    "lon": 24.5959299
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1157983031,
+  "center": {
+    "lat": 46.5294492,
+    "lon": 24.5959752
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125215,
+  "center": {
+    "lat": 46.5290738,
+    "lon": 24.5962451
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125216,
+  "center": {
+    "lat": 46.5290213,
+    "lon": 24.5962611
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125220,
+  "center": {
+    "lat": 46.5289152,
+    "lon": 24.5963141
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125221,
+  "center": {
+    "lat": 46.5288740,
+    "lon": 24.5963516
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125224,
+  "center": {
+    "lat": 46.5287958,
+    "lon": 24.5964399
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125225,
+  "center": {
+    "lat": 46.5287557,
+    "lon": 24.5964747
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125228,
+  "center": {
+    "lat": 46.5286746,
+    "lon": 24.5965730
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125229,
+  "center": {
+    "lat": 46.5286358,
+    "lon": 24.5966047
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125232,
+  "center": {
+    "lat": 46.5285627,
+    "lon": 24.5966948
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125233,
+  "center": {
+    "lat": 46.5285221,
+    "lon": 24.5967296
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125236,
+  "center": {
+    "lat": 46.5284491,
+    "lon": 24.5968265
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125237,
+  "center": {
+    "lat": 46.5284077,
+    "lon": 24.5968580
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158125240,
+  "center": {
+    "lat": 46.5283447,
+    "lon": 24.5969661
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158161077,
+  "center": {
+    "lat": 46.5283398,
+    "lon": 24.5963349
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 1158161078,
+  "center": {
+    "lat": 46.5281622,
+    "lon": 24.5963867
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "10"
+  }
+},
+{
+  "type": "way",
+  "id": 1158270183,
+  "center": {
+    "lat": 46.5290234,
+    "lon": 24.5941809
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "9"
+  }
+},
+{
+  "type": "way",
+  "id": 1158270188,
+  "center": {
+    "lat": 46.5291147,
+    "lon": 24.5942701
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "13"
+  }
+},
+{
+  "type": "way",
+  "id": 1158270189,
+  "center": {
+    "lat": 46.5291438,
+    "lon": 24.5943166
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "13"
+  }
+},
+{
+  "type": "way",
+  "id": 1158270190,
+  "center": {
+    "lat": 46.5292110,
+    "lon": 24.5944286
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1158270191,
+  "center": {
+    "lat": 46.5292386,
+    "lon": 24.5944705
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1158270194,
+  "center": {
+    "lat": 46.5289898,
+    "lon": 24.5944300
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274824,
+  "center": {
+    "lat": 46.5294364,
+    "lon": 24.5948425
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "11"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274825,
+  "center": {
+    "lat": 46.5294109,
+    "lon": 24.5947370
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274830,
+  "center": {
+    "lat": 46.5293982,
+    "lon": 24.5945475
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274831,
+  "center": {
+    "lat": 46.5293674,
+    "lon": 24.5945050
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274834,
+  "center": {
+    "lat": 46.5292180,
+    "lon": 24.5947215
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274835,
+  "center": {
+    "lat": 46.5292475,
+    "lon": 24.5947659
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274840,
+  "center": {
+    "lat": 46.5296501,
+    "lon": 24.5947474
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1158274841,
+  "center": {
+    "lat": 46.5295527,
+    "lon": 24.5949126
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "8"
+  }
+},
+{
+  "type": "way",
+  "id": 1158385615,
+  "center": {
+    "lat": 46.5287557,
+    "lon": 24.5934470
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "11",
+    "min_height": "7",
+    "parking": "multi-storey",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1158385616,
+  "center": {
+    "lat": 46.5288070,
+    "lon": 24.5937968
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "8"
+  }
+},
+{
+  "type": "way",
+  "id": 1158385618,
+  "center": {
+    "lat": 46.5288614,
+    "lon": 24.5942365
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3",
+    "operator": "Parcare Taxi",
+    "operator:type": "taxi"
+  }
+},
+{
+  "type": "way",
+  "id": 1158385622,
+  "center": {
+    "lat": 46.5285763,
+    "lon": 24.5936850
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158385625,
+  "center": {
+    "lat": 46.5286806,
+    "lon": 24.5935481
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1158385626,
+  "center": {
+    "lat": 46.5286480,
+    "lon": 24.5935906
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1158385630,
+  "center": {
+    "lat": 46.5284180,
+    "lon": 24.5938716
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "11"
+  }
+},
+{
+  "type": "way",
+  "id": 1158932195,
+  "center": {
+    "lat": 46.5281861,
+    "lon": 24.5939183
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1158932196,
+  "center": {
+    "lat": 46.5283042,
+    "lon": 24.5939626
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1158932198,
+  "center": {
+    "lat": 46.5282691,
+    "lon": 24.5941262
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1158932199,
+  "center": {
+    "lat": 46.5282297,
+    "lon": 24.5941760
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1158932204,
+  "center": {
+    "lat": 46.5281281,
+    "lon": 24.5942402
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1158932205,
+  "center": {
+    "lat": 46.5281014,
+    "lon": 24.5942971
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960208,
+  "center": {
+    "lat": 46.5284980,
+    "lon": 24.5942065
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "15"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960211,
+  "center": {
+    "lat": 46.5287893,
+    "lon": 24.5946111
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960212,
+  "center": {
+    "lat": 46.5288430,
+    "lon": 24.5946356
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960214,
+  "center": {
+    "lat": 46.5286541,
+    "lon": 24.5941949
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960215,
+  "center": {
+    "lat": 46.5286813,
+    "lon": 24.5942404
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960217,
+  "center": {
+    "lat": 46.5287850,
+    "lon": 24.5943210
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960218,
+  "center": {
+    "lat": 46.5288180,
+    "lon": 24.5943734
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960219,
+  "center": {
+    "lat": 46.5287345,
+    "lon": 24.5943843
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960220,
+  "center": {
+    "lat": 46.5287695,
+    "lon": 24.5944357
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960221,
+  "center": {
+    "lat": 46.5286958,
+    "lon": 24.5945310
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960222,
+  "center": {
+    "lat": 46.5285649,
+    "lon": 24.5947284
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960223,
+  "center": {
+    "lat": 46.5285348,
+    "lon": 24.5946787
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960224,
+  "center": {
+    "lat": 46.5284284,
+    "lon": 24.5945130
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "11"
+  }
+},
+{
+  "type": "way",
+  "id": 1158960228,
+  "center": {
+    "lat": 46.5279999,
+    "lon": 24.5941822
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "8"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975788,
+  "center": {
+    "lat": 46.5286842,
+    "lon": 24.5948527
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975789,
+  "center": {
+    "lat": 46.5286363,
+    "lon": 24.5948309
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975794,
+  "center": {
+    "lat": 46.5289110,
+    "lon": 24.5947387
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975795,
+  "center": {
+    "lat": 46.5289194,
+    "lon": 24.5948007
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975796,
+  "center": {
+    "lat": 46.5287027,
+    "lon": 24.5949939
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975797,
+  "center": {
+    "lat": 46.5287115,
+    "lon": 24.5950556
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975802,
+  "center": {
+    "lat": 46.5284661,
+    "lon": 24.5947857
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975803,
+  "center": {
+    "lat": 46.5283972,
+    "lon": 24.5948662
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1158975807,
+  "center": {
+    "lat": 46.5284484,
+    "lon": 24.5948638
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1159014193,
+  "center": {
+    "lat": 46.5292618,
+    "lon": 24.5951587
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 1159014194,
+  "center": {
+    "lat": 46.5291382,
+    "lon": 24.5949713
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1159014196,
+  "center": {
+    "lat": 46.5290651,
+    "lon": 24.5948717
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 1159014197,
+  "center": {
+    "lat": 46.5290887,
+    "lon": 24.5951470
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "17"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019821,
+  "center": {
+    "lat": 46.5292632,
+    "lon": 24.5954721
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019823,
+  "center": {
+    "lat": 46.5293648,
+    "lon": 24.5953420
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019830,
+  "center": {
+    "lat": 46.5290755,
+    "lon": 24.5954088
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019831,
+  "center": {
+    "lat": 46.5291093,
+    "lon": 24.5954608
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019834,
+  "center": {
+    "lat": 46.5289365,
+    "lon": 24.5953668
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "11"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019835,
+  "center": {
+    "lat": 46.5289200,
+    "lon": 24.5952890
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "9"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019837,
+  "center": {
+    "lat": 46.5288630,
+    "lon": 24.5950817
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019838,
+  "center": {
+    "lat": 46.5288935,
+    "lon": 24.5951301
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1159019841,
+  "center": {
+    "lat": 46.5287946,
+    "lon": 24.5952547
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1159170909,
+  "center": {
+    "lat": 46.5291730,
+    "lon": 24.5955779
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1159170910,
+  "center": {
+    "lat": 46.5290610,
+    "lon": 24.5956631
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1159170911,
+  "center": {
+    "lat": 46.5290400,
+    "lon": 24.5956316
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1159170912,
+  "center": {
+    "lat": 46.5287635,
+    "lon": 24.5952073
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178238,
+  "center": {
+    "lat": 46.5287492,
+    "lon": 24.5959120
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178239,
+  "center": {
+    "lat": 46.5286651,
+    "lon": 24.5960233
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178240,
+  "center": {
+    "lat": 46.5285816,
+    "lon": 24.5961339
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178241,
+  "center": {
+    "lat": 46.5285025,
+    "lon": 24.5962387
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178243,
+  "center": {
+    "lat": 46.5283816,
+    "lon": 24.5962629
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178248,
+  "center": {
+    "lat": 46.5283414,
+    "lon": 24.5961979
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178250,
+  "center": {
+    "lat": 46.5286138,
+    "lon": 24.5956530
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "9"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178251,
+  "center": {
+    "lat": 46.5285180,
+    "lon": 24.5956366
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178252,
+  "center": {
+    "lat": 46.5286059,
+    "lon": 24.5957744
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178254,
+  "center": {
+    "lat": 46.5286667,
+    "lon": 24.5955442
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178260,
+  "center": {
+    "lat": 46.5284443,
+    "lon": 24.5957291
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178261,
+  "center": {
+    "lat": 46.5284626,
+    "lon": 24.5958645
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "10"
+  }
+},
+{
+  "type": "way",
+  "id": 1159178263,
+  "center": {
+    "lat": 46.5285317,
+    "lon": 24.5958680
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196708,
+  "center": {
+    "lat": 46.5284499,
+    "lon": 24.5952130
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "12",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196713,
+  "center": {
+    "lat": 46.5283764,
+    "lon": 24.5953064
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "12"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196714,
+  "center": {
+    "lat": 46.5282674,
+    "lon": 24.5952482
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196717,
+  "center": {
+    "lat": 46.5284268,
+    "lon": 24.5954943
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196718,
+  "center": {
+    "lat": 46.5283546,
+    "lon": 24.5953837
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196723,
+  "center": {
+    "lat": 46.5283924,
+    "lon": 24.5959615
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "10"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196726,
+  "center": {
+    "lat": 46.5283130,
+    "lon": 24.5959199
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1159196727,
+  "center": {
+    "lat": 46.5283959,
+    "lon": 24.5960471
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1159201134,
+  "center": {
+    "lat": 46.5282438,
+    "lon": 24.5960384
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1159201136,
+  "center": {
+    "lat": 46.5281287,
+    "lon": 24.5961773
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1159201137,
+  "center": {
+    "lat": 46.5281401,
+    "lon": 24.5961098
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1159201142,
+  "center": {
+    "lat": 46.5280624,
+    "lon": 24.5963115
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1159201146,
+  "center": {
+    "lat": 46.5280116,
+    "lon": 24.5960401
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "10"
+  }
+},
+{
+  "type": "way",
+  "id": 1159201152,
+  "center": {
+    "lat": 46.5282667,
+    "lon": 24.5955679
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1159201153,
+  "center": {
+    "lat": 46.5283469,
+    "lon": 24.5955971
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1159206506,
+  "center": {
+    "lat": 46.5281626,
+    "lon": 24.5954063
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1159206508,
+  "center": {
+    "lat": 46.5281887,
+    "lon": 24.5953474
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1159206512,
+  "center": {
+    "lat": 46.5281260,
+    "lon": 24.5955553
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "9"
+  }
+},
+{
+  "type": "way",
+  "id": 1159206513,
+  "center": {
+    "lat": 46.5280917,
+    "lon": 24.5956021
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "9"
+  }
+},
+{
+  "type": "way",
+  "id": 1159206515,
+  "center": {
+    "lat": 46.5280322,
+    "lon": 24.5957061
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "14"
+  }
+},
+{
+  "type": "way",
+  "id": 1159206516,
+  "center": {
+    "lat": 46.5282838,
+    "lon": 24.5954979
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1159206518,
+  "center": {
+    "lat": 46.5280163,
+    "lon": 24.5950288
+  },
+  "tags": {
+    "amenity": "parking",
+    "capacity": "21"
+  }
+},
+{
+  "type": "way",
+  "id": 1167895592,
+  "center": {
+    "lat": 46.5606770,
+    "lon": 24.5813100
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Targu Mures",
+    "addr:housenumber": "3",
+    "addr:street": "Strada Molter Károly",
+    "amenity": "parking",
+    "capacity": "40",
+    "charge": "6 RON/half an hour started",
+    "fee": "yes",
+    "name": "Parcare Privata Spital Judetean Targu Mures",
+    "operator": "Parcare Privata Spital Judetean Targu Mures",
+    "parking": "surface",
+    "parking:capacity:long": "60",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "surface": "unpaved",
+    "toilets": "customers"
+  }
+},
+{
+  "type": "way",
+  "id": 1167896019,
+  "center": {
+    "lat": 46.5609962,
+    "lon": 24.5817995
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Targu Mures",
+    "addr:housenumber": "7",
+    "addr:street": "Strada Molter Károly",
+    "amenity": "parking",
+    "charge": "6 RON/half an hour started",
+    "fee": "yes",
+    "name": "Parcare Privata Spital Judetean Targu Mures",
+    "operator": "Parcare Privata Spital Judetean Targu Mures",
+    "operator:type": "private",
+    "parking": "surface",
+    "parking:capacity:long": "60",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "surface": "unpaved",
+    "toilets": "customers"
+  }
+},
+{
+  "type": "way",
+  "id": 1175752275,
+  "center": {
+    "lat": 46.5431843,
+    "lon": 24.5674467
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "10",
+    "fee": "yes",
+    "payment:app": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1259524247,
+  "center": {
+    "lat": 46.5482779,
+    "lon": 24.5563279
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1287163107,
+  "center": {
+    "lat": 46.5446237,
+    "lon": 24.5813142
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "capacity": "7",
+    "fee": "no",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1308286787,
+  "center": {
+    "lat": 46.5478167,
+    "lon": 24.5495291
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1308635764,
+  "center": {
+    "lat": 46.5323251,
+    "lon": 24.5848962
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "4",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1308635765,
+  "center": {
+    "lat": 46.5324458,
+    "lon": 24.5849734
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "3",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351591,
+  "center": {
+    "lat": 46.5323628,
+    "lon": 24.5801258
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "11",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351592,
+  "center": {
+    "lat": 46.5324849,
+    "lon": 24.5802711
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "5",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351593,
+  "center": {
+    "lat": 46.5325317,
+    "lon": 24.5806226
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "5",
+    "parking": "carports",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351594,
+  "center": {
+    "lat": 46.5325751,
+    "lon": 24.5802755
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "11",
+    "parking": "carports",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351595,
+  "center": {
+    "lat": 46.5322283,
+    "lon": 24.5811151
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "10",
+    "parking": "carports",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351596,
+  "center": {
+    "lat": 46.5320960,
+    "lon": 24.5817777
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "7",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351598,
+  "center": {
+    "lat": 46.5321003,
+    "lon": 24.5813791
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "5",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351599,
+  "center": {
+    "lat": 46.5321250,
+    "lon": 24.5811359
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "4",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351600,
+  "center": {
+    "lat": 46.5321278,
+    "lon": 24.5807344
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "7",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351601,
+  "center": {
+    "lat": 46.5321326,
+    "lon": 24.5803735
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "3",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351602,
+  "center": {
+    "lat": 46.5321306,
+    "lon": 24.5801718
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "2",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351603,
+  "center": {
+    "lat": 46.5321060,
+    "lon": 24.5795655
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "18",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351605,
+  "center": {
+    "lat": 46.5320658,
+    "lon": 24.5788222
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "10",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351606,
+  "center": {
+    "lat": 46.5320545,
+    "lon": 24.5785167
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "3",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351607,
+  "center": {
+    "lat": 46.5319739,
+    "lon": 24.5781129
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "9",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351608,
+  "center": {
+    "lat": 46.5318986,
+    "lon": 24.5776759
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "7",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360351609,
+  "center": {
+    "lat": 46.5320060,
+    "lon": 24.5775913
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "9",
+    "capacity:disabled": "1",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360383771,
+  "center": {
+    "lat": 46.5336664,
+    "lon": 24.5799455
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "1",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360383773,
+  "center": {
+    "lat": 46.5374520,
+    "lon": 24.5850917
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "8",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360383774,
+  "center": {
+    "lat": 46.5374646,
+    "lon": 24.5852375
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "8",
+    "fee": "no",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360383775,
+  "center": {
+    "lat": 46.5358504,
+    "lon": 24.5858164
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "12",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360414465,
+  "center": {
+    "lat": 46.5311668,
+    "lon": 24.5845158
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "capacity": "22",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993750,
+  "center": {
+    "lat": 46.5318762,
+    "lon": 24.5891734
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "6",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993751,
+  "center": {
+    "lat": 46.5309129,
+    "lon": 24.5884272
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "16",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993755,
+  "center": {
+    "lat": 46.5303619,
+    "lon": 24.5886857
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "2",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993758,
+  "center": {
+    "lat": 46.5301433,
+    "lon": 24.5898131
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "12",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993759,
+  "center": {
+    "lat": 46.5304081,
+    "lon": 24.5892876
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993760,
+  "center": {
+    "lat": 46.5305312,
+    "lon": 24.5889587
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "6",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993761,
+  "center": {
+    "lat": 46.5305828,
+    "lon": 24.5887872
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "2",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993762,
+  "center": {
+    "lat": 46.5309460,
+    "lon": 24.5895046
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "2",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993766,
+  "center": {
+    "lat": 46.5315431,
+    "lon": 24.5899805
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "2",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993767,
+  "center": {
+    "lat": 46.5313712,
+    "lon": 24.5898485
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "12",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993768,
+  "center": {
+    "lat": 46.5311943,
+    "lon": 24.5897078
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "3",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1360993769,
+  "center": {
+    "lat": 46.5311091,
+    "lon": 24.5896847
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "2",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1361522109,
+  "center": {
+    "lat": 46.5359234,
+    "lon": 24.5835064
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "8",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1362299497,
+  "center": {
+    "lat": 46.5324625,
+    "lon": 24.5815031
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "3",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1362299500,
+  "center": {
+    "lat": 46.5324598,
+    "lon": 24.5795849
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "7",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1362299502,
+  "center": {
+    "lat": 46.5324380,
+    "lon": 24.5792421
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "7",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1362299503,
+  "center": {
+    "lat": 46.5324571,
+    "lon": 24.5790827
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "4",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1364932198,
+  "center": {
+    "lat": 46.5373770,
+    "lon": 24.5744114
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "on_kerb",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724967,
+  "center": {
+    "lat": 46.5382544,
+    "lon": 24.5746248
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "5",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724972,
+  "center": {
+    "lat": 46.5382896,
+    "lon": 24.5736380
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "10",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724974,
+  "center": {
+    "lat": 46.5384377,
+    "lon": 24.5735299
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "3",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724976,
+  "center": {
+    "lat": 46.5379322,
+    "lon": 24.5733281
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724985,
+  "center": {
+    "lat": 46.5383001,
+    "lon": 24.5778358
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "7",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724986,
+  "center": {
+    "lat": 46.5381963,
+    "lon": 24.5776013
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "6",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724987,
+  "center": {
+    "lat": 46.5380972,
+    "lon": 24.5771949
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "19",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1369724988,
+  "center": {
+    "lat": 46.5381209,
+    "lon": 24.5769313
+  },
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "5",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1369962266,
+  "center": {
+    "lat": 46.5440032,
+    "lon": 24.5367199
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1369962267,
+  "center": {
+    "lat": 46.5437502,
+    "lon": 24.5367225
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "carports",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1370098489,
+  "center": {
+    "lat": 46.5306348,
+    "lon": 24.5505805
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1377719053,
+  "center": {
+    "lat": 46.5303556,
+    "lon": 24.5877684
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1381487513,
+  "center": {
+    "lat": 46.5310645,
+    "lon": 24.5509637
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1454403079,
+  "center": {
+    "lat": 46.5152868,
+    "lon": 24.6066102
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1454403080,
+  "center": {
+    "lat": 46.5160481,
+    "lon": 24.6080482
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1454403081,
+  "center": {
+    "lat": 46.5166228,
+    "lon": 24.6086428
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1500888913,
+  "center": {
+    "lat": 46.5615499,
+    "lon": 24.5843580
+  },
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1560482869,
+  "center": {
+    "lat": 46.5615780,
+    "lon": 24.5482109
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "14",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "relation",
+  "id": 12374936,
+  "center": {
+    "lat": 46.5322937,
+    "lon": 24.5873565
+  },
+  "tags": {
+    "amenity": "parking",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

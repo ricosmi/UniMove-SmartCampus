@@ -1,0 +1,7 @@
+[out:json][timeout:90];
+(
+  nwr["amenity"="parking"](46.515,24.53,46.575,24.62);
+  nwr["amenity"="bicycle_rental"](46.50,24.50,46.59,24.63);
+  nwr["amenity"="bicycle_parking"](46.515,24.53,46.575,24.62);
+);
+out center tags;

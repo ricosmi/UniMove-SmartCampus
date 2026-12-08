@@ -1,0 +1,109 @@
+{
+  "rides": [
+    {
+      "id": "ride-1796720023458",
+      "driver": "Ionut Cosmiuc",
+      "badge": "@stud.umfst.ro",
+      "fromId": "camin4",
+      "fromLabel": "Căminul 4 UMFST",
+      "lat": 46.55366,
+      "lon": 24.57311,
+      "toId": "umfst-iorga",
+      "arriveBy": "13:00",
+      "departAt": "12:30",
+      "seats": 2,
+      "car": "Nissan Qashqai"
+    },
+    {
+      "id": "ride-1",
+      "driver": "Andrei M. (Medicină IV)",
+      "badge": "@stud.umfst.ro",
+      "fromId": "tudor",
+      "fromLabel": "Cartier Tudor (Complex)",
+      "lat": 46.5335,
+      "lon": 24.574,
+      "toId": "umfst-main",
+      "arriveBy": "08:00",
+      "departAt": "07:38",
+      "seats": 0,
+      "car": "VW Golf • MS 14 UMF"
+    },
+    {
+      "id": "ride-2",
+      "driver": "Réka K. (Farmacie III)",
+      "badge": "@stud.umfst.ro",
+      "fromId": "centru",
+      "fromLabel": "Piața Trandafirilor (Centru)",
+      "lat": 46.5456,
+      "lon": 24.5625,
+      "toId": "umfst-main",
+      "arriveBy": "08:00",
+      "departAt": "07:45",
+      "seats": 0,
+      "car": "Dacia Sandero • MS 88 STU"
+    },
+    {
+      "id": "ride-3",
+      "driver": "Vlad P. (Inginerie II)",
+      "badge": "@stud.umfst.ro",
+      "fromId": "gara",
+      "fromLabel": "Gară / Piața Victoriei",
+      "lat": 46.5382,
+      "lon": 24.551,
+      "toId": "umfst-iorga",
+      "arriveBy": "10:00",
+      "departAt": "09:44",
+      "seats": 3,
+      "car": "Skoda Octavia • MS 21 MED"
+    },
+    {
+      "id": "ride-4",
+      "driver": "Elena D. (Economie I)",
+      "badge": "@stud.umfst.ro",
+      "fromId": "camin1",
+      "fromLabel": "Zona Cămine UMFST",
+      "lat": 46.5542,
+      "lon": 24.5785,
+      "toId": "umfst-livezeni",
+      "arriveBy": "10:00",
+      "departAt": "09:40",
+      "seats": 2,
+      "car": "Renault Clio • MS 09 ECO"
+    }
+  ],
+  "shuttles": [
+    {
+      "id": "sh-1",
+      "line": "UMFST Express 1",
+      "fromName": "Cartier Tudor (Complex)",
+      "toId": "umfst-main",
+      "departAt": "07:35",
+      "arriveBy": "08:00",
+      "studentsCount": 18,
+      "capacity": 30,
+      "active": true
+    },
+    {
+      "id": "sh-2",
+      "line": "UMFST Express 2",
+      "fromName": "Gară / Piața Victoriei",
+      "toId": "umfst-main",
+      "departAt": "07:40",
+      "arriveBy": "08:00",
+      "studentsCount": 15,
+      "capacity": 30,
+      "active": true
+    },
+    {
+      "id": "sh-3",
+      "line": "UMFST Express Iorga",
+      "fromName": "Zona Cămine Gheorghe Marinescu",
+      "toId": "umfst-iorga",
+      "departAt": "09:35",
+      "arriveBy": "10:00",
+      "studentsCount": 8,
+      "capacity": 20,
+      "active": false
+    }
+  ]
+}

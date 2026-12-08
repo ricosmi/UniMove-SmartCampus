@@ -1,0 +1,5159 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-07T16:50:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 23041421,
+  "bounds": {
+    "minlat": 46.5352952,
+    "minlon": 24.5656479,
+    "maxlat": 46.5356991,
+    "maxlon": 24.5656995
+  },
+  "geometry": [
+    { "lat": 46.5352952, "lon": 24.5656479 },
+    { "lat": 46.5353881, "lon": 24.5656596 },
+    { "lat": 46.5356597, "lon": 24.5656938 },
+    { "lat": 46.5356991, "lon": 24.5656995 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "3.5",
+    "name": "Strada Budai Nagy Antal",
+    "name:hu": "Budai Nagy Antal utca",
+    "name:ro": "Strada Budai Nagy Antal",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 23041422,
+  "bounds": {
+    "minlat": 46.5358671,
+    "minlon": 24.5657241,
+    "maxlat": 46.5388027,
+    "maxlon": 24.5661209
+  },
+  "geometry": [
+    { "lat": 46.5358671, "lon": 24.5657241 },
+    { "lat": 46.5365218, "lon": 24.5658224 },
+    { "lat": 46.5365600, "lon": 24.5658281 },
+    { "lat": 46.5365933, "lon": 24.5658317 },
+    { "lat": 46.5366567, "lon": 24.5658386 },
+    { "lat": 46.5375935, "lon": 24.5659647 },
+    { "lat": 46.5376071, "lon": 24.5659665 },
+    { "lat": 46.5376103, "lon": 24.5659669 },
+    { "lat": 46.5379429, "lon": 24.5660096 },
+    { "lat": 46.5381508, "lon": 24.5660365 },
+    { "lat": 46.5384253, "lon": 24.5660720 },
+    { "lat": 46.5384405, "lon": 24.5660740 },
+    { "lat": 46.5386589, "lon": 24.5661016 },
+    { "lat": 46.5387113, "lon": 24.5661086 },
+    { "lat": 46.5388027, "lon": 24.5661209 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "3.5",
+    "name": "Strada Budai Nagy Antal",
+    "name:hu": "Budai Nagy Antal utca",
+    "name:ro": "Strada Budai Nagy Antal",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 23051417,
+  "bounds": {
+    "minlat": 46.5342394,
+    "minlon": 24.5912110,
+    "maxlat": 46.5348681,
+    "maxlon": 24.5931721
+  },
+  "geometry": [
+    { "lat": 46.5342394, "lon": 24.5912110 },
+    { "lat": 46.5342706, "lon": 24.5913082 },
+    { "lat": 46.5343643, "lon": 24.5916005 },
+    { "lat": 46.5344938, "lon": 24.5920044 },
+    { "lat": 46.5346361, "lon": 24.5924485 },
+    { "lat": 46.5346623, "lon": 24.5925301 },
+    { "lat": 46.5348681, "lon": 24.5931721 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "foot": "yes",
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Strada Livezeni",
+    "name:hu": "Jeddi út",
+    "name:ro": "Strada Livezeni",
+    "oneway": "no",
+    "ref": "DJ135",
+    "reg_ref": "DJ135",
+    "sidewalk": "both",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2015NOV_@Hercule_http://forum.peundemerg.ro/index.php?topic=199.msg93984#msg93984"
+  }
+},
+{
+  "type": "way",
+  "id": 23577963,
+  "bounds": {
+    "minlat": 46.5367507,
+    "minlon": 24.5528757,
+    "maxlat": 46.5374908,
+    "maxlon": 24.5529762
+  },
+  "geometry": [
+    { "lat": 46.5374908, "lon": 24.5528757 },
+    { "lat": 46.5369022, "lon": 24.5528915 },
+    { "lat": 46.5368526, "lon": 24.5529043 },
+    { "lat": 46.5368326, "lon": 24.5529095 },
+    { "lat": 46.5368031, "lon": 24.5529220 },
+    { "lat": 46.5367848, "lon": 24.5529321 },
+    { "lat": 46.5367507, "lon": 24.5529762 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "3.5",
+    "name": "Strada Madách Imre",
+    "name:hu": "Madách Imre utca",
+    "name:ro": "Strada Madách Imre",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2024JUN_",
+    "width": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 23866131,
+  "bounds": {
+    "minlat": 46.5318150,
+    "minlon": 24.5502283,
+    "maxlat": 46.5323991,
+    "maxlon": 24.5507178
+  },
+  "geometry": [
+    { "lat": 46.5323991, "lon": 24.5506655 },
+    { "lat": 46.5322441, "lon": 24.5507178 },
+    { "lat": 46.5321297, "lon": 24.5506185 },
+    { "lat": 46.5320120, "lon": 24.5504824 },
+    { "lat": 46.5318150, "lon": 24.5502283 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "lit": "yes",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 36532217,
+  "bounds": {
+    "minlat": 46.5403763,
+    "minlon": 24.5510513,
+    "maxlat": 46.5431733,
+    "maxlon": 24.5523893
+  },
+  "geometry": [
+    { "lat": 46.5403763, "lon": 24.5523893 },
+    { "lat": 46.5403926, "lon": 24.5523815 },
+    { "lat": 46.5404040, "lon": 24.5523760 },
+    { "lat": 46.5419382, "lon": 24.5516383 },
+    { "lat": 46.5419715, "lon": 24.5516223 },
+    { "lat": 46.5431045, "lon": 24.5510935 },
+    { "lat": 46.5431223, "lon": 24.5510832 },
+    { "lat": 46.5431733, "lon": 24.5510513 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "3.5",
+    "name": "Strada Lavandei",
+    "name:hu": "Levendula utca",
+    "name:ro": "Strada Lavandei",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2024JUN_"
+  }
+},
+{
+  "type": "way",
+  "id": 122278262,
+  "bounds": {
+    "minlat": 46.5365289,
+    "minlon": 24.5984930,
+    "maxlat": 46.5375036,
+    "maxlon": 24.6015180
+  },
+  "geometry": [
+    { "lat": 46.5365289, "lon": 24.5984930 },
+    { "lat": 46.5366037, "lon": 24.5987195 },
+    { "lat": 46.5366506, "lon": 24.5988613 },
+    { "lat": 46.5366689, "lon": 24.5989180 },
+    { "lat": 46.5367442, "lon": 24.5991585 },
+    { "lat": 46.5369069, "lon": 24.5996673 },
+    { "lat": 46.5369135, "lon": 24.5996880 },
+    { "lat": 46.5370197, "lon": 24.6000184 },
+    { "lat": 46.5370402, "lon": 24.6000822 },
+    { "lat": 46.5371507, "lon": 24.6004260 },
+    { "lat": 46.5371634, "lon": 24.6004655 },
+    { "lat": 46.5372782, "lon": 24.6008404 },
+    { "lat": 46.5373745, "lon": 24.6011546 },
+    { "lat": 46.5375036, "lon": 24.6015180 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Strada Livezeni",
+    "name:hu": "Jeddi út",
+    "name:ro": "Strada Livezeni",
+    "oneway": "no",
+    "ref": "DJ135",
+    "reg_ref": "DJ135",
+    "sidewalk": "both",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2019_May_Schumy@peundemerg.ro"
+  }
+},
+{
+  "type": "way",
+  "id": 160767286,
+  "bounds": {
+    "minlat": 46.5333284,
+    "minlon": 24.5718122,
+    "maxlat": 46.5334960,
+    "maxlon": 24.5723922
+  },
+  "geometry": [
+    { "lat": 46.5333284, "lon": 24.5723922 },
+    { "lat": 46.5334741, "lon": 24.5718881 },
+    { "lat": 46.5334960, "lon": 24.5718122 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 169423979,
+  "bounds": {
+    "minlat": 46.5864354,
+    "minlon": 24.6037709,
+    "maxlat": 46.5881243,
+    "maxlon": 24.6071201
+  },
+  "geometry": [
+    { "lat": 46.5871694, "lon": 24.6037709 },
+    { "lat": 46.5871981, "lon": 24.6038175 },
+    { "lat": 46.5872496, "lon": 24.6038652 },
+    { "lat": 46.5877773, "lon": 24.6040715 },
+    { "lat": 46.5880321, "lon": 24.6042349 },
+    { "lat": 46.5880767, "lon": 24.6042956 },
+    { "lat": 46.5881065, "lon": 24.6043619 },
+    { "lat": 46.5881243, "lon": 24.6044459 },
+    { "lat": 46.5881054, "lon": 24.6045512 },
+    { "lat": 46.5880449, "lon": 24.6047085 },
+    { "lat": 46.5875096, "lon": 24.6055011 },
+    { "lat": 46.5870900, "lon": 24.6061487 },
+    { "lat": 46.5864354, "lon": 24.6071201 }
+  ],
+  "tags": {
+    "cycleway:left": "track",
+    "highway": "residential",
+    "maxspeed": "RO:urban",
+    "name": "Strada Agricultorilor",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 173470047,
+  "bounds": {
+    "minlat": 46.5356723,
+    "minlon": 24.5957628,
+    "maxlat": 46.5365289,
+    "maxlon": 24.5984930
+  },
+  "geometry": [
+    { "lat": 46.5356723, "lon": 24.5957628 },
+    { "lat": 46.5356971, "lon": 24.5958422 },
+    { "lat": 46.5357234, "lon": 24.5959262 },
+    { "lat": 46.5357563, "lon": 24.5960315 },
+    { "lat": 46.5359166, "lon": 24.5965437 },
+    { "lat": 46.5361251, "lon": 24.5972020 },
+    { "lat": 46.5361372, "lon": 24.5972410 },
+    { "lat": 46.5361831, "lon": 24.5973853 },
+    { "lat": 46.5361908, "lon": 24.5974104 },
+    { "lat": 46.5363141, "lon": 24.5978095 },
+    { "lat": 46.5363248, "lon": 24.5978442 },
+    { "lat": 46.5363469, "lon": 24.5979157 },
+    { "lat": 46.5363861, "lon": 24.5980424 },
+    { "lat": 46.5364912, "lon": 24.5983742 },
+    { "lat": 46.5365289, "lon": 24.5984930 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Strada Livezeni",
+    "name:hu": "Jeddi út",
+    "name:ro": "Strada Livezeni",
+    "oneway": "no",
+    "ref": "DJ135",
+    "reg_ref": "DJ135",
+    "sidewalk": "both",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2019_May_Schumy@peundemerg.ro"
+  }
+},
+{
+  "type": "way",
+  "id": 187771135,
+  "bounds": {
+    "minlat": 46.5478729,
+    "minlon": 24.5879740,
+    "maxlat": 46.5505386,
+    "maxlon": 24.5887074
+  },
+  "geometry": [
+    { "lat": 46.5478729, "lon": 24.5879740 },
+    { "lat": 46.5480452, "lon": 24.5880250 },
+    { "lat": 46.5481875, "lon": 24.5880668 },
+    { "lat": 46.5482520, "lon": 24.5880879 },
+    { "lat": 46.5492737, "lon": 24.5883631 },
+    { "lat": 46.5504406, "lon": 24.5886812 },
+    { "lat": 46.5505386, "lon": 24.5887074 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "service",
+    "lit": "yes",
+    "maxspeed": "30",
+    "motor_vehicle": "no",
+    "name": "Strada Platoul Cornești",
+    "name:hu": "Somos-tető",
+    "name:ro": "Strada Platoul Cornești",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 188302703,
+  "bounds": {
+    "minlat": 46.5354333,
+    "minlon": 24.5837065,
+    "maxlat": 46.5359034,
+    "maxlon": 24.5841725
+  },
+  "geometry": [
+    { "lat": 46.5359034, "lon": 24.5841725 },
+    { "lat": 46.5358419, "lon": 24.5841110 },
+    { "lat": 46.5355077, "lon": 24.5837768 },
+    { "lat": 46.5354333, "lon": 24.5837065 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "7.5",
+    "name": "Strada Înfrățirii",
+    "name:hu": "Testvériség utca",
+    "name:ro": "Strada Înfrățirii",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 221441438,
+  "bounds": {
+    "minlat": 46.5882765,
+    "minlon": 24.5907162,
+    "maxlat": 46.5915337,
+    "maxlon": 24.6022170
+  },
+  "geometry": [
+    { "lat": 46.5915337, "lon": 24.6022170 },
+    { "lat": 46.5914211, "lon": 24.6019721 },
+    { "lat": 46.5913068, "lon": 24.6017629 },
+    { "lat": 46.5912346, "lon": 24.6015904 },
+    { "lat": 46.5904258, "lon": 24.5987964 },
+    { "lat": 46.5884793, "lon": 24.5918817 },
+    { "lat": 46.5884148, "lon": 24.5916188 },
+    { "lat": 46.5883429, "lon": 24.5911896 },
+    { "lat": 46.5882765, "lon": 24.5907162 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "no",
+    "highway": "cycleway",
+    "note": "köszönjük Sófalvi Szabinak és társainak!",
+    "source": "BBB [with multi-Band GNSS receiver]",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 225530240,
+  "bounds": {
+    "minlat": 46.5505386,
+    "minlon": 24.5887074,
+    "maxlat": 46.5518310,
+    "maxlon": 24.5896567
+  },
+  "geometry": [
+    { "lat": 46.5505386, "lon": 24.5887074 },
+    { "lat": 46.5506593, "lon": 24.5887544 },
+    { "lat": 46.5507159, "lon": 24.5887765 },
+    { "lat": 46.5508304, "lon": 24.5888597 },
+    { "lat": 46.5509072, "lon": 24.5889155 },
+    { "lat": 46.5516528, "lon": 24.5896341 },
+    { "lat": 46.5517441, "lon": 24.5896567 },
+    { "lat": 46.5517945, "lon": 24.5896537 },
+    { "lat": 46.5518310, "lon": 24.5896304 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "service",
+    "maxspeed": "30",
+    "motor_vehicle": "no",
+    "name": "Strada Platoul Cornești",
+    "name:hu": "Somos-tető",
+    "name:ro": "Strada Platoul Cornești",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 225530241,
+  "bounds": {
+    "minlat": 46.5479552,
+    "minlon": 24.5868361,
+    "maxlat": 46.5518405,
+    "maxlon": 24.5896304
+  },
+  "geometry": [
+    { "lat": 46.5518310, "lon": 24.5896304 },
+    { "lat": 46.5518405, "lon": 24.5895558 },
+    { "lat": 46.5518402, "lon": 24.5894816 },
+    { "lat": 46.5518081, "lon": 24.5893637 },
+    { "lat": 46.5515974, "lon": 24.5889834 },
+    { "lat": 46.5515758, "lon": 24.5889444 },
+    { "lat": 46.5513035, "lon": 24.5886752 },
+    { "lat": 46.5512381, "lon": 24.5885669 },
+    { "lat": 46.5509382, "lon": 24.5880542 },
+    { "lat": 46.5508101, "lon": 24.5878627 },
+    { "lat": 46.5507291, "lon": 24.5877699 },
+    { "lat": 46.5506320, "lon": 24.5877378 },
+    { "lat": 46.5501613, "lon": 24.5876970 },
+    { "lat": 46.5499790, "lon": 24.5876772 },
+    { "lat": 46.5498871, "lon": 24.5876536 },
+    { "lat": 46.5497738, "lon": 24.5876246 },
+    { "lat": 46.5495419, "lon": 24.5874822 },
+    { "lat": 46.5492810, "lon": 24.5872438 },
+    { "lat": 46.5489980, "lon": 24.5871143 },
+    { "lat": 46.5489379, "lon": 24.5870929 },
+    { "lat": 46.5488392, "lon": 24.5870577 },
+    { "lat": 46.5487678, "lon": 24.5870323 },
+    { "lat": 46.5486916, "lon": 24.5870133 },
+    { "lat": 46.5486217, "lon": 24.5869959 },
+    { "lat": 46.5484066, "lon": 24.5869422 },
+    { "lat": 46.5482686, "lon": 24.5869078 },
+    { "lat": 46.5481680, "lon": 24.5868827 },
+    { "lat": 46.5480909, "lon": 24.5868623 },
+    { "lat": 46.5480776, "lon": 24.5868588 },
+    { "lat": 46.5479552, "lon": 24.5868361 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "service",
+    "is_in:city": "Târgu Mureș",
+    "maxspeed": "30",
+    "motor_vehicle": "no",
+    "name": "Strada Platoul Cornești",
+    "name:hu": "Somos-tető",
+    "name:ro": "Strada Platoul Cornești",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 294992665,
+  "bounds": {
+    "minlat": 46.5402080,
+    "minlon": 24.5457130,
+    "maxlat": 46.5431733,
+    "maxlon": 24.5510513
+  },
+  "geometry": [
+    { "lat": 46.5431733, "lon": 24.5510513 },
+    { "lat": 46.5426319, "lon": 24.5500045 },
+    { "lat": 46.5422300, "lon": 24.5492275 },
+    { "lat": 46.5421580, "lon": 24.5490883 },
+    { "lat": 46.5417187, "lon": 24.5482726 },
+    { "lat": 46.5417135, "lon": 24.5482630 },
+    { "lat": 46.5413673, "lon": 24.5476201 },
+    { "lat": 46.5413012, "lon": 24.5474974 },
+    { "lat": 46.5409938, "lon": 24.5469924 },
+    { "lat": 46.5407605, "lon": 24.5466090 },
+    { "lat": 46.5402080, "lon": 24.5457130 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "use_sidepath",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "7.5",
+    "name": "Strada Libertății",
+    "name:hu": "Szabadság utca",
+    "name:ro": "Strada Libertății",
+    "oneway": "no",
+    "ref": "DJ135B",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "surface_survey": "2024JUN_"
+  }
+},
+{
+  "type": "way",
+  "id": 332028238,
+  "bounds": {
+    "minlat": 46.5333284,
+    "minlon": 24.5717606,
+    "maxlat": 46.5333544,
+    "maxlon": 24.5723922
+  },
+  "geometry": [
+    { "lat": 46.5333544, "lon": 24.5717606 },
+    { "lat": 46.5333465, "lon": 24.5719519 },
+    { "lat": 46.5333284, "lon": 24.5723922 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 333922999,
+  "bounds": {
+    "minlat": 46.5335277,
+    "minlon": 24.5710471,
+    "maxlat": 46.5335504,
+    "maxlon": 24.5716632
+  },
+  "geometry": [
+    { "lat": 46.5335277, "lon": 24.5716632 },
+    { "lat": 46.5335504, "lon": 24.5710471 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 333923000,
+  "bounds": {
+    "minlat": 46.5334282,
+    "minlon": 24.5710471,
+    "maxlat": 46.5335504,
+    "maxlon": 24.5715708
+  },
+  "geometry": [
+    { "lat": 46.5335504, "lon": 24.5710471 },
+    { "lat": 46.5334412, "lon": 24.5714401 },
+    { "lat": 46.5334329, "lon": 24.5715233 },
+    { "lat": 46.5334282, "lon": 24.5715708 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 333923003,
+  "bounds": {
+    "minlat": 46.5333466,
+    "minlon": 24.5715708,
+    "maxlat": 46.5334282,
+    "maxlon": 24.5717606
+  },
+  "geometry": [
+    { "lat": 46.5334282, "lon": 24.5715708 },
+    { "lat": 46.5334210, "lon": 24.5715724 },
+    { "lat": 46.5333964, "lon": 24.5715850 },
+    { "lat": 46.5333752, "lon": 24.5716069 },
+    { "lat": 46.5333590, "lon": 24.5716365 },
+    { "lat": 46.5333470, "lon": 24.5716812 },
+    { "lat": 46.5333466, "lon": 24.5717167 },
+    { "lat": 46.5333544, "lon": 24.5717606 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:type": "RO:urban",
+    "maxweight": "7.5",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 333923004,
+  "bounds": {
+    "minlat": 46.5334960,
+    "minlon": 24.5716632,
+    "maxlat": 46.5335311,
+    "maxlon": 24.5718122
+  },
+  "geometry": [
+    { "lat": 46.5334960, "lon": 24.5718122 },
+    { "lat": 46.5335004, "lon": 24.5718078 },
+    { "lat": 46.5335043, "lon": 24.5718016 },
+    { "lat": 46.5335219, "lon": 24.5717670 },
+    { "lat": 46.5335311, "lon": 24.5717262 },
+    { "lat": 46.5335310, "lon": 24.5716832 },
+    { "lat": 46.5335277, "lon": 24.5716632 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:type": "RO:urban",
+    "maxweight": "7.5",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 438989405,
+  "bounds": {
+    "minlat": 46.5375036,
+    "minlon": 24.6015180,
+    "maxlat": 46.5416723,
+    "maxlon": 24.6104345
+  },
+  "geometry": [
+    { "lat": 46.5375036, "lon": 24.6015180 },
+    { "lat": 46.5376023, "lon": 24.6017489 },
+    { "lat": 46.5377196, "lon": 24.6020161 },
+    { "lat": 46.5377333, "lon": 24.6020473 },
+    { "lat": 46.5377672, "lon": 24.6021246 },
+    { "lat": 46.5380715, "lon": 24.6027354 },
+    { "lat": 46.5383009, "lon": 24.6032399 },
+    { "lat": 46.5383139, "lon": 24.6032661 },
+    { "lat": 46.5388018, "lon": 24.6042569 },
+    { "lat": 46.5390499, "lon": 24.6047939 },
+    { "lat": 46.5392454, "lon": 24.6052170 },
+    { "lat": 46.5392786, "lon": 24.6052862 },
+    { "lat": 46.5393921, "lon": 24.6055231 },
+    { "lat": 46.5394744, "lon": 24.6056989 },
+    { "lat": 46.5396989, "lon": 24.6061790 },
+    { "lat": 46.5400456, "lon": 24.6069443 },
+    { "lat": 46.5400569, "lon": 24.6069679 },
+    { "lat": 46.5400711, "lon": 24.6069975 },
+    { "lat": 46.5403075, "lon": 24.6074919 },
+    { "lat": 46.5413518, "lon": 24.6097548 },
+    { "lat": 46.5416723, "lon": 24.6104345 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Strada Livezeni",
+    "oneway": "no",
+    "ref": "DJ135",
+    "reg_ref": "DJ135",
+    "sidewalk": "both",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2019_May_Schumy@peundemerg.ro"
+  }
+},
+{
+  "type": "way",
+  "id": 504044520,
+  "bounds": {
+    "minlat": 46.5519008,
+    "minlon": 24.5555088,
+    "maxlat": 46.5549065,
+    "maxlon": 24.5610076
+  },
+  "geometry": [
+    { "lat": 46.5549065, "lon": 24.5610076 },
+    { "lat": 46.5548647, "lon": 24.5609372 },
+    { "lat": 46.5548425, "lon": 24.5608998 },
+    { "lat": 46.5532575, "lon": 24.5582280 },
+    { "lat": 46.5532428, "lon": 24.5582026 },
+    { "lat": 46.5529977, "lon": 24.5578225 },
+    { "lat": 46.5527000, "lon": 24.5571309 },
+    { "lat": 46.5523052, "lon": 24.5562860 },
+    { "lat": 46.5521116, "lon": 24.5558515 },
+    { "lat": 46.5520387, "lon": 24.5557241 },
+    { "lat": 46.5519575, "lon": 24.5555927 },
+    { "lat": 46.5519008, "lon": 24.5555088 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 695614758,
+  "bounds": {
+    "minlat": 46.5343436,
+    "minlon": 24.5827132,
+    "maxlat": 46.5345784,
+    "maxlon": 24.5829128
+  },
+  "geometry": [
+    { "lat": 46.5343436, "lon": 24.5827132 },
+    { "lat": 46.5345617, "lon": 24.5828986 },
+    { "lat": 46.5345784, "lon": 24.5829128 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "5",
+    "lanes:backward": "2",
+    "lanes:forward": "3",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 697240628,
+  "bounds": {
+    "minlat": 46.5335504,
+    "minlon": 24.5678746,
+    "maxlat": 46.5336343,
+    "maxlon": 24.5710471
+  },
+  "geometry": [
+    { "lat": 46.5336116, "lon": 24.5678746 },
+    { "lat": 46.5336237, "lon": 24.5682013 },
+    { "lat": 46.5336316, "lon": 24.5684148 },
+    { "lat": 46.5336343, "lon": 24.5687898 },
+    { "lat": 46.5336333, "lon": 24.5689196 },
+    { "lat": 46.5336189, "lon": 24.5694925 },
+    { "lat": 46.5336052, "lon": 24.5700029 },
+    { "lat": 46.5335964, "lon": 24.5702626 },
+    { "lat": 46.5335728, "lon": 24.5708218 },
+    { "lat": 46.5335504, "lon": 24.5710471 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 830763652,
+  "bounds": {
+    "minlat": 46.5294293,
+    "minlon": 24.5468230,
+    "maxlat": 46.5295341,
+    "maxlon": 24.5469467
+  },
+  "geometry": [
+    { "lat": 46.5294293, "lon": 24.5469467 },
+    { "lat": 46.5295341, "lon": 24.5468230 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 835738665,
+  "bounds": {
+    "minlat": 46.5374908,
+    "minlon": 24.5528336,
+    "maxlat": 46.5392490,
+    "maxlon": 24.5528757
+  },
+  "geometry": [
+    { "lat": 46.5392490, "lon": 24.5528336 },
+    { "lat": 46.5390421, "lon": 24.5528634 },
+    { "lat": 46.5383608, "lon": 24.5528736 },
+    { "lat": 46.5374908, "lon": 24.5528757 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "3.5",
+    "name": "Strada Madách Imre",
+    "name:hu": "Madách Imre utca",
+    "name:ro": "Strada Madách Imre",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "smoothness": "good",
+    "source:width": "ARCore",
+    "surface": "asphalt",
+    "surface_survey": "2024JUN_",
+    "width": "6.9"
+  }
+},
+{
+  "type": "way",
+  "id": 844391831,
+  "bounds": {
+    "minlat": 46.5330005,
+    "minlon": 24.5732458,
+    "maxlat": 46.5332362,
+    "maxlon": 24.5803984
+  },
+  "geometry": [
+    { "lat": 46.5331962, "lon": 24.5732458 },
+    { "lat": 46.5330637, "lon": 24.5741060 },
+    { "lat": 46.5330273, "lon": 24.5744583 },
+    { "lat": 46.5330054, "lon": 24.5748120 },
+    { "lat": 46.5330005, "lon": 24.5750955 },
+    { "lat": 46.5330084, "lon": 24.5753140 },
+    { "lat": 46.5330160, "lon": 24.5755264 },
+    { "lat": 46.5330204, "lon": 24.5755996 },
+    { "lat": 46.5330232, "lon": 24.5756866 },
+    { "lat": 46.5330261, "lon": 24.5757753 },
+    { "lat": 46.5330346, "lon": 24.5760295 },
+    { "lat": 46.5330397, "lon": 24.5762887 },
+    { "lat": 46.5330471, "lon": 24.5764441 },
+    { "lat": 46.5330519, "lon": 24.5765433 },
+    { "lat": 46.5330633, "lon": 24.5767811 },
+    { "lat": 46.5330676, "lon": 24.5768713 },
+    { "lat": 46.5330743, "lon": 24.5770124 },
+    { "lat": 46.5330796, "lon": 24.5771319 },
+    { "lat": 46.5330849, "lon": 24.5772499 },
+    { "lat": 46.5330937, "lon": 24.5774475 },
+    { "lat": 46.5330983, "lon": 24.5775510 },
+    { "lat": 46.5331096, "lon": 24.5777496 },
+    { "lat": 46.5331111, "lon": 24.5777810 },
+    { "lat": 46.5331191, "lon": 24.5779471 },
+    { "lat": 46.5331226, "lon": 24.5780220 },
+    { "lat": 46.5331325, "lon": 24.5782280 },
+    { "lat": 46.5331341, "lon": 24.5782612 },
+    { "lat": 46.5331436, "lon": 24.5784600 },
+    { "lat": 46.5331454, "lon": 24.5784978 },
+    { "lat": 46.5331567, "lon": 24.5787335 },
+    { "lat": 46.5331675, "lon": 24.5789586 },
+    { "lat": 46.5331745, "lon": 24.5791046 },
+    { "lat": 46.5331820, "lon": 24.5792672 },
+    { "lat": 46.5331905, "lon": 24.5794682 },
+    { "lat": 46.5331933, "lon": 24.5795349 },
+    { "lat": 46.5332004, "lon": 24.5796971 },
+    { "lat": 46.5332037, "lon": 24.5797729 },
+    { "lat": 46.5332110, "lon": 24.5799406 },
+    { "lat": 46.5332143, "lon": 24.5800160 },
+    { "lat": 46.5332277, "lon": 24.5802491 },
+    { "lat": 46.5332362, "lon": 24.5803984 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 862956126,
+  "bounds": {
+    "minlat": 46.5336036,
+    "minlon": 24.5655554,
+    "maxlat": 46.5352952,
+    "maxlon": 24.5671631
+  },
+  "geometry": [
+    { "lat": 46.5352952, "lon": 24.5656479 },
+    { "lat": 46.5351294, "lon": 24.5656280 },
+    { "lat": 46.5348509, "lon": 24.5655946 },
+    { "lat": 46.5348065, "lon": 24.5655893 },
+    { "lat": 46.5345640, "lon": 24.5655668 },
+    { "lat": 46.5343773, "lon": 24.5655554 },
+    { "lat": 46.5342044, "lon": 24.5655888 },
+    { "lat": 46.5340687, "lon": 24.5656682 },
+    { "lat": 46.5339253, "lon": 24.5658052 },
+    { "lat": 46.5337985, "lon": 24.5659765 },
+    { "lat": 46.5337150, "lon": 24.5661987 },
+    { "lat": 46.5336564, "lon": 24.5664208 },
+    { "lat": 46.5336316, "lon": 24.5666263 },
+    { "lat": 46.5336036, "lon": 24.5671631 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 862956127,
+  "bounds": {
+    "minlat": 46.5336036,
+    "minlon": 24.5671631,
+    "maxlat": 46.5336116,
+    "maxlon": 24.5678746
+  },
+  "geometry": [
+    { "lat": 46.5336036, "lon": 24.5671631 },
+    { "lat": 46.5336116, "lon": 24.5678746 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 862984185,
+  "bounds": {
+    "minlat": 46.5345784,
+    "minlon": 24.5829128,
+    "maxlat": 46.5348271,
+    "maxlon": 24.5831231
+  },
+  "geometry": [
+    { "lat": 46.5345784, "lon": 24.5829128 },
+    { "lat": 46.5347521, "lon": 24.5830597 },
+    { "lat": 46.5348271, "lon": 24.5831231 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "5",
+    "lanes:backward": "2",
+    "lanes:forward": "3",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 890496117,
+  "bounds": {
+    "minlat": 46.5356991,
+    "minlon": 24.5656995,
+    "maxlat": 46.5358365,
+    "maxlon": 24.5657194
+  },
+  "geometry": [
+    { "lat": 46.5356991, "lon": 24.5656995 },
+    { "lat": 46.5358365, "lon": 24.5657194 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "3.5",
+    "name": "Strada Budai Nagy Antal",
+    "name:hu": "Budai Nagy Antal utca",
+    "name:ro": "Strada Budai Nagy Antal",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 907154224,
+  "bounds": {
+    "minlat": 46.5544233,
+    "minlon": 24.5512319,
+    "maxlat": 46.5568069,
+    "maxlon": 24.5566904
+  },
+  "geometry": [
+    { "lat": 46.5544233, "lon": 24.5512319 },
+    { "lat": 46.5544375, "lon": 24.5512837 },
+    { "lat": 46.5545352, "lon": 24.5515707 },
+    { "lat": 46.5546302, "lon": 24.5518617 },
+    { "lat": 46.5546925, "lon": 24.5521118 },
+    { "lat": 46.5549504, "lon": 24.5531664 },
+    { "lat": 46.5551079, "lon": 24.5535555 },
+    { "lat": 46.5556992, "lon": 24.5546456 },
+    { "lat": 46.5563114, "lon": 24.5557147 },
+    { "lat": 46.5568069, "lon": 24.5566904 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "embankment": "yes",
+    "foot": "designated",
+    "highway": "footway",
+    "horse": "yes",
+    "name": "Dig Mureș",
+    "name:hu": "töltés",
+    "segregated": "no",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 911567187,
+  "bounds": {
+    "minlat": 46.5512722,
+    "minlon": 24.5547330,
+    "maxlat": 46.5519008,
+    "maxlon": 24.5555088
+  },
+  "geometry": [
+    { "lat": 46.5519008, "lon": 24.5555088 },
+    { "lat": 46.5518478, "lon": 24.5554304 },
+    { "lat": 46.5517445, "lon": 24.5552950 },
+    { "lat": 46.5515656, "lon": 24.5550670 },
+    { "lat": 46.5512984, "lon": 24.5547608 },
+    { "lat": 46.5512722, "lon": 24.5547330 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "service",
+    "name": "Pasajul Bürger Albert",
+    "name:hu": "Bürger Albert Kőz",
+    "name:ro": "Pasajul Bürger Albert",
+    "segregated": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 912561856,
+  "bounds": {
+    "minlat": 46.5310899,
+    "minlon": 24.5498072,
+    "maxlat": 46.5313869,
+    "maxlon": 24.5507034
+  },
+  "geometry": [
+    { "lat": 46.5310899, "lon": 24.5498072 },
+    { "lat": 46.5311600, "lon": 24.5498957 },
+    { "lat": 46.5311900, "lon": 24.5499377 },
+    { "lat": 46.5312375, "lon": 24.5500043 },
+    { "lat": 46.5313224, "lon": 24.5501411 },
+    { "lat": 46.5313722, "lon": 24.5502377 },
+    { "lat": 46.5313869, "lon": 24.5503436 },
+    { "lat": 46.5313823, "lon": 24.5504469 },
+    { "lat": 46.5313519, "lon": 24.5505501 },
+    { "lat": 46.5313076, "lon": 24.5506226 },
+    { "lat": 46.5312550, "lon": 24.5506708 },
+    { "lat": 46.5311692, "lon": 24.5507003 },
+    { "lat": 46.5311408, "lon": 24.5507034 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 912561857,
+  "bounds": {
+    "minlat": 46.5308375,
+    "minlon": 24.5491303,
+    "maxlat": 46.5317006,
+    "maxlon": 24.5500848
+  },
+  "geometry": [
+    { "lat": 46.5317006, "lon": 24.5500848 },
+    { "lat": 46.5316809, "lon": 24.5500644 },
+    { "lat": 46.5314548, "lon": 24.5498305 },
+    { "lat": 46.5313726, "lon": 24.5497455 },
+    { "lat": 46.5313216, "lon": 24.5496829 },
+    { "lat": 46.5312366, "lon": 24.5495785 },
+    { "lat": 46.5312110, "lon": 24.5495514 },
+    { "lat": 46.5310231, "lon": 24.5493518 },
+    { "lat": 46.5308375, "lon": 24.5491303 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 912561860,
+  "bounds": {
+    "minlat": 46.5330169,
+    "minlon": 24.5511746,
+    "maxlat": 46.5337262,
+    "maxlon": 24.5525389
+  },
+  "geometry": [
+    { "lat": 46.5337262, "lon": 24.5525389 },
+    { "lat": 46.5337095, "lon": 24.5525142 },
+    { "lat": 46.5335389, "lon": 24.5522621 },
+    { "lat": 46.5332331, "lon": 24.5517725 },
+    { "lat": 46.5330458, "lon": 24.5514735 },
+    { "lat": 46.5330169, "lon": 24.5513622 },
+    { "lat": 46.5330291, "lon": 24.5512748 },
+    { "lat": 46.5330838, "lon": 24.5511746 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 912561862,
+  "bounds": {
+    "minlat": 46.5322890,
+    "minlon": 24.5511129,
+    "maxlat": 46.5336132,
+    "maxlon": 24.5527227
+  },
+  "geometry": [
+    { "lat": 46.5322890, "lon": 24.5511129 },
+    { "lat": 46.5324466, "lon": 24.5513045 },
+    { "lat": 46.5326214, "lon": 24.5515164 },
+    { "lat": 46.5328479, "lon": 24.5517933 },
+    { "lat": 46.5330382, "lon": 24.5520226 },
+    { "lat": 46.5331980, "lon": 24.5522151 },
+    { "lat": 46.5334850, "lon": 24.5525739 },
+    { "lat": 46.5335947, "lon": 24.5527012 },
+    { "lat": 46.5336132, "lon": 24.5527227 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 932104509,
+  "bounds": {
+    "minlat": 46.5543938,
+    "minlon": 24.5506744,
+    "maxlat": 46.5544934,
+    "maxlon": 24.5512319
+  },
+  "geometry": [
+    { "lat": 46.5544934, "lon": 24.5506744 },
+    { "lat": 46.5544817, "lon": 24.5506749 },
+    { "lat": 46.5544292, "lon": 24.5507244 },
+    { "lat": 46.5543938, "lon": 24.5509732 },
+    { "lat": 46.5543942, "lon": 24.5511254 },
+    { "lat": 46.5544233, "lon": 24.5512319 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "embankment": "yes",
+    "foot": "designated",
+    "highway": "footway",
+    "horse": "yes",
+    "name": "Dig Mureș",
+    "name:hu": "töltés",
+    "segregated": "no",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 949023319,
+  "bounds": {
+    "minlat": 46.5358365,
+    "minlon": 24.5657194,
+    "maxlat": 46.5358671,
+    "maxlon": 24.5657241
+  },
+  "geometry": [
+    { "lat": 46.5358365, "lon": 24.5657194 },
+    { "lat": 46.5358492, "lon": 24.5657215 },
+    { "lat": 46.5358671, "lon": 24.5657241 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "3.5",
+    "name": "Strada Budai Nagy Antal",
+    "name:hu": "Budai Nagy Antal utca",
+    "name:ro": "Strada Budai Nagy Antal",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 949479466,
+  "bounds": {
+    "minlat": 46.5332362,
+    "minlon": 24.5803984,
+    "maxlat": 46.5343436,
+    "maxlon": 24.5827132
+  },
+  "geometry": [
+    { "lat": 46.5332362, "lon": 24.5803984 },
+    { "lat": 46.5332406, "lon": 24.5804384 },
+    { "lat": 46.5332720, "lon": 24.5807273 },
+    { "lat": 46.5332734, "lon": 24.5807401 },
+    { "lat": 46.5333104, "lon": 24.5809679 },
+    { "lat": 46.5333254, "lon": 24.5810345 },
+    { "lat": 46.5333534, "lon": 24.5811586 },
+    { "lat": 46.5333570, "lon": 24.5811748 },
+    { "lat": 46.5333594, "lon": 24.5811854 },
+    { "lat": 46.5334067, "lon": 24.5813426 },
+    { "lat": 46.5334656, "lon": 24.5814985 },
+    { "lat": 46.5334773, "lon": 24.5815282 },
+    { "lat": 46.5335044, "lon": 24.5815914 },
+    { "lat": 46.5335413, "lon": 24.5816771 },
+    { "lat": 46.5335971, "lon": 24.5817927 },
+    { "lat": 46.5336652, "lon": 24.5819156 },
+    { "lat": 46.5337453, "lon": 24.5820350 },
+    { "lat": 46.5338627, "lon": 24.5821982 },
+    { "lat": 46.5339418, "lon": 24.5823083 },
+    { "lat": 46.5340433, "lon": 24.5824187 },
+    { "lat": 46.5341038, "lon": 24.5824845 },
+    { "lat": 46.5342184, "lon": 24.5825961 },
+    { "lat": 46.5342368, "lon": 24.5826140 },
+    { "lat": 46.5342866, "lon": 24.5826617 },
+    { "lat": 46.5343017, "lon": 24.5826759 },
+    { "lat": 46.5343130, "lon": 24.5826866 },
+    { "lat": 46.5343436, "lon": 24.5827132 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1019061750,
+  "bounds": {
+    "minlat": 46.5394161,
+    "minlon": 24.5585354,
+    "maxlat": 46.5396019,
+    "maxlon": 24.5588193
+  },
+  "geometry": [
+    { "lat": 46.5394161, "lon": 24.5585354 },
+    { "lat": 46.5395210, "lon": 24.5585817 },
+    { "lat": 46.5395729, "lon": 24.5586648 },
+    { "lat": 46.5395936, "lon": 24.5587590 },
+    { "lat": 46.5396019, "lon": 24.5588193 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1019076475,
+  "bounds": {
+    "minlat": 46.5081162,
+    "minlon": 24.5218687,
+    "maxlat": 46.5170699,
+    "maxlon": 24.5322213
+  },
+  "geometry": [
+    { "lat": 46.5170699, "lon": 24.5218687 },
+    { "lat": 46.5169422, "lon": 24.5220216 },
+    { "lat": 46.5160661, "lon": 24.5230908 },
+    { "lat": 46.5155505, "lon": 24.5237277 },
+    { "lat": 46.5150563, "lon": 24.5243385 },
+    { "lat": 46.5146707, "lon": 24.5247947 },
+    { "lat": 46.5145045, "lon": 24.5250015 },
+    { "lat": 46.5141170, "lon": 24.5254702 },
+    { "lat": 46.5140283, "lon": 24.5255753 },
+    { "lat": 46.5138874, "lon": 24.5257245 },
+    { "lat": 46.5138503, "lon": 24.5257615 },
+    { "lat": 46.5138206, "lon": 24.5257856 },
+    { "lat": 46.5137818, "lon": 24.5258038 },
+    { "lat": 46.5137309, "lon": 24.5258234 },
+    { "lat": 46.5136782, "lon": 24.5258336 },
+    { "lat": 46.5134155, "lon": 24.5258227 },
+    { "lat": 46.5122520, "lon": 24.5256269 },
+    { "lat": 46.5122182, "lon": 24.5256203 },
+    { "lat": 46.5121209, "lon": 24.5256014 },
+    { "lat": 46.5119884, "lon": 24.5255756 },
+    { "lat": 46.5118329, "lon": 24.5255530 },
+    { "lat": 46.5116260, "lon": 24.5255160 },
+    { "lat": 46.5112273, "lon": 24.5254314 },
+    { "lat": 46.5111455, "lon": 24.5254105 },
+    { "lat": 46.5110470, "lon": 24.5253918 },
+    { "lat": 46.5108072, "lon": 24.5253628 },
+    { "lat": 46.5105890, "lon": 24.5253587 },
+    { "lat": 46.5105294, "lon": 24.5253748 },
+    { "lat": 46.5104996, "lon": 24.5253885 },
+    { "lat": 46.5104710, "lon": 24.5253984 },
+    { "lat": 46.5104276, "lon": 24.5254326 },
+    { "lat": 46.5103595, "lon": 24.5255131 },
+    { "lat": 46.5102767, "lon": 24.5256275 },
+    { "lat": 46.5101966, "lon": 24.5257436 },
+    { "lat": 46.5101077, "lon": 24.5259029 },
+    { "lat": 46.5100278, "lon": 24.5260659 },
+    { "lat": 46.5096305, "lon": 24.5270276 },
+    { "lat": 46.5095656, "lon": 24.5272120 },
+    { "lat": 46.5095178, "lon": 24.5273694 },
+    { "lat": 46.5094857, "lon": 24.5274870 },
+    { "lat": 46.5094688, "lon": 24.5275656 },
+    { "lat": 46.5094545, "lon": 24.5276442 },
+    { "lat": 46.5094321, "lon": 24.5277840 },
+    { "lat": 46.5093907, "lon": 24.5281304 },
+    { "lat": 46.5093137, "lon": 24.5288401 },
+    { "lat": 46.5092671, "lon": 24.5292299 },
+    { "lat": 46.5092468, "lon": 24.5293541 },
+    { "lat": 46.5092270, "lon": 24.5294429 },
+    { "lat": 46.5092094, "lon": 24.5295057 },
+    { "lat": 46.5091937, "lon": 24.5295549 },
+    { "lat": 46.5091567, "lon": 24.5296740 },
+    { "lat": 46.5091235, "lon": 24.5297728 },
+    { "lat": 46.5090877, "lon": 24.5298651 },
+    { "lat": 46.5089586, "lon": 24.5302230 },
+    { "lat": 46.5089313, "lon": 24.5303064 },
+    { "lat": 46.5088966, "lon": 24.5304368 },
+    { "lat": 46.5088818, "lon": 24.5304884 },
+    { "lat": 46.5087479, "lon": 24.5310004 },
+    { "lat": 46.5086975, "lon": 24.5311294 },
+    { "lat": 46.5086607, "lon": 24.5312136 },
+    { "lat": 46.5086392, "lon": 24.5312641 },
+    { "lat": 46.5086131, "lon": 24.5313248 },
+    { "lat": 46.5084268, "lon": 24.5316674 },
+    { "lat": 46.5083035, "lon": 24.5318726 },
+    { "lat": 46.5081162, "lon": 24.5322213 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1019397816,
+  "bounds": {
+    "minlat": 46.5408456,
+    "minlon": 24.5436726,
+    "maxlat": 46.5415984,
+    "maxlon": 24.5446243
+  },
+  "geometry": [
+    { "lat": 46.5408456, "lon": 24.5446243 },
+    { "lat": 46.5410775, "lon": 24.5443591 },
+    { "lat": 46.5415725, "lon": 24.5437066 },
+    { "lat": 46.5415984, "lon": 24.5436726 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1019397821,
+  "bounds": {
+    "minlat": 46.5424945,
+    "minlon": 24.5418153,
+    "maxlat": 46.5425027,
+    "maxlon": 24.5418651
+  },
+  "geometry": [
+    { "lat": 46.5425027, "lon": 24.5418153 },
+    { "lat": 46.5424982, "lon": 24.5418428 },
+    { "lat": 46.5424945, "lon": 24.5418651 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1019397822,
+  "bounds": {
+    "minlat": 46.5426467,
+    "minlon": 24.5418603,
+    "maxlat": 46.5426558,
+    "maxlon": 24.5419115
+  },
+  "geometry": [
+    { "lat": 46.5426467, "lon": 24.5419115 },
+    { "lat": 46.5426511, "lon": 24.5418867 },
+    { "lat": 46.5426558, "lon": 24.5418603 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1019653892,
+  "bounds": {
+    "minlat": 46.5311261,
+    "minlon": 24.5507920,
+    "maxlat": 46.5322550,
+    "maxlon": 24.5510758
+  },
+  "geometry": [
+    { "lat": 46.5322550, "lon": 24.5510758 },
+    { "lat": 46.5321416, "lon": 24.5509525 },
+    { "lat": 46.5320028, "lon": 24.5508505 },
+    { "lat": 46.5319119, "lon": 24.5508090 },
+    { "lat": 46.5317306, "lon": 24.5507920 },
+    { "lat": 46.5315555, "lon": 24.5507984 },
+    { "lat": 46.5314873, "lon": 24.5508070 },
+    { "lat": 46.5313611, "lon": 24.5508344 },
+    { "lat": 46.5312292, "lon": 24.5508532 },
+    { "lat": 46.5311261, "lon": 24.5508736 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1019663996,
+  "bounds": {
+    "minlat": 46.5290620,
+    "minlon": 24.5468501,
+    "maxlat": 46.5305595,
+    "maxlon": 24.5491516
+  },
+  "geometry": [
+    { "lat": 46.5290620, "lon": 24.5468501 },
+    { "lat": 46.5290993, "lon": 24.5468940 },
+    { "lat": 46.5291676, "lon": 24.5469595 },
+    { "lat": 46.5294072, "lon": 24.5474015 },
+    { "lat": 46.5297552, "lon": 24.5479878 },
+    { "lat": 46.5300644, "lon": 24.5484523 },
+    { "lat": 46.5305008, "lon": 24.5490678 },
+    { "lat": 46.5305595, "lon": 24.5491516 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021068832,
+  "bounds": {
+    "minlat": 46.5281358,
+    "minlon": 24.5443179,
+    "maxlat": 46.5289140,
+    "maxlon": 24.5459923
+  },
+  "geometry": [
+    { "lat": 46.5289140, "lon": 24.5459923 },
+    { "lat": 46.5288310, "lon": 24.5458126 },
+    { "lat": 46.5285055, "lon": 24.5450855 },
+    { "lat": 46.5284631, "lon": 24.5449907 },
+    { "lat": 46.5282046, "lon": 24.5444691 },
+    { "lat": 46.5281358, "lon": 24.5443179 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111031,
+  "bounds": {
+    "minlat": 46.5177347,
+    "minlon": 24.5231667,
+    "maxlat": 46.5182096,
+    "maxlon": 24.5241510
+  },
+  "geometry": [
+    { "lat": 46.5177347, "lon": 24.5231667 },
+    { "lat": 46.5177882, "lon": 24.5232778 },
+    { "lat": 46.5182096, "lon": 24.5241510 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111032,
+  "bounds": {
+    "minlat": 46.5182584,
+    "minlon": 24.5242537,
+    "maxlat": 46.5188639,
+    "maxlon": 24.5255045
+  },
+  "geometry": [
+    { "lat": 46.5182584, "lon": 24.5242537 },
+    { "lat": 46.5184094, "lon": 24.5245659 },
+    { "lat": 46.5185611, "lon": 24.5248791 },
+    { "lat": 46.5186822, "lon": 24.5251294 },
+    { "lat": 46.5187588, "lon": 24.5252874 },
+    { "lat": 46.5188639, "lon": 24.5255045 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111035,
+  "bounds": {
+    "minlat": 46.5189126,
+    "minlon": 24.5255990,
+    "maxlat": 46.5220585,
+    "maxlon": 24.5319686
+  },
+  "geometry": [
+    { "lat": 46.5189126, "lon": 24.5255990 },
+    { "lat": 46.5190614, "lon": 24.5258877 },
+    { "lat": 46.5194204, "lon": 24.5266116 },
+    { "lat": 46.5196359, "lon": 24.5270490 },
+    { "lat": 46.5196921, "lon": 24.5271610 },
+    { "lat": 46.5198187, "lon": 24.5274171 },
+    { "lat": 46.5198864, "lon": 24.5275534 },
+    { "lat": 46.5201251, "lon": 24.5280339 },
+    { "lat": 46.5202642, "lon": 24.5283139 },
+    { "lat": 46.5206073, "lon": 24.5290034 },
+    { "lat": 46.5208767, "lon": 24.5295449 },
+    { "lat": 46.5210839, "lon": 24.5299586 },
+    { "lat": 46.5212866, "lon": 24.5303634 },
+    { "lat": 46.5213727, "lon": 24.5305352 },
+    { "lat": 46.5214194, "lon": 24.5306283 },
+    { "lat": 46.5214641, "lon": 24.5307174 },
+    { "lat": 46.5215622, "lon": 24.5309131 },
+    { "lat": 46.5219929, "lon": 24.5318115 },
+    { "lat": 46.5220328, "lon": 24.5319005 },
+    { "lat": 46.5220585, "lon": 24.5319686 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111036,
+  "bounds": {
+    "minlat": 46.5231439,
+    "minlon": 24.5341412,
+    "maxlat": 46.5239431,
+    "maxlon": 24.5357675
+  },
+  "geometry": [
+    { "lat": 46.5231439, "lon": 24.5341412 },
+    { "lat": 46.5234538, "lon": 24.5347740 },
+    { "lat": 46.5236102, "lon": 24.5350916 },
+    { "lat": 46.5236237, "lon": 24.5351190 },
+    { "lat": 46.5237940, "lon": 24.5354647 },
+    { "lat": 46.5238828, "lon": 24.5356450 },
+    { "lat": 46.5239431, "lon": 24.5357675 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111042,
+  "bounds": {
+    "minlat": 46.5240056,
+    "minlon": 24.5358884,
+    "maxlat": 46.5258966,
+    "maxlon": 24.5397361
+  },
+  "geometry": [
+    { "lat": 46.5240056, "lon": 24.5358884 },
+    { "lat": 46.5241997, "lon": 24.5362789 },
+    { "lat": 46.5243099, "lon": 24.5365005 },
+    { "lat": 46.5244332, "lon": 24.5367486 },
+    { "lat": 46.5247533, "lon": 24.5374077 },
+    { "lat": 46.5248027, "lon": 24.5375087 },
+    { "lat": 46.5249795, "lon": 24.5378736 },
+    { "lat": 46.5255562, "lon": 24.5389726 },
+    { "lat": 46.5258261, "lon": 24.5395224 },
+    { "lat": 46.5258911, "lon": 24.5396838 },
+    { "lat": 46.5258966, "lon": 24.5397120 },
+    { "lat": 46.5258906, "lon": 24.5397361 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111043,
+  "bounds": {
+    "minlat": 46.5259469,
+    "minlon": 24.5398201,
+    "maxlat": 46.5260184,
+    "maxlon": 24.5399219
+  },
+  "geometry": [
+    { "lat": 46.5259469, "lon": 24.5398201 },
+    { "lat": 46.5259680, "lon": 24.5398501 },
+    { "lat": 46.5260184, "lon": 24.5399219 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "layer": "1",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111044,
+  "bounds": {
+    "minlat": 46.5260184,
+    "minlon": 24.5399219,
+    "maxlat": 46.5271135,
+    "maxlon": 24.5426105
+  },
+  "geometry": [
+    { "lat": 46.5260184, "lon": 24.5399219 },
+    { "lat": 46.5261137, "lon": 24.5400765 },
+    { "lat": 46.5262383, "lon": 24.5403618 },
+    { "lat": 46.5264077, "lon": 24.5408265 },
+    { "lat": 46.5267592, "lon": 24.5418276 },
+    { "lat": 46.5268571, "lon": 24.5420467 },
+    { "lat": 46.5268758, "lon": 24.5420876 },
+    { "lat": 46.5269015, "lon": 24.5421437 },
+    { "lat": 46.5270543, "lon": 24.5424775 },
+    { "lat": 46.5271135, "lon": 24.5426105 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111051,
+  "bounds": {
+    "minlat": 46.5306406,
+    "minlon": 24.5492540,
+    "maxlat": 46.5310899,
+    "maxlon": 24.5498072
+  },
+  "geometry": [
+    { "lat": 46.5306406, "lon": 24.5492540 },
+    { "lat": 46.5307655, "lon": 24.5494184 },
+    { "lat": 46.5310712, "lon": 24.5497848 },
+    { "lat": 46.5310899, "lon": 24.5498072 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111054,
+  "bounds": {
+    "minlat": 46.5299617,
+    "minlon": 24.5478706,
+    "maxlat": 46.5307654,
+    "maxlon": 24.5490329
+  },
+  "geometry": [
+    { "lat": 46.5307654, "lon": 24.5490329 },
+    { "lat": 46.5306443, "lon": 24.5488643 },
+    { "lat": 46.5303964, "lon": 24.5485268 },
+    { "lat": 46.5301726, "lon": 24.5482219 },
+    { "lat": 46.5299617, "lon": 24.5478706 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111058,
+  "bounds": {
+    "minlat": 46.5294293,
+    "minlon": 24.5469467,
+    "maxlat": 46.5298301,
+    "maxlon": 24.5476614
+  },
+  "geometry": [
+    { "lat": 46.5298301, "lon": 24.5476614 },
+    { "lat": 46.5295464, "lon": 24.5471861 },
+    { "lat": 46.5294293, "lon": 24.5469467 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111064,
+  "bounds": {
+    "minlat": 46.5250150,
+    "minlon": 24.5374016,
+    "maxlat": 46.5260676,
+    "maxlon": 24.5394979
+  },
+  "geometry": [
+    { "lat": 46.5260676, "lon": 24.5394979 },
+    { "lat": 46.5259903, "lon": 24.5393412 },
+    { "lat": 46.5257661, "lon": 24.5388975 },
+    { "lat": 46.5254193, "lon": 24.5382112 },
+    { "lat": 46.5250150, "lon": 24.5374016 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111065,
+  "bounds": {
+    "minlat": 46.5261104,
+    "minlon": 24.5395847,
+    "maxlat": 46.5261870,
+    "maxlon": 24.5397380
+  },
+  "geometry": [
+    { "lat": 46.5261870, "lon": 24.5397380 },
+    { "lat": 46.5261444, "lon": 24.5396528 },
+    { "lat": 46.5261104, "lon": 24.5395847 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "layer": "1",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021111070,
+  "bounds": {
+    "minlat": 46.5199586,
+    "minlon": 24.5271845,
+    "maxlat": 46.5211367,
+    "maxlon": 24.5296029
+  },
+  "geometry": [
+    { "lat": 46.5211367, "lon": 24.5296029 },
+    { "lat": 46.5211037, "lon": 24.5295374 },
+    { "lat": 46.5207417, "lon": 24.5288411 },
+    { "lat": 46.5206544, "lon": 24.5286676 },
+    { "lat": 46.5204804, "lon": 24.5283216 },
+    { "lat": 46.5202021, "lon": 24.5277682 },
+    { "lat": 46.5199586, "lon": 24.5273117 },
+    { "lat": 46.5199608, "lon": 24.5272464 },
+    { "lat": 46.5199844, "lon": 24.5271845 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021114012,
+  "bounds": {
+    "minlat": 46.5172603,
+    "minlon": 24.5218454,
+    "maxlat": 46.5199171,
+    "maxlon": 24.5270981
+  },
+  "geometry": [
+    { "lat": 46.5199171, "lon": 24.5270736 },
+    { "lat": 46.5198576, "lon": 24.5270981 },
+    { "lat": 46.5198060, "lon": 24.5270508 },
+    { "lat": 46.5197483, "lon": 24.5269363 },
+    { "lat": 46.5196268, "lon": 24.5266818 },
+    { "lat": 46.5195020, "lon": 24.5264247 },
+    { "lat": 46.5190913, "lon": 24.5255638 },
+    { "lat": 46.5187413, "lon": 24.5248235 },
+    { "lat": 46.5180175, "lon": 24.5233248 },
+    { "lat": 46.5179228, "lon": 24.5231381 },
+    { "lat": 46.5177860, "lon": 24.5228682 },
+    { "lat": 46.5176692, "lon": 24.5226271 },
+    { "lat": 46.5176059, "lon": 24.5224934 },
+    { "lat": 46.5174404, "lon": 24.5221750 },
+    { "lat": 46.5174207, "lon": 24.5221392 },
+    { "lat": 46.5173436, "lon": 24.5219980 },
+    { "lat": 46.5172603, "lon": 24.5218454 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "cycleway:width": "1",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123888,
+  "bounds": {
+    "minlat": 46.5337262,
+    "minlon": 24.5525389,
+    "maxlat": 46.5344740,
+    "maxlon": 24.5535122
+  },
+  "geometry": [
+    { "lat": 46.5344740, "lon": 24.5535122 },
+    { "lat": 46.5341107, "lon": 24.5530854 },
+    { "lat": 46.5337988, "lon": 24.5526528 },
+    { "lat": 46.5337262, "lon": 24.5525389 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123889,
+  "bounds": {
+    "minlat": 46.5345610,
+    "minlon": 24.5536124,
+    "maxlat": 46.5362050,
+    "maxlon": 24.5557704
+  },
+  "geometry": [
+    { "lat": 46.5362050, "lon": 24.5557704 },
+    { "lat": 46.5361393, "lon": 24.5557235 },
+    { "lat": 46.5360153, "lon": 24.5555633 },
+    { "lat": 46.5358639, "lon": 24.5553558 },
+    { "lat": 46.5356461, "lon": 24.5550572 },
+    { "lat": 46.5353811, "lon": 24.5547261 },
+    { "lat": 46.5353569, "lon": 24.5546959 },
+    { "lat": 46.5350993, "lon": 24.5543742 },
+    { "lat": 46.5345610, "lon": 24.5536124 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123891,
+  "bounds": {
+    "minlat": 46.5374695,
+    "minlon": 24.5573887,
+    "maxlat": 46.5389147,
+    "maxlon": 24.5581876
+  },
+  "geometry": [
+    { "lat": 46.5389147, "lon": 24.5581834 },
+    { "lat": 46.5388621, "lon": 24.5581876 },
+    { "lat": 46.5384399, "lon": 24.5580189 },
+    { "lat": 46.5382004, "lon": 24.5579267 },
+    { "lat": 46.5381127, "lon": 24.5578929 },
+    { "lat": 46.5378009, "lon": 24.5576794 },
+    { "lat": 46.5375478, "lon": 24.5574640 },
+    { "lat": 46.5374695, "lon": 24.5573887 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123893,
+  "bounds": {
+    "minlat": 46.5391740,
+    "minlon": 24.5578167,
+    "maxlat": 46.5402691,
+    "maxlon": 24.5581791
+  },
+  "geometry": [
+    { "lat": 46.5402691, "lon": 24.5578167 },
+    { "lat": 46.5402542, "lon": 24.5578644 },
+    { "lat": 46.5401240, "lon": 24.5580537 },
+    { "lat": 46.5401009, "lon": 24.5580835 },
+    { "lat": 46.5400276, "lon": 24.5581291 },
+    { "lat": 46.5399229, "lon": 24.5581602 },
+    { "lat": 46.5398007, "lon": 24.5581657 },
+    { "lat": 46.5392337, "lon": 24.5581791 },
+    { "lat": 46.5391740, "lon": 24.5581648 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123895,
+  "bounds": {
+    "minlat": 46.5388715,
+    "minlon": 24.5584249,
+    "maxlat": 46.5394161,
+    "maxlon": 24.5585354
+  },
+  "geometry": [
+    { "lat": 46.5388715, "lon": 24.5584249 },
+    { "lat": 46.5389618, "lon": 24.5584442 },
+    { "lat": 46.5392388, "lon": 24.5585050 },
+    { "lat": 46.5393418, "lon": 24.5585226 },
+    { "lat": 46.5394161, "lon": 24.5585354 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123897,
+  "bounds": {
+    "minlat": 46.5382240,
+    "minlon": 24.5582270,
+    "maxlat": 46.5387927,
+    "maxlon": 24.5584095
+  },
+  "geometry": [
+    { "lat": 46.5382240, "lon": 24.5582314 },
+    { "lat": 46.5382555, "lon": 24.5582270 },
+    { "lat": 46.5383532, "lon": 24.5582546 },
+    { "lat": 46.5384740, "lon": 24.5583024 },
+    { "lat": 46.5386610, "lon": 24.5583709 },
+    { "lat": 46.5387213, "lon": 24.5583876 },
+    { "lat": 46.5387927, "lon": 24.5584095 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123899,
+  "bounds": {
+    "minlat": 46.5373992,
+    "minlon": 24.5576748,
+    "maxlat": 46.5381425,
+    "maxlon": 24.5581932
+  },
+  "geometry": [
+    { "lat": 46.5373992, "lon": 24.5576849 },
+    { "lat": 46.5374137, "lon": 24.5576748 },
+    { "lat": 46.5374439, "lon": 24.5576805 },
+    { "lat": 46.5374583, "lon": 24.5576832 },
+    { "lat": 46.5375172, "lon": 24.5577270 },
+    { "lat": 46.5378249, "lon": 24.5579862 },
+    { "lat": 46.5380690, "lon": 24.5581589 },
+    { "lat": 46.5381425, "lon": 24.5581932 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123901,
+  "bounds": {
+    "minlat": 46.5361312,
+    "minlon": 24.5559739,
+    "maxlat": 46.5372909,
+    "maxlon": 24.5575779
+  },
+  "geometry": [
+    { "lat": 46.5361312, "lon": 24.5559739 },
+    { "lat": 46.5363160, "lon": 24.5562090 },
+    { "lat": 46.5363513, "lon": 24.5563696 },
+    { "lat": 46.5367701, "lon": 24.5568836 },
+    { "lat": 46.5371461, "lon": 24.5573718 },
+    { "lat": 46.5372909, "lon": 24.5575779 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123903,
+  "bounds": {
+    "minlat": 46.5347151,
+    "minlon": 24.5540994,
+    "maxlat": 46.5360623,
+    "maxlon": 24.5558837
+  },
+  "geometry": [
+    { "lat": 46.5347151, "lon": 24.5540994 },
+    { "lat": 46.5352267, "lon": 24.5547780 },
+    { "lat": 46.5352928, "lon": 24.5548620 },
+    { "lat": 46.5353835, "lon": 24.5549774 },
+    { "lat": 46.5355930, "lon": 24.5552447 },
+    { "lat": 46.5358882, "lon": 24.5556350 },
+    { "lat": 46.5359915, "lon": 24.5557839 },
+    { "lat": 46.5360428, "lon": 24.5558529 },
+    { "lat": 46.5360623, "lon": 24.5558837 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021123908,
+  "bounds": {
+    "minlat": 46.5336132,
+    "minlon": 24.5527227,
+    "maxlat": 46.5346889,
+    "maxlon": 24.5540654
+  },
+  "geometry": [
+    { "lat": 46.5336132, "lon": 24.5527227 },
+    { "lat": 46.5340846, "lon": 24.5533015 },
+    { "lat": 46.5344250, "lon": 24.5537226 },
+    { "lat": 46.5346889, "lon": 24.5540654 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1021410909,
+  "bounds": {
+    "minlat": 46.5307047,
+    "minlon": 24.5307802,
+    "maxlat": 46.5347636,
+    "maxlon": 24.5380400
+  },
+  "geometry": [
+    { "lat": 46.5344416, "lon": 24.5380400 },
+    { "lat": 46.5345976, "lon": 24.5378619 },
+    { "lat": 46.5346723, "lon": 24.5377265 },
+    { "lat": 46.5347267, "lon": 24.5375736 },
+    { "lat": 46.5347627, "lon": 24.5373966 },
+    { "lat": 46.5347636, "lon": 24.5373228 },
+    { "lat": 46.5347511, "lon": 24.5372622 },
+    { "lat": 46.5345843, "lon": 24.5369838 },
+    { "lat": 46.5344666, "lon": 24.5369004 },
+    { "lat": 46.5341538, "lon": 24.5364135 },
+    { "lat": 46.5341287, "lon": 24.5362751 },
+    { "lat": 46.5337707, "lon": 24.5357306 },
+    { "lat": 46.5337233, "lon": 24.5356567 },
+    { "lat": 46.5334554, "lon": 24.5352397 },
+    { "lat": 46.5330935, "lon": 24.5346507 },
+    { "lat": 46.5327431, "lon": 24.5341135 },
+    { "lat": 46.5324224, "lon": 24.5336084 },
+    { "lat": 46.5318820, "lon": 24.5327574 },
+    { "lat": 46.5317955, "lon": 24.5326212 },
+    { "lat": 46.5313930, "lon": 24.5319641 },
+    { "lat": 46.5311835, "lon": 24.5316220 },
+    { "lat": 46.5307994, "lon": 24.5309646 },
+    { "lat": 46.5307047, "lon": 24.5307802 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1021410910,
+  "bounds": {
+    "minlat": 46.5241330,
+    "minlon": 24.5179803,
+    "maxlat": 46.5306520,
+    "maxlon": 24.5306775
+  },
+  "geometry": [
+    { "lat": 46.5306520, "lon": 24.5306775 },
+    { "lat": 46.5306038, "lon": 24.5305837 },
+    { "lat": 46.5305684, "lon": 24.5305161 },
+    { "lat": 46.5303988, "lon": 24.5301919 },
+    { "lat": 46.5303130, "lon": 24.5300280 },
+    { "lat": 46.5300826, "lon": 24.5295707 },
+    { "lat": 46.5297742, "lon": 24.5289564 },
+    { "lat": 46.5295574, "lon": 24.5285253 },
+    { "lat": 46.5288260, "lon": 24.5270500 },
+    { "lat": 46.5287998, "lon": 24.5269987 },
+    { "lat": 46.5287335, "lon": 24.5268635 },
+    { "lat": 46.5285311, "lon": 24.5264569 },
+    { "lat": 46.5282947, "lon": 24.5259748 },
+    { "lat": 46.5278090, "lon": 24.5249820 },
+    { "lat": 46.5275027, "lon": 24.5243637 },
+    { "lat": 46.5269297, "lon": 24.5232163 },
+    { "lat": 46.5266854, "lon": 24.5227167 },
+    { "lat": 46.5266402, "lon": 24.5226102 },
+    { "lat": 46.5263355, "lon": 24.5219719 },
+    { "lat": 46.5257773, "lon": 24.5208579 },
+    { "lat": 46.5257489, "lon": 24.5208013 },
+    { "lat": 46.5253374, "lon": 24.5199813 },
+    { "lat": 46.5252209, "lon": 24.5197491 },
+    { "lat": 46.5250936, "lon": 24.5194915 },
+    { "lat": 46.5246750, "lon": 24.5186442 },
+    { "lat": 46.5245944, "lon": 24.5184812 },
+    { "lat": 46.5245825, "lon": 24.5184616 },
+    { "lat": 46.5243198, "lon": 24.5180273 },
+    { "lat": 46.5242480, "lon": 24.5179803 },
+    { "lat": 46.5241330, "lon": 24.5179835 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1021410911,
+  "bounds": {
+    "minlat": 46.5306520,
+    "minlon": 24.5306775,
+    "maxlat": 46.5307047,
+    "maxlon": 24.5307802
+  },
+  "geometry": [
+    { "lat": 46.5307047, "lon": 24.5307802 },
+    { "lat": 46.5306520, "lon": 24.5306775 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "layer": "1",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1071952511,
+  "bounds": {
+    "minlat": 46.5833321,
+    "minlon": 24.6072601,
+    "maxlat": 46.5863403,
+    "maxlon": 24.6119525
+  },
+  "geometry": [
+    { "lat": 46.5863403, "lon": 24.6072612 },
+    { "lat": 46.5863188, "lon": 24.6072601 },
+    { "lat": 46.5858023, "lon": 24.6080748 },
+    { "lat": 46.5850512, "lon": 24.6092595 },
+    { "lat": 46.5833321, "lon": 24.6119525 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "footway",
+    "name": "Strada Agricultorilor",
+    "segregated": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1073611075,
+  "bounds": {
+    "minlat": 46.5349847,
+    "minlon": 24.5407642,
+    "maxlat": 46.5354387,
+    "maxlon": 24.5417994
+  },
+  "geometry": [
+    { "lat": 46.5354387, "lon": 24.5417994 },
+    { "lat": 46.5354054, "lon": 24.5417232 },
+    { "lat": 46.5353180, "lon": 24.5415236 },
+    { "lat": 46.5353638, "lon": 24.5414812 },
+    { "lat": 46.5353367, "lon": 24.5414191 },
+    { "lat": 46.5353234, "lon": 24.5413888 },
+    { "lat": 46.5352765, "lon": 24.5414322 },
+    { "lat": 46.5352294, "lon": 24.5413244 },
+    { "lat": 46.5351333, "lon": 24.5411050 },
+    { "lat": 46.5350786, "lon": 24.5409798 },
+    { "lat": 46.5351199, "lon": 24.5409416 },
+    { "lat": 46.5350972, "lon": 24.5408897 },
+    { "lat": 46.5350818, "lon": 24.5408546 },
+    { "lat": 46.5350407, "lon": 24.5408926 },
+    { "lat": 46.5349911, "lon": 24.5407790 },
+    { "lat": 46.5349847, "lon": 24.5407642 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1073611078,
+  "bounds": {
+    "minlat": 46.5347126,
+    "minlon": 24.5417232,
+    "maxlat": 46.5354054,
+    "maxlon": 24.5423077
+  },
+  "geometry": [
+    { "lat": 46.5354054, "lon": 24.5417232 },
+    { "lat": 46.5352032, "lon": 24.5419366 },
+    { "lat": 46.5349986, "lon": 24.5421460 },
+    { "lat": 46.5348642, "lon": 24.5422836 },
+    { "lat": 46.5348282, "lon": 24.5423077 },
+    { "lat": 46.5347927, "lon": 24.5423047 },
+    { "lat": 46.5347627, "lon": 24.5422762 },
+    { "lat": 46.5347376, "lon": 24.5422334 },
+    { "lat": 46.5347126, "lon": 24.5422589 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1073611080,
+  "bounds": {
+    "minlat": 46.5340779,
+    "minlon": 24.5424938,
+    "maxlat": 46.5347246,
+    "maxlon": 24.5432970
+  },
+  "geometry": [
+    { "lat": 46.5341271, "lon": 24.5432970 },
+    { "lat": 46.5341053, "lon": 24.5432589 },
+    { "lat": 46.5341416, "lon": 24.5432241 },
+    { "lat": 46.5340779, "lon": 24.5430788 },
+    { "lat": 46.5342654, "lon": 24.5429060 },
+    { "lat": 46.5344804, "lon": 24.5427130 },
+    { "lat": 46.5346731, "lon": 24.5425400 },
+    { "lat": 46.5347246, "lon": 24.5424938 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1073611084,
+  "bounds": {
+    "minlat": 46.5346442,
+    "minlon": 24.5422589,
+    "maxlat": 46.5347126,
+    "maxlon": 24.5423140
+  },
+  "geometry": [
+    { "lat": 46.5346442, "lon": 24.5423140 },
+    { "lat": 46.5346826, "lon": 24.5422828 },
+    { "lat": 46.5347126, "lon": 24.5422589 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1085378203,
+  "bounds": {
+    "minlat": 46.5170699,
+    "minlon": 24.5218687,
+    "maxlat": 46.5177008,
+    "maxlon": 24.5230980
+  },
+  "geometry": [
+    { "lat": 46.5170699, "lon": 24.5218687 },
+    { "lat": 46.5172292, "lon": 24.5221187 },
+    { "lat": 46.5177008, "lon": 24.5230980 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1085378204,
+  "bounds": {
+    "minlat": 46.5080168,
+    "minlon": 24.5252592,
+    "maxlat": 46.5126316,
+    "maxlon": 24.5322251
+  },
+  "geometry": [
+    { "lat": 46.5126316, "lon": 24.5255645 },
+    { "lat": 46.5125968, "lon": 24.5255584 },
+    { "lat": 46.5121309, "lon": 24.5254727 },
+    { "lat": 46.5112434, "lon": 24.5253095 },
+    { "lat": 46.5109385, "lon": 24.5252721 },
+    { "lat": 46.5107928, "lon": 24.5252614 },
+    { "lat": 46.5106182, "lon": 24.5252592 },
+    { "lat": 46.5105755, "lon": 24.5252638 },
+    { "lat": 46.5104820, "lon": 24.5253053 },
+    { "lat": 46.5104509, "lon": 24.5253254 },
+    { "lat": 46.5103593, "lon": 24.5254239 },
+    { "lat": 46.5102476, "lon": 24.5255656 },
+    { "lat": 46.5101753, "lon": 24.5256688 },
+    { "lat": 46.5100718, "lon": 24.5258319 },
+    { "lat": 46.5099845, "lon": 24.5260095 },
+    { "lat": 46.5096426, "lon": 24.5268316 },
+    { "lat": 46.5094812, "lon": 24.5272798 },
+    { "lat": 46.5094097, "lon": 24.5275816 },
+    { "lat": 46.5093857, "lon": 24.5277366 },
+    { "lat": 46.5093308, "lon": 24.5281860 },
+    { "lat": 46.5092803, "lon": 24.5285989 },
+    { "lat": 46.5092608, "lon": 24.5288259 },
+    { "lat": 46.5092069, "lon": 24.5292385 },
+    { "lat": 46.5091558, "lon": 24.5295006 },
+    { "lat": 46.5090147, "lon": 24.5298892 },
+    { "lat": 46.5088877, "lon": 24.5302359 },
+    { "lat": 46.5087460, "lon": 24.5307647 },
+    { "lat": 46.5086529, "lon": 24.5310670 },
+    { "lat": 46.5085683, "lon": 24.5312634 },
+    { "lat": 46.5084743, "lon": 24.5314439 },
+    { "lat": 46.5083674, "lon": 24.5316254 },
+    { "lat": 46.5082584, "lon": 24.5318029 },
+    { "lat": 46.5080168, "lon": 24.5322251 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1085378210,
+  "bounds": {
+    "minlat": 46.5225159,
+    "minlon": 24.5323658,
+    "maxlat": 46.5232401,
+    "maxlon": 24.5338772
+  },
+  "geometry": [
+    { "lat": 46.5232401, "lon": 24.5338772 },
+    { "lat": 46.5231937, "lon": 24.5337814 },
+    { "lat": 46.5230055, "lon": 24.5333948 },
+    { "lat": 46.5229397, "lon": 24.5332297 },
+    { "lat": 46.5229334, "lon": 24.5332167 },
+    { "lat": 46.5227448, "lon": 24.5328289 },
+    { "lat": 46.5225159, "lon": 24.5323658 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1086365512,
+  "bounds": {
+    "minlat": 46.5415481,
+    "minlon": 24.5418761,
+    "maxlat": 46.5424927,
+    "maxlon": 24.5434816
+  },
+  "geometry": [
+    { "lat": 46.5424927, "lon": 24.5418761 },
+    { "lat": 46.5424788, "lon": 24.5419491 },
+    { "lat": 46.5424112, "lon": 24.5422165 },
+    { "lat": 46.5423323, "lon": 24.5424009 },
+    { "lat": 46.5422656, "lon": 24.5425181 },
+    { "lat": 46.5419400, "lon": 24.5429520 },
+    { "lat": 46.5415481, "lon": 24.5434816 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1086365516,
+  "bounds": {
+    "minlat": 46.5426753,
+    "minlon": 24.5406329,
+    "maxlat": 46.5426863,
+    "maxlon": 24.5407023
+  },
+  "geometry": [
+    { "lat": 46.5426863, "lon": 24.5406329 },
+    { "lat": 46.5426810, "lon": 24.5406662 },
+    { "lat": 46.5426753, "lon": 24.5407023 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1090717873,
+  "bounds": {
+    "minlat": 46.5348681,
+    "minlon": 24.5931721,
+    "maxlat": 46.5351777,
+    "maxlon": 24.5941276
+  },
+  "geometry": [
+    { "lat": 46.5348681, "lon": 24.5931721 },
+    { "lat": 46.5348988, "lon": 24.5932702 },
+    { "lat": 46.5349167, "lon": 24.5933274 },
+    { "lat": 46.5350047, "lon": 24.5936017 },
+    { "lat": 46.5351053, "lon": 24.5939076 },
+    { "lat": 46.5351190, "lon": 24.5939494 },
+    { "lat": 46.5351423, "lon": 24.5940204 },
+    { "lat": 46.5351586, "lon": 24.5940698 },
+    { "lat": 46.5351777, "lon": 24.5941276 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "foot": "yes",
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "5",
+    "lanes:backward": "3",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Strada Livezeni",
+    "name:hu": "Jeddi út",
+    "name:ro": "Strada Livezeni",
+    "oneway": "no",
+    "ref": "DJ135",
+    "reg_ref": "DJ135",
+    "sidewalk": "both",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2015NOV_@Hercule_http://forum.peundemerg.ro/index.php?topic=199.msg93984#msg93984",
+    "turn:lanes:backward": "left||"
+  }
+},
+{
+  "type": "way",
+  "id": 1090717874,
+  "bounds": {
+    "minlat": 46.5351777,
+    "minlon": 24.5941276,
+    "maxlat": 46.5353421,
+    "maxlon": 24.5946448
+  },
+  "geometry": [
+    { "lat": 46.5351777, "lon": 24.5941276 },
+    { "lat": 46.5351933, "lon": 24.5941767 },
+    { "lat": 46.5353421, "lon": 24.5946448 }
+  ],
+  "tags": {
+    "cycleway:left": "lane",
+    "foot": "yes",
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "5",
+    "lanes:backward": "3",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Strada Livezeni",
+    "name:hu": "Jeddi út",
+    "name:ro": "Strada Livezeni",
+    "oneway": "no",
+    "ref": "DJ135",
+    "reg_ref": "DJ135",
+    "sidewalk": "both",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2015NOV_@Hercule_http://forum.peundemerg.ro/index.php?topic=199.msg93984#msg93984",
+    "turn:lanes:backward": "left||"
+  }
+},
+{
+  "type": "way",
+  "id": 1099726328,
+  "bounds": {
+    "minlat": 46.5346240,
+    "minlon": 24.5422672,
+    "maxlat": 46.5347616,
+    "maxlon": 24.5425769
+  },
+  "geometry": [
+    { "lat": 46.5347616, "lon": 24.5425769 },
+    { "lat": 46.5347246, "lon": 24.5424938 },
+    { "lat": 46.5347009, "lon": 24.5424408 },
+    { "lat": 46.5346442, "lon": 24.5423140 },
+    { "lat": 46.5346240, "lon": 24.5422672 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1099726331,
+  "bounds": {
+    "minlat": 46.5355577,
+    "minlon": 24.5403529,
+    "maxlat": 46.5366349,
+    "maxlon": 24.5416627
+  },
+  "geometry": [
+    { "lat": 46.5355577, "lon": 24.5416627 },
+    { "lat": 46.5355948, "lon": 24.5416199 },
+    { "lat": 46.5360068, "lon": 24.5411250 },
+    { "lat": 46.5360340, "lon": 24.5410953 },
+    { "lat": 46.5360824, "lon": 24.5410403 },
+    { "lat": 46.5363527, "lon": 24.5407335 },
+    { "lat": 46.5364053, "lon": 24.5406737 },
+    { "lat": 46.5364742, "lon": 24.5405953 },
+    { "lat": 46.5365925, "lon": 24.5404562 },
+    { "lat": 46.5366235, "lon": 24.5404060 },
+    { "lat": 46.5366349, "lon": 24.5403529 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1099728561,
+  "bounds": {
+    "minlat": 46.5331389,
+    "minlon": 24.5405589,
+    "maxlat": 46.5345925,
+    "maxlon": 24.5421942
+  },
+  "geometry": [
+    { "lat": 46.5345925, "lon": 24.5421942 },
+    { "lat": 46.5341004, "lon": 24.5410583 },
+    { "lat": 46.5339710, "lon": 24.5407511 },
+    { "lat": 46.5338900, "lon": 24.5405589 },
+    { "lat": 46.5331786, "lon": 24.5412079 },
+    { "lat": 46.5331389, "lon": 24.5412441 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1099728562,
+  "bounds": {
+    "minlat": 46.5345925,
+    "minlon": 24.5421942,
+    "maxlat": 46.5346240,
+    "maxlon": 24.5422672
+  },
+  "geometry": [
+    { "lat": 46.5346240, "lon": 24.5422672 },
+    { "lat": 46.5346144, "lon": 24.5422450 },
+    { "lat": 46.5345925, "lon": 24.5421942 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1099728570,
+  "bounds": {
+    "minlat": 46.5348942,
+    "minlon": 24.5405569,
+    "maxlat": 46.5349847,
+    "maxlon": 24.5407642
+  },
+  "geometry": [
+    { "lat": 46.5349847, "lon": 24.5407642 },
+    { "lat": 46.5349439, "lon": 24.5406707 },
+    { "lat": 46.5348942, "lon": 24.5405569 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "paving_stones",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1101694924,
+  "bounds": {
+    "minlat": 46.5221137,
+    "minlon": 24.5320730,
+    "maxlat": 46.5230869,
+    "maxlon": 24.5340248
+  },
+  "geometry": [
+    { "lat": 46.5221137, "lon": 24.5320730 },
+    { "lat": 46.5224800, "lon": 24.5327799 },
+    { "lat": 46.5225643, "lon": 24.5329623 },
+    { "lat": 46.5227783, "lon": 24.5333932 },
+    { "lat": 46.5227992, "lon": 24.5334392 },
+    { "lat": 46.5228769, "lon": 24.5335956 },
+    { "lat": 46.5228996, "lon": 24.5336424 },
+    { "lat": 46.5230869, "lon": 24.5340248 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1146751573,
+  "bounds": {
+    "minlat": 46.5340262,
+    "minlon": 24.5432589,
+    "maxlat": 46.5341053,
+    "maxlon": 24.5433316
+  },
+  "geometry": [
+    { "lat": 46.5341053, "lon": 24.5432589 },
+    { "lat": 46.5340563, "lon": 24.5433039 },
+    { "lat": 46.5340262, "lon": 24.5433316 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1146751574,
+  "bounds": {
+    "minlat": 46.5332340,
+    "minlon": 24.5433316,
+    "maxlat": 46.5340262,
+    "maxlon": 24.5439205
+  },
+  "geometry": [
+    { "lat": 46.5340262, "lon": 24.5433316 },
+    { "lat": 46.5339772, "lon": 24.5433779 },
+    { "lat": 46.5334140, "lon": 24.5439013 },
+    { "lat": 46.5333876, "lon": 24.5439164 },
+    { "lat": 46.5333612, "lon": 24.5439205 },
+    { "lat": 46.5333329, "lon": 24.5439150 },
+    { "lat": 46.5333036, "lon": 24.5438930 },
+    { "lat": 46.5332340, "lon": 24.5437704 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1168517430,
+  "bounds": {
+    "minlat": 46.5344915,
+    "minlon": 24.5379880,
+    "maxlat": 46.5348458,
+    "maxlon": 24.5384044
+  },
+  "geometry": [
+    { "lat": 46.5348458, "lon": 24.5384044 },
+    { "lat": 46.5348393, "lon": 24.5381610 },
+    { "lat": 46.5348347, "lon": 24.5380752 },
+    { "lat": 46.5348015, "lon": 24.5380121 },
+    { "lat": 46.5347590, "lon": 24.5379880 },
+    { "lat": 46.5346917, "lon": 24.5379987 },
+    { "lat": 46.5344915, "lon": 24.5381667 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1168517433,
+  "bounds": {
+    "minlat": 46.5349399,
+    "minlon": 24.5380229,
+    "maxlat": 46.5366364,
+    "maxlon": 24.5403529
+  },
+  "geometry": [
+    { "lat": 46.5366349, "lon": 24.5403529 },
+    { "lat": 46.5366364, "lon": 24.5402786 },
+    { "lat": 46.5366210, "lon": 24.5402061 },
+    { "lat": 46.5364495, "lon": 24.5399351 },
+    { "lat": 46.5363126, "lon": 24.5397100 },
+    { "lat": 46.5360728, "lon": 24.5394405 },
+    { "lat": 46.5358906, "lon": 24.5391443 },
+    { "lat": 46.5358589, "lon": 24.5390944 },
+    { "lat": 46.5353943, "lon": 24.5383642 },
+    { "lat": 46.5352757, "lon": 24.5382241 },
+    { "lat": 46.5351084, "lon": 24.5380697 },
+    { "lat": 46.5350727, "lon": 24.5380417 },
+    { "lat": 46.5350395, "lon": 24.5380255 },
+    { "lat": 46.5349906, "lon": 24.5380229 },
+    { "lat": 46.5349528, "lon": 24.5380511 },
+    { "lat": 46.5349399, "lon": 24.5381771 },
+    { "lat": 46.5349481, "lon": 24.5384019 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1217622712,
+  "bounds": {
+    "minlat": 46.5392490,
+    "minlon": 24.5523893,
+    "maxlat": 46.5403763,
+    "maxlon": 24.5528336
+  },
+  "geometry": [
+    { "lat": 46.5392490, "lon": 24.5528336 },
+    { "lat": 46.5395108, "lon": 24.5527633 },
+    { "lat": 46.5397652, "lon": 24.5526741 },
+    { "lat": 46.5402976, "lon": 24.5524259 },
+    { "lat": 46.5403247, "lon": 24.5524133 },
+    { "lat": 46.5403763, "lon": 24.5523893 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxweight": "3.5",
+    "name": "Strada Lavandei",
+    "name:hu": "Levendula utca",
+    "name:ro": "Strada Lavandei",
+    "oneway": "yes",
+    "sidewalk": "left",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "surface_survey": "2024JUN_",
+    "width": "7"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624179,
+  "bounds": {
+    "minlat": 46.5416295,
+    "minlon": 24.5428371,
+    "maxlat": 46.5422675,
+    "maxlon": 24.5436318
+  },
+  "geometry": [
+    { "lat": 46.5416295, "lon": 24.5436318 },
+    { "lat": 46.5416377, "lon": 24.5436209 },
+    { "lat": 46.5421839, "lon": 24.5429452 },
+    { "lat": 46.5422675, "lon": 24.5428371 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624180,
+  "bounds": {
+    "minlat": 46.5415984,
+    "minlon": 24.5436318,
+    "maxlat": 46.5416295,
+    "maxlon": 24.5436726
+  },
+  "geometry": [
+    { "lat": 46.5415984, "lon": 24.5436726 },
+    { "lat": 46.5416115, "lon": 24.5436554 },
+    { "lat": 46.5416295, "lon": 24.5436318 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624181,
+  "bounds": {
+    "minlat": 46.5408022,
+    "minlon": 24.5435351,
+    "maxlat": 46.5415117,
+    "maxlon": 24.5444520
+  },
+  "geometry": [
+    { "lat": 46.5415117, "lon": 24.5435351 },
+    { "lat": 46.5408022, "lon": 24.5444520 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624182,
+  "bounds": {
+    "minlat": 46.5415117,
+    "minlon": 24.5434816,
+    "maxlat": 46.5415481,
+    "maxlon": 24.5435351
+  },
+  "geometry": [
+    { "lat": 46.5415481, "lon": 24.5434816 },
+    { "lat": 46.5415247, "lon": 24.5435160 },
+    { "lat": 46.5415117, "lon": 24.5435351 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "name": "Strada Mioriței",
+    "name:hu": "Bárányka utca",
+    "name:ro": "Strada Mioriței",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624183,
+  "bounds": {
+    "minlat": 46.5423148,
+    "minlon": 24.5419245,
+    "maxlat": 46.5426444,
+    "maxlon": 24.5427661
+  },
+  "geometry": [
+    { "lat": 46.5423148, "lon": 24.5427661 },
+    { "lat": 46.5424650, "lon": 24.5425188 },
+    { "lat": 46.5425741, "lon": 24.5422347 },
+    { "lat": 46.5426089, "lon": 24.5420882 },
+    { "lat": 46.5426444, "lon": 24.5419245 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624184,
+  "bounds": {
+    "minlat": 46.5422675,
+    "minlon": 24.5427661,
+    "maxlat": 46.5423148,
+    "maxlon": 24.5428371
+  },
+  "geometry": [
+    { "lat": 46.5422675, "lon": 24.5428371 },
+    { "lat": 46.5422831, "lon": 24.5428138 },
+    { "lat": 46.5423148, "lon": 24.5427661 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "no",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624185,
+  "bounds": {
+    "minlat": 46.5425027,
+    "minlon": 24.5407023,
+    "maxlat": 46.5426753,
+    "maxlon": 24.5418153
+  },
+  "geometry": [
+    { "lat": 46.5426753, "lon": 24.5407023 },
+    { "lat": 46.5425027, "lon": 24.5418153 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624186,
+  "bounds": {
+    "minlat": 46.5426863,
+    "minlon": 24.5395069,
+    "maxlat": 46.5428592,
+    "maxlon": 24.5406329
+  },
+  "geometry": [
+    { "lat": 46.5428592, "lon": 24.5395069 },
+    { "lat": 46.5426863, "lon": 24.5406329 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624187,
+  "bounds": {
+    "minlat": 46.5428251,
+    "minlon": 24.5395454,
+    "maxlat": 46.5429634,
+    "maxlon": 24.5406700
+  },
+  "geometry": [
+    { "lat": 46.5428251, "lon": 24.5406700 },
+    { "lat": 46.5429634, "lon": 24.5395454 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624188,
+  "bounds": {
+    "minlat": 46.5426581,
+    "minlon": 24.5407437,
+    "maxlat": 46.5428149,
+    "maxlon": 24.5418470
+  },
+  "geometry": [
+    { "lat": 46.5426581, "lon": 24.5418470 },
+    { "lat": 46.5428149, "lon": 24.5407437 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "paving_stones",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "path",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1222624193,
+  "bounds": {
+    "minlat": 46.5428149,
+    "minlon": 24.5406700,
+    "maxlat": 46.5428251,
+    "maxlon": 24.5407437
+  },
+  "geometry": [
+    { "lat": 46.5428149, "lon": 24.5407437 },
+    { "lat": 46.5428204, "lon": 24.5407050 },
+    { "lat": 46.5428251, "lon": 24.5406700 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222636813,
+  "bounds": {
+    "minlat": 46.5347664,
+    "minlon": 24.5370879,
+    "maxlat": 46.5361035,
+    "maxlon": 24.5391735
+  },
+  "geometry": [
+    { "lat": 46.5361035, "lon": 24.5391735 },
+    { "lat": 46.5358830, "lon": 24.5388245 },
+    { "lat": 46.5355917, "lon": 24.5383879 },
+    { "lat": 46.5353911, "lon": 24.5380802 },
+    { "lat": 46.5352196, "lon": 24.5378173 },
+    { "lat": 46.5351585, "lon": 24.5377184 },
+    { "lat": 46.5351399, "lon": 24.5376296 },
+    { "lat": 46.5351244, "lon": 24.5375468 },
+    { "lat": 46.5350976, "lon": 24.5374891 },
+    { "lat": 46.5350699, "lon": 24.5374462 },
+    { "lat": 46.5350109, "lon": 24.5373965 },
+    { "lat": 46.5349509, "lon": 24.5373603 },
+    { "lat": 46.5347664, "lon": 24.5370879 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1307986364,
+  "bounds": {
+    "minlat": 46.5389728,
+    "minlon": 24.5581682,
+    "maxlat": 46.5391077,
+    "maxlon": 24.5581788
+  },
+  "geometry": [
+    { "lat": 46.5389728, "lon": 24.5581788 },
+    { "lat": 46.5391077, "lon": 24.5581682 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1308263013,
+  "bounds": {
+    "minlat": 46.5237930,
+    "minlon": 24.5349505,
+    "maxlat": 46.5241751,
+    "maxlon": 24.5357246
+  },
+  "geometry": [
+    { "lat": 46.5241751, "lon": 24.5357246 },
+    { "lat": 46.5240562, "lon": 24.5354795 },
+    { "lat": 46.5239979, "lon": 24.5353594 },
+    { "lat": 46.5237930, "lon": 24.5349505 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1308263020,
+  "bounds": {
+    "minlat": 46.5289474,
+    "minlon": 24.5460589,
+    "maxlat": 46.5295873,
+    "maxlon": 24.5467603
+  },
+  "geometry": [
+    { "lat": 46.5295873, "lon": 24.5467603 },
+    { "lat": 46.5295096, "lon": 24.5466022 },
+    { "lat": 46.5294290, "lon": 24.5465538 },
+    { "lat": 46.5293150, "lon": 24.5465430 },
+    { "lat": 46.5292651, "lon": 24.5465248 },
+    { "lat": 46.5291559, "lon": 24.5464849 },
+    { "lat": 46.5290826, "lon": 24.5463451 },
+    { "lat": 46.5289474, "lon": 24.5460589 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1308438165,
+  "bounds": {
+    "minlat": 46.5217559,
+    "minlon": 24.5308344,
+    "maxlat": 46.5224866,
+    "maxlon": 24.5323070
+  },
+  "geometry": [
+    { "lat": 46.5224866, "lon": 24.5323070 },
+    { "lat": 46.5222320, "lon": 24.5317951 },
+    { "lat": 46.5221982, "lon": 24.5317269 },
+    { "lat": 46.5217559, "lon": 24.5308344 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "cycleway:width": "1",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1308443139,
+  "bounds": {
+    "minlat": 46.5242130,
+    "minlon": 24.5358026,
+    "maxlat": 46.5245743,
+    "maxlon": 24.5365332
+  },
+  "geometry": [
+    { "lat": 46.5245743, "lon": 24.5365332 },
+    { "lat": 46.5244321, "lon": 24.5362546 },
+    { "lat": 46.5243869, "lon": 24.5361615 },
+    { "lat": 46.5242130, "lon": 24.5358026 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1308445537,
+  "bounds": {
+    "minlat": 46.5232806,
+    "minlon": 24.5339539,
+    "maxlat": 46.5237608,
+    "maxlon": 24.5348862
+  },
+  "geometry": [
+    { "lat": 46.5237608, "lon": 24.5348862 },
+    { "lat": 46.5235895, "lon": 24.5345442 },
+    { "lat": 46.5233584, "lon": 24.5341300 },
+    { "lat": 46.5232984, "lon": 24.5340106 },
+    { "lat": 46.5232806, "lon": 24.5339539 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1308449464,
+  "bounds": {
+    "minlat": 46.5211881,
+    "minlon": 24.5297046,
+    "maxlat": 46.5216981,
+    "maxlon": 24.5307186
+  },
+  "geometry": [
+    { "lat": 46.5216981, "lon": 24.5307186 },
+    { "lat": 46.5216185, "lon": 24.5305572 },
+    { "lat": 46.5213544, "lon": 24.5300341 },
+    { "lat": 46.5211881, "lon": 24.5297046 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1308666672,
+  "bounds": {
+    "minlat": 46.5246140,
+    "minlon": 24.5366109,
+    "maxlat": 46.5249554,
+    "maxlon": 24.5372836
+  },
+  "geometry": [
+    { "lat": 46.5249554, "lon": 24.5372836 },
+    { "lat": 46.5249250, "lon": 24.5372216 },
+    { "lat": 46.5248875, "lon": 24.5371465 },
+    { "lat": 46.5246140, "lon": 24.5366109 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1308882687,
+  "bounds": {
+    "minlat": 46.5544934,
+    "minlon": 24.5506726,
+    "maxlat": 46.5545393,
+    "maxlon": 24.5506744
+  },
+  "geometry": [
+    { "lat": 46.5545393, "lon": 24.5506726 },
+    { "lat": 46.5544934, "lon": 24.5506744 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "embankment": "yes",
+    "foot": "designated",
+    "highway": "footway",
+    "horse": "yes",
+    "name": "Dig Mureș",
+    "name:hu": "töltés",
+    "segregated": "no",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1313803350,
+  "bounds": {
+    "minlat": 46.5362662,
+    "minlon": 24.5558449,
+    "maxlat": 46.5373814,
+    "maxlon": 24.5573054
+  },
+  "geometry": [
+    { "lat": 46.5373814, "lon": 24.5573034 },
+    { "lat": 46.5373660, "lon": 24.5573054 },
+    { "lat": 46.5373310, "lon": 24.5572973 },
+    { "lat": 46.5369829, "lon": 24.5568257 },
+    { "lat": 46.5367145, "lon": 24.5564713 },
+    { "lat": 46.5364661, "lon": 24.5561153 },
+    { "lat": 46.5364445, "lon": 24.5561035 },
+    { "lat": 46.5363005, "lon": 24.5559068 },
+    { "lat": 46.5362662, "lon": 24.5558449 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1313937549,
+  "bounds": {
+    "minlat": 46.5334667,
+    "minlon": 24.5425769,
+    "maxlat": 46.5347616,
+    "maxlon": 24.5440298
+  },
+  "geometry": [
+    { "lat": 46.5334667, "lon": 24.5440298 },
+    { "lat": 46.5338870, "lon": 24.5435753 },
+    { "lat": 46.5340790, "lon": 24.5433567 },
+    { "lat": 46.5341271, "lon": 24.5432970 },
+    { "lat": 46.5344844, "lon": 24.5428849 },
+    { "lat": 46.5347616, "lon": 24.5425769 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1313937550,
+  "bounds": {
+    "minlat": 46.5347616,
+    "minlon": 24.5425096,
+    "maxlat": 46.5348228,
+    "maxlon": 24.5425769
+  },
+  "geometry": [
+    { "lat": 46.5347616, "lon": 24.5425769 },
+    { "lat": 46.5347930, "lon": 24.5425426 },
+    { "lat": 46.5348228, "lon": 24.5425096 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "zebra",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1313937551,
+  "bounds": {
+    "minlat": 46.5348228,
+    "minlon": 24.5417299,
+    "maxlat": 46.5354993,
+    "maxlon": 24.5425096
+  },
+  "geometry": [
+    { "lat": 46.5348228, "lon": 24.5425096 },
+    { "lat": 46.5354387, "lon": 24.5417994 },
+    { "lat": 46.5354993, "lon": 24.5417299 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1313937552,
+  "bounds": {
+    "minlat": 46.5354993,
+    "minlon": 24.5416627,
+    "maxlat": 46.5355577,
+    "maxlon": 24.5417299
+  },
+  "geometry": [
+    { "lat": 46.5354993, "lon": 24.5417299 },
+    { "lat": 46.5355206, "lon": 24.5417055 },
+    { "lat": 46.5355577, "lon": 24.5416627 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "zebra",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1314128809,
+  "bounds": {
+    "minlat": 46.5324781,
+    "minlon": 24.5507725,
+    "maxlat": 46.5329914,
+    "maxlon": 24.5512122
+  },
+  "geometry": [
+    { "lat": 46.5329914, "lon": 24.5510262 },
+    { "lat": 46.5329765, "lon": 24.5510464 },
+    { "lat": 46.5329567, "lon": 24.5510733 },
+    { "lat": 46.5329263, "lon": 24.5511147 },
+    { "lat": 46.5328650, "lon": 24.5511751 },
+    { "lat": 46.5328202, "lon": 24.5512012 },
+    { "lat": 46.5327905, "lon": 24.5512122 },
+    { "lat": 46.5324781, "lon": 24.5507725 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "lit": "yes",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1314136578,
+  "bounds": {
+    "minlat": 46.5261870,
+    "minlon": 24.5397380,
+    "maxlat": 46.5280800,
+    "maxlon": 24.5441954
+  },
+  "geometry": [
+    { "lat": 46.5280800, "lon": 24.5441954 },
+    { "lat": 46.5280381, "lon": 24.5441036 },
+    { "lat": 46.5279444, "lon": 24.5438962 },
+    { "lat": 46.5278594, "lon": 24.5437081 },
+    { "lat": 46.5277392, "lon": 24.5434419 },
+    { "lat": 46.5276791, "lon": 24.5433122 },
+    { "lat": 46.5273859, "lon": 24.5426788 },
+    { "lat": 46.5273749, "lon": 24.5426546 },
+    { "lat": 46.5270953, "lon": 24.5420364 },
+    { "lat": 46.5270690, "lon": 24.5419779 },
+    { "lat": 46.5270488, "lon": 24.5419330 },
+    { "lat": 46.5270255, "lon": 24.5418811 },
+    { "lat": 46.5268833, "lon": 24.5415652 },
+    { "lat": 46.5268596, "lon": 24.5414985 },
+    { "lat": 46.5267464, "lon": 24.5411804 },
+    { "lat": 46.5265703, "lon": 24.5406896 },
+    { "lat": 46.5263729, "lon": 24.5401727 },
+    { "lat": 46.5261870, "lon": 24.5397380 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1314146489,
+  "bounds": {
+    "minlat": 46.5150028,
+    "minlon": 24.5217457,
+    "maxlat": 46.5170504,
+    "maxlon": 24.5242486
+  },
+  "geometry": [
+    { "lat": 46.5170504, "lon": 24.5217457 },
+    { "lat": 46.5168901, "lon": 24.5219292 },
+    { "lat": 46.5164235, "lon": 24.5225040 },
+    { "lat": 46.5158612, "lon": 24.5231844 },
+    { "lat": 46.5151930, "lon": 24.5239972 },
+    { "lat": 46.5150028, "lon": 24.5242486 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1314146490,
+  "bounds": {
+    "minlat": 46.5149581,
+    "minlon": 24.5242486,
+    "maxlat": 46.5150028,
+    "maxlon": 24.5243042
+  },
+  "geometry": [
+    { "lat": 46.5150028, "lon": 24.5242486 },
+    { "lat": 46.5149782, "lon": 24.5242792 },
+    { "lat": 46.5149581, "lon": 24.5243042 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "unmarked",
+    "crossing:island": "no",
+    "crossing:markings": "no",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1314146491,
+  "bounds": {
+    "minlat": 46.5126952,
+    "minlon": 24.5243042,
+    "maxlat": 46.5149581,
+    "maxlon": 24.5257280
+  },
+  "geometry": [
+    { "lat": 46.5149581, "lon": 24.5243042 },
+    { "lat": 46.5146013, "lon": 24.5247155 },
+    { "lat": 46.5140688, "lon": 24.5253870 },
+    { "lat": 46.5138724, "lon": 24.5256227 },
+    { "lat": 46.5137752, "lon": 24.5256947 },
+    { "lat": 46.5136959, "lon": 24.5257280 },
+    { "lat": 46.5134507, "lon": 24.5257046 },
+    { "lat": 46.5132922, "lon": 24.5256749 },
+    { "lat": 46.5126952, "lon": 24.5255754 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1314146492,
+  "bounds": {
+    "minlat": 46.5126316,
+    "minlon": 24.5255645,
+    "maxlat": 46.5126952,
+    "maxlon": 24.5255754
+  },
+  "geometry": [
+    { "lat": 46.5126952, "lon": 24.5255754 },
+    { "lat": 46.5126664, "lon": 24.5255706 },
+    { "lat": 46.5126316, "lon": 24.5255645 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "unmarked",
+    "crossing:island": "no",
+    "crossing:markings": "no",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "footway",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1315523276,
+  "bounds": {
+    "minlat": 46.5424927,
+    "minlon": 24.5418651,
+    "maxlat": 46.5424945,
+    "maxlon": 24.5418761
+  },
+  "geometry": [
+    { "lat": 46.5424945, "lon": 24.5418651 },
+    { "lat": 46.5424927, "lon": 24.5418761 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1315523277,
+  "bounds": {
+    "minlat": 46.5426444,
+    "minlon": 24.5419115,
+    "maxlat": 46.5426467,
+    "maxlon": 24.5419245
+  },
+  "geometry": [
+    { "lat": 46.5426444, "lon": 24.5419245 },
+    { "lat": 46.5426467, "lon": 24.5419115 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1315523282,
+  "bounds": {
+    "minlat": 46.5426558,
+    "minlon": 24.5418470,
+    "maxlat": 46.5426581,
+    "maxlon": 24.5418603
+  },
+  "geometry": [
+    { "lat": 46.5426558, "lon": 24.5418603 },
+    { "lat": 46.5426581, "lon": 24.5418470 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "ladder",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "crossing",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway": "yes",
+    "segregated": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1360328967,
+  "bounds": {
+    "minlat": 46.5284128,
+    "minlon": 24.5454965,
+    "maxlat": 46.5289695,
+    "maxlon": 24.5467261
+  },
+  "geometry": [
+    { "lat": 46.5284128, "lon": 24.5454965 },
+    { "lat": 46.5284945, "lon": 24.5456481 },
+    { "lat": 46.5287539, "lon": 24.5461598 },
+    { "lat": 46.5287702, "lon": 24.5461957 },
+    { "lat": 46.5289462, "lon": 24.5466408 },
+    { "lat": 46.5289695, "lon": 24.5467261 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1360328968,
+  "bounds": {
+    "minlat": 46.5271870,
+    "minlon": 24.5427509,
+    "maxlat": 46.5283745,
+    "maxlon": 24.5454059
+  },
+  "geometry": [
+    { "lat": 46.5271870, "lon": 24.5427509 },
+    { "lat": 46.5273519, "lon": 24.5431162 },
+    { "lat": 46.5275878, "lon": 24.5436361 },
+    { "lat": 46.5276075, "lon": 24.5436796 },
+    { "lat": 46.5278107, "lon": 24.5441276 },
+    { "lat": 46.5278669, "lon": 24.5442468 },
+    { "lat": 46.5282581, "lon": 24.5451184 },
+    { "lat": 46.5283236, "lon": 24.5452691 },
+    { "lat": 46.5283745, "lon": 24.5454059 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:surface": "asphalt",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "paving_stones",
+    "highway": "path",
+    "name": "Strada Gheorghe Doja",
+    "name:hu": "Dózsa György utca",
+    "name:ro": "Strada Gheorghe Doja",
+    "segregated": "yes",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1374840435,
+  "bounds": {
+    "minlat": 46.5863403,
+    "minlon": 24.6071201,
+    "maxlat": 46.5864354,
+    "maxlon": 24.6072612
+  },
+  "geometry": [
+    { "lat": 46.5864354, "lon": 24.6071201 },
+    { "lat": 46.5863403, "lon": 24.6072612 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "cycleway:left": "track",
+    "highway": "residential",
+    "layer": "1",
+    "maxspeed": "RO:urban",
+    "name": "Strada Agricultorilor",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1454386254,
+  "bounds": {
+    "minlat": 46.5334610,
+    "minlon": 24.5364739,
+    "maxlat": 46.5343503,
+    "maxlon": 24.5374945
+  },
+  "geometry": [
+    { "lat": 46.5343503, "lon": 24.5368360 },
+    { "lat": 46.5341252, "lon": 24.5364739 },
+    { "lat": 46.5339364, "lon": 24.5366481 },
+    { "lat": 46.5334610, "lon": 24.5370868 },
+    { "lat": 46.5336298, "lon": 24.5374945 },
+    { "lat": 46.5341122, "lon": 24.5370537 },
+    { "lat": 46.5343503, "lon": 24.5368360 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1454386255,
+  "bounds": {
+    "minlat": 46.5340303,
+    "minlon": 24.5380400,
+    "maxlat": 46.5344416,
+    "maxlon": 24.5384032
+  },
+  "geometry": [
+    { "lat": 46.5344416, "lon": 24.5380400 },
+    { "lat": 46.5340726, "lon": 24.5383659 },
+    { "lat": 46.5340303, "lon": 24.5384032 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "segregated": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1454386256,
+  "bounds": {
+    "minlat": 46.5339710,
+    "minlon": 24.5400922,
+    "maxlat": 46.5346871,
+    "maxlon": 24.5407511
+  },
+  "geometry": [
+    { "lat": 46.5346871, "lon": 24.5400922 },
+    { "lat": 46.5343793, "lon": 24.5403754 },
+    { "lat": 46.5340147, "lon": 24.5407106 },
+    { "lat": 46.5339710, "lon": 24.5407511 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1454386257,
+  "bounds": {
+    "minlat": 46.5336815,
+    "minlon": 24.5369393,
+    "maxlat": 46.5349177,
+    "maxlon": 24.5405569
+  },
+  "geometry": [
+    { "lat": 46.5348942, "lon": 24.5405569 },
+    { "lat": 46.5349177, "lon": 24.5404771 },
+    { "lat": 46.5347756, "lon": 24.5401606 },
+    { "lat": 46.5347203, "lon": 24.5401740 },
+    { "lat": 46.5347011, "lon": 24.5401311 },
+    { "lat": 46.5346871, "lon": 24.5400922 },
+    { "lat": 46.5347111, "lon": 24.5400198 },
+    { "lat": 46.5343201, "lon": 24.5390915 },
+    { "lat": 46.5340576, "lon": 24.5384679 },
+    { "lat": 46.5340303, "lon": 24.5384032 },
+    { "lat": 46.5336815, "lon": 24.5375749 },
+    { "lat": 46.5341554, "lon": 24.5371536 },
+    { "lat": 46.5343965, "lon": 24.5369393 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1454386258,
+  "bounds": {
+    "minlat": 46.5321749,
+    "minlon": 24.5414293,
+    "maxlat": 46.5332340,
+    "maxlon": 24.5437704
+  },
+  "geometry": [
+    { "lat": 46.5321749, "lon": 24.5414293 },
+    { "lat": 46.5325030, "lon": 24.5422073 },
+    { "lat": 46.5327155, "lon": 24.5426966 },
+    { "lat": 46.5328040, "lon": 24.5427878 },
+    { "lat": 46.5328585, "lon": 24.5428495 },
+    { "lat": 46.5330569, "lon": 24.5433471 },
+    { "lat": 46.5330975, "lon": 24.5435174 },
+    { "lat": 46.5331143, "lon": 24.5436481 },
+    { "lat": 46.5331427, "lon": 24.5437454 },
+    { "lat": 46.5331793, "lon": 24.5437525 },
+    { "lat": 46.5332340, "lon": 24.5437704 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1454386259,
+  "bounds": {
+    "minlat": 46.5325030,
+    "minlon": 24.5415240,
+    "maxlat": 46.5332579,
+    "maxlon": 24.5422073
+  },
+  "geometry": [
+    { "lat": 46.5332579, "lon": 24.5415240 },
+    { "lat": 46.5325369, "lon": 24.5421766 },
+    { "lat": 46.5325030, "lon": 24.5422073 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1454386260,
+  "bounds": {
+    "minlat": 46.5328631,
+    "minlon": 24.5405951,
+    "maxlat": 46.5340262,
+    "maxlon": 24.5433316
+  },
+  "geometry": [
+    { "lat": 46.5328631, "lon": 24.5405951 },
+    { "lat": 46.5330324, "lon": 24.5409935 },
+    { "lat": 46.5331389, "lon": 24.5412441 },
+    { "lat": 46.5331903, "lon": 24.5413649 },
+    { "lat": 46.5332413, "lon": 24.5414848 },
+    { "lat": 46.5332579, "lon": 24.5415240 },
+    { "lat": 46.5334441, "lon": 24.5419619 },
+    { "lat": 46.5339384, "lon": 24.5431250 },
+    { "lat": 46.5340262, "lon": 24.5433316 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1454399856,
+  "bounds": {
+    "minlat": 46.5612248,
+    "minlon": 24.5690279,
+    "maxlat": 46.5633234,
+    "maxlon": 24.5699756
+  },
+  "geometry": [
+    { "lat": 46.5612248, "lon": 24.5690469 },
+    { "lat": 46.5612551, "lon": 24.5690279 },
+    { "lat": 46.5613030, "lon": 24.5690440 },
+    { "lat": 46.5614137, "lon": 24.5691727 },
+    { "lat": 46.5616175, "lon": 24.5693792 },
+    { "lat": 46.5617503, "lon": 24.5694838 },
+    { "lat": 46.5619863, "lon": 24.5695952 },
+    { "lat": 46.5621885, "lon": 24.5696472 },
+    { "lat": 46.5631234, "lon": 24.5699203 },
+    { "lat": 46.5633234, "lon": 24.5699756 }
+  ],
+  "tags": {
+    "highway": "cycleway"
+  }
+},
+{
+  "type": "way",
+  "id": 1515282371,
+  "bounds": {
+    "minlat": 46.5140916,
+    "minlon": 24.4976244,
+    "maxlat": 46.5181646,
+    "maxlon": 24.5057455
+  },
+  "geometry": [
+    { "lat": 46.5181646, "lon": 24.5057455 },
+    { "lat": 46.5176378, "lon": 24.5046961 },
+    { "lat": 46.5143544, "lon": 24.4981649 },
+    { "lat": 46.5140916, "lon": 24.4976244 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "permissive",
+    "highway": "cycleway",
+    "name": "Strada Mureșeni",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1525224512,
+  "bounds": {
+    "minlat": 46.5876362,
+    "minlon": 24.5891183,
+    "maxlat": 46.5877050,
+    "maxlon": 24.5891274
+  },
+  "geometry": [
+    { "lat": 46.5876362, "lon": 24.5891274 },
+    { "lat": 46.5876898, "lon": 24.5891183 },
+    { "lat": 46.5877050, "lon": 24.5891183 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "highway": "cycleway",
+    "note": "köszönjük Sófalvi Szabinak és társainak!",
+    "source": "BBB [with multi-Band GNSS receiver]",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1525224513,
+  "bounds": {
+    "minlat": 46.5875692,
+    "minlon": 24.5891274,
+    "maxlat": 46.5876362,
+    "maxlon": 24.5891756
+  },
+  "geometry": [
+    { "lat": 46.5875692, "lon": 24.5891756 },
+    { "lat": 46.5876362, "lon": 24.5891274 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "highway": "cycleway",
+    "layer": "1",
+    "note": "köszönjük Sófalvi Szabinak és társainak!",
+    "source": "BBB [with multi-Band GNSS receiver]",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1525224514,
+  "bounds": {
+    "minlat": 46.5674486,
+    "minlon": 24.5700431,
+    "maxlat": 46.5875692,
+    "maxlon": 24.5892477
+  },
+  "geometry": [
+    { "lat": 46.5674486, "lon": 24.5722015 },
+    { "lat": 46.5676127, "lon": 24.5721996 },
+    { "lat": 46.5677694, "lon": 24.5722076 },
+    { "lat": 46.5679004, "lon": 24.5722184 },
+    { "lat": 46.5687578, "lon": 24.5720762 },
+    { "lat": 46.5691321, "lon": 24.5720172 },
+    { "lat": 46.5695581, "lon": 24.5719689 },
+    { "lat": 46.5703879, "lon": 24.5720762 },
+    { "lat": 46.5707198, "lon": 24.5721433 },
+    { "lat": 46.5712213, "lon": 24.5721593 },
+    { "lat": 46.5715551, "lon": 24.5721728 },
+    { "lat": 46.5719515, "lon": 24.5721996 },
+    { "lat": 46.5721949, "lon": 24.5721781 },
+    { "lat": 46.5724844, "lon": 24.5721245 },
+    { "lat": 46.5727683, "lon": 24.5720199 },
+    { "lat": 46.5733528, "lon": 24.5717624 },
+    { "lat": 46.5741383, "lon": 24.5714083 },
+    { "lat": 46.5745089, "lon": 24.5712393 },
+    { "lat": 46.5752538, "lon": 24.5709550 },
+    { "lat": 46.5754934, "lon": 24.5708531 },
+    { "lat": 46.5760134, "lon": 24.5704669 },
+    { "lat": 46.5761609, "lon": 24.5703757 },
+    { "lat": 46.5767914, "lon": 24.5701718 },
+    { "lat": 46.5771970, "lon": 24.5700538 },
+    { "lat": 46.5775068, "lon": 24.5700431 },
+    { "lat": 46.5776450, "lon": 24.5700699 },
+    { "lat": 46.5779622, "lon": 24.5701785 },
+    { "lat": 46.5782166, "lon": 24.5703140 },
+    { "lat": 46.5784867, "lon": 24.5704883 },
+    { "lat": 46.5790296, "lon": 24.5709497 },
+    { "lat": 46.5790822, "lon": 24.5710328 },
+    { "lat": 46.5791209, "lon": 24.5711012 },
+    { "lat": 46.5791449, "lon": 24.5711763 },
+    { "lat": 46.5791559, "lon": 24.5712447 },
+    { "lat": 46.5791633, "lon": 24.5713212 },
+    { "lat": 46.5791725, "lon": 24.5714365 },
+    { "lat": 46.5792168, "lon": 24.5717543 },
+    { "lat": 46.5792393, "lon": 24.5718563 },
+    { "lat": 46.5792693, "lon": 24.5720507 },
+    { "lat": 46.5792813, "lon": 24.5721741 },
+    { "lat": 46.5792813, "lon": 24.5722613 },
+    { "lat": 46.5792702, "lon": 24.5723779 },
+    { "lat": 46.5792527, "lon": 24.5725322 },
+    { "lat": 46.5792066, "lon": 24.5727709 },
+    { "lat": 46.5791587, "lon": 24.5730378 },
+    { "lat": 46.5791034, "lon": 24.5733127 },
+    { "lat": 46.5790435, "lon": 24.5736399 },
+    { "lat": 46.5790232, "lon": 24.5737419 },
+    { "lat": 46.5790075, "lon": 24.5739041 },
+    { "lat": 46.5789983, "lon": 24.5741133 },
+    { "lat": 46.5789891, "lon": 24.5744567 },
+    { "lat": 46.5789881, "lon": 24.5748067 },
+    { "lat": 46.5790001, "lon": 24.5750253 },
+    { "lat": 46.5790407, "lon": 24.5753042 },
+    { "lat": 46.5791320, "lon": 24.5757066 },
+    { "lat": 46.5791992, "lon": 24.5760190 },
+    { "lat": 46.5792970, "lon": 24.5763838 },
+    { "lat": 46.5794481, "lon": 24.5768264 },
+    { "lat": 46.5796030, "lon": 24.5771724 },
+    { "lat": 46.5797652, "lon": 24.5774808 },
+    { "lat": 46.5799459, "lon": 24.5777222 },
+    { "lat": 46.5800565, "lon": 24.5778698 },
+    { "lat": 46.5801616, "lon": 24.5779851 },
+    { "lat": 46.5802519, "lon": 24.5780924 },
+    { "lat": 46.5803921, "lon": 24.5781541 },
+    { "lat": 46.5804750, "lon": 24.5781648 },
+    { "lat": 46.5806741, "lon": 24.5781675 },
+    { "lat": 46.5808917, "lon": 24.5781943 },
+    { "lat": 46.5811184, "lon": 24.5782399 },
+    { "lat": 46.5814927, "lon": 24.5783204 },
+    { "lat": 46.5823388, "lon": 24.5785511 },
+    { "lat": 46.5828993, "lon": 24.5787173 },
+    { "lat": 46.5832587, "lon": 24.5788085 },
+    { "lat": 46.5835297, "lon": 24.5789051 },
+    { "lat": 46.5837897, "lon": 24.5790338 },
+    { "lat": 46.5839242, "lon": 24.5791331 },
+    { "lat": 46.5840330, "lon": 24.5792256 },
+    { "lat": 46.5841233, "lon": 24.5793074 },
+    { "lat": 46.5841925, "lon": 24.5793946 },
+    { "lat": 46.5842588, "lon": 24.5795059 },
+    { "lat": 46.5843289, "lon": 24.5796548 },
+    { "lat": 46.5844026, "lon": 24.5798050 },
+    { "lat": 46.5844754, "lon": 24.5799606 },
+    { "lat": 46.5845307, "lon": 24.5800853 },
+    { "lat": 46.5845704, "lon": 24.5802006 },
+    { "lat": 46.5846128, "lon": 24.5803575 },
+    { "lat": 46.5846423, "lon": 24.5804849 },
+    { "lat": 46.5846681, "lon": 24.5806740 },
+    { "lat": 46.5846810, "lon": 24.5808041 },
+    { "lat": 46.5846865, "lon": 24.5809248 },
+    { "lat": 46.5846819, "lon": 24.5810187 },
+    { "lat": 46.5846699, "lon": 24.5811260 },
+    { "lat": 46.5846533, "lon": 24.5812225 },
+    { "lat": 46.5846358, "lon": 24.5813110 },
+    { "lat": 46.5846128, "lon": 24.5814116 },
+    { "lat": 46.5845602, "lon": 24.5815739 },
+    { "lat": 46.5845307, "lon": 24.5816557 },
+    { "lat": 46.5844846, "lon": 24.5817563 },
+    { "lat": 46.5844293, "lon": 24.5818917 },
+    { "lat": 46.5843943, "lon": 24.5820165 },
+    { "lat": 46.5843584, "lon": 24.5821117 },
+    { "lat": 46.5842846, "lon": 24.5822820 },
+    { "lat": 46.5841768, "lon": 24.5825221 },
+    { "lat": 46.5840892, "lon": 24.5827165 },
+    { "lat": 46.5840081, "lon": 24.5829003 },
+    { "lat": 46.5839215, "lon": 24.5831215 },
+    { "lat": 46.5838625, "lon": 24.5832892 },
+    { "lat": 46.5837906, "lon": 24.5835467 },
+    { "lat": 46.5837371, "lon": 24.5837921 },
+    { "lat": 46.5836662, "lon": 24.5842776 },
+    { "lat": 46.5836542, "lon": 24.5844935 },
+    { "lat": 46.5836505, "lon": 24.5846960 },
+    { "lat": 46.5836256, "lon": 24.5849039 },
+    { "lat": 46.5835721, "lon": 24.5851453 },
+    { "lat": 46.5835408, "lon": 24.5852593 },
+    { "lat": 46.5835279, "lon": 24.5853960 },
+    { "lat": 46.5835224, "lon": 24.5855637 },
+    { "lat": 46.5835390, "lon": 24.5857367 },
+    { "lat": 46.5835740, "lon": 24.5859352 },
+    { "lat": 46.5836569, "lon": 24.5861846 },
+    { "lat": 46.5837528, "lon": 24.5863938 },
+    { "lat": 46.5838726, "lon": 24.5865977 },
+    { "lat": 46.5842063, "lon": 24.5870805 },
+    { "lat": 46.5844570, "lon": 24.5873675 },
+    { "lat": 46.5847372, "lon": 24.5875955 },
+    { "lat": 46.5849861, "lon": 24.5878020 },
+    { "lat": 46.5850985, "lon": 24.5878932 },
+    { "lat": 46.5852404, "lon": 24.5880675 },
+    { "lat": 46.5853769, "lon": 24.5881748 },
+    { "lat": 46.5854414, "lon": 24.5882097 },
+    { "lat": 46.5855704, "lon": 24.5882553 },
+    { "lat": 46.5858506, "lon": 24.5883357 },
+    { "lat": 46.5860939, "lon": 24.5884082 },
+    { "lat": 46.5862248, "lon": 24.5884511 },
+    { "lat": 46.5864995, "lon": 24.5885396 },
+    { "lat": 46.5866451, "lon": 24.5886227 },
+    { "lat": 46.5867059, "lon": 24.5886683 },
+    { "lat": 46.5867815, "lon": 24.5887676 },
+    { "lat": 46.5869050, "lon": 24.5889232 },
+    { "lat": 46.5870193, "lon": 24.5890465 },
+    { "lat": 46.5871023, "lon": 24.5891538 },
+    { "lat": 46.5871842, "lon": 24.5892227 },
+    { "lat": 46.5872884, "lon": 24.5892477 },
+    { "lat": 46.5874378, "lon": 24.5892397 },
+    { "lat": 46.5875692, "lon": 24.5891756 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "no",
+    "highway": "cycleway",
+    "note": "köszönjük Sófalvi Szabinak és társainak!",
+    "source": "BBB [with multi-Band GNSS receiver]",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1525224519,
+  "bounds": {
+    "minlat": 46.5877050,
+    "minlon": 24.5873836,
+    "maxlat": 46.6073735,
+    "maxlon": 24.5990638
+  },
+  "geometry": [
+    { "lat": 46.5877050, "lon": 24.5891183 },
+    { "lat": 46.5877198, "lon": 24.5891250 },
+    { "lat": 46.5877419, "lon": 24.5891458 },
+    { "lat": 46.5877686, "lon": 24.5891793 },
+    { "lat": 46.5878064, "lon": 24.5892591 },
+    { "lat": 46.5878447, "lon": 24.5893510 },
+    { "lat": 46.5878672, "lon": 24.5894247 },
+    { "lat": 46.5879064, "lon": 24.5895763 },
+    { "lat": 46.5879567, "lon": 24.5897855 },
+    { "lat": 46.5879806, "lon": 24.5899243 },
+    { "lat": 46.5879912, "lon": 24.5900135 },
+    { "lat": 46.5880221, "lon": 24.5901744 },
+    { "lat": 46.5880590, "lon": 24.5903139 },
+    { "lat": 46.5880990, "lon": 24.5903957 },
+    { "lat": 46.5881631, "lon": 24.5905057 },
+    { "lat": 46.5882198, "lon": 24.5906123 },
+    { "lat": 46.5882576, "lon": 24.5906746 },
+    { "lat": 46.5882765, "lon": 24.5907162 },
+    { "lat": 46.5882926, "lon": 24.5907464 },
+    { "lat": 46.5883175, "lon": 24.5907719 },
+    { "lat": 46.5883364, "lon": 24.5907893 },
+    { "lat": 46.5883645, "lon": 24.5907973 },
+    { "lat": 46.5883963, "lon": 24.5907927 },
+    { "lat": 46.5884571, "lon": 24.5907611 },
+    { "lat": 46.5885244, "lon": 24.5907209 },
+    { "lat": 46.5886046, "lon": 24.5906585 },
+    { "lat": 46.5887115, "lon": 24.5905694 },
+    { "lat": 46.5887986, "lon": 24.5905077 },
+    { "lat": 46.5888520, "lon": 24.5904480 },
+    { "lat": 46.5889483, "lon": 24.5902723 },
+    { "lat": 46.5890285, "lon": 24.5900805 },
+    { "lat": 46.5890801, "lon": 24.5899585 },
+    { "lat": 46.5891156, "lon": 24.5898934 },
+    { "lat": 46.5891534, "lon": 24.5898432 },
+    { "lat": 46.5891921, "lon": 24.5898022 },
+    { "lat": 46.5892253, "lon": 24.5897781 },
+    { "lat": 46.5892635, "lon": 24.5897674 },
+    { "lat": 46.5892912, "lon": 24.5897714 },
+    { "lat": 46.5893221, "lon": 24.5897888 },
+    { "lat": 46.5893553, "lon": 24.5898183 },
+    { "lat": 46.5893815, "lon": 24.5898599 },
+    { "lat": 46.5894059, "lon": 24.5899142 },
+    { "lat": 46.5894391, "lon": 24.5900162 },
+    { "lat": 46.5894811, "lon": 24.5901556 },
+    { "lat": 46.5895221, "lon": 24.5903132 },
+    { "lat": 46.5895981, "lon": 24.5905915 },
+    { "lat": 46.5897751, "lon": 24.5911936 },
+    { "lat": 46.5899013, "lon": 24.5916349 },
+    { "lat": 46.5899741, "lon": 24.5918226 },
+    { "lat": 46.5901179, "lon": 24.5921472 },
+    { "lat": 46.5904552, "lon": 24.5928217 },
+    { "lat": 46.5906838, "lon": 24.5932335 },
+    { "lat": 46.5908137, "lon": 24.5934440 },
+    { "lat": 46.5908976, "lon": 24.5935594 },
+    { "lat": 46.5910626, "lon": 24.5937552 },
+    { "lat": 46.5913178, "lon": 24.5940381 },
+    { "lat": 46.5915077, "lon": 24.5942178 },
+    { "lat": 46.5916257, "lon": 24.5943359 },
+    { "lat": 46.5917565, "lon": 24.5944592 },
+    { "lat": 46.5919206, "lon": 24.5945612 },
+    { "lat": 46.5920901, "lon": 24.5946443 },
+    { "lat": 46.5923279, "lon": 24.5947167 },
+    { "lat": 46.5925546, "lon": 24.5947516 },
+    { "lat": 46.5927961, "lon": 24.5947731 },
+    { "lat": 46.5929988, "lon": 24.5947838 },
+    { "lat": 46.5931868, "lon": 24.5947677 },
+    { "lat": 46.5933914, "lon": 24.5946979 },
+    { "lat": 46.5935942, "lon": 24.5946068 },
+    { "lat": 46.5937435, "lon": 24.5945102 },
+    { "lat": 46.5938909, "lon": 24.5943546 },
+    { "lat": 46.5941029, "lon": 24.5940489 },
+    { "lat": 46.5942337, "lon": 24.5937940 },
+    { "lat": 46.5943314, "lon": 24.5935339 },
+    { "lat": 46.5943996, "lon": 24.5932281 },
+    { "lat": 46.5944623, "lon": 24.5929518 },
+    { "lat": 46.5944991, "lon": 24.5927694 },
+    { "lat": 46.5945194, "lon": 24.5925790 },
+    { "lat": 46.5945268, "lon": 24.5922571 },
+    { "lat": 46.5945452, "lon": 24.5919755 },
+    { "lat": 46.5945452, "lon": 24.5915168 },
+    { "lat": 46.5945212, "lon": 24.5909536 },
+    { "lat": 46.5944973, "lon": 24.5906505 },
+    { "lat": 46.5944752, "lon": 24.5903259 },
+    { "lat": 46.5944733, "lon": 24.5901141 },
+    { "lat": 46.5944789, "lon": 24.5899826 },
+    { "lat": 46.5945047, "lon": 24.5898378 },
+    { "lat": 46.5945360, "lon": 24.5896500 },
+    { "lat": 46.5945729, "lon": 24.5895159 },
+    { "lat": 46.5946263, "lon": 24.5893630 },
+    { "lat": 46.5947074, "lon": 24.5892772 },
+    { "lat": 46.5949267, "lon": 24.5890895 },
+    { "lat": 46.5951700, "lon": 24.5888695 },
+    { "lat": 46.5954096, "lon": 24.5886093 },
+    { "lat": 46.5955294, "lon": 24.5884618 },
+    { "lat": 46.5956566, "lon": 24.5883277 },
+    { "lat": 46.5958335, "lon": 24.5881775 },
+    { "lat": 46.5960086, "lon": 24.5880327 },
+    { "lat": 46.5962169, "lon": 24.5878476 },
+    { "lat": 46.5963404, "lon": 24.5877001 },
+    { "lat": 46.5964343, "lon": 24.5876008 },
+    { "lat": 46.5964952, "lon": 24.5875311 },
+    { "lat": 46.5965541, "lon": 24.5874989 },
+    { "lat": 46.5966518, "lon": 24.5874909 },
+    { "lat": 46.5968877, "lon": 24.5874828 },
+    { "lat": 46.5970167, "lon": 24.5874694 },
+    { "lat": 46.5971476, "lon": 24.5874801 },
+    { "lat": 46.5972324, "lon": 24.5875204 },
+    { "lat": 46.5973098, "lon": 24.5875150 },
+    { "lat": 46.5975217, "lon": 24.5875069 },
+    { "lat": 46.5977245, "lon": 24.5874855 },
+    { "lat": 46.5979217, "lon": 24.5874426 },
+    { "lat": 46.5980820, "lon": 24.5873970 },
+    { "lat": 46.5981870, "lon": 24.5873836 },
+    { "lat": 46.5982737, "lon": 24.5874104 },
+    { "lat": 46.5983658, "lon": 24.5874828 },
+    { "lat": 46.5984709, "lon": 24.5875820 },
+    { "lat": 46.5985999, "lon": 24.5876947 },
+    { "lat": 46.5986975, "lon": 24.5877698 },
+    { "lat": 46.5987842, "lon": 24.5878530 },
+    { "lat": 46.5988726, "lon": 24.5879066 },
+    { "lat": 46.5989685, "lon": 24.5879361 },
+    { "lat": 46.5990624, "lon": 24.5879629 },
+    { "lat": 46.5991601, "lon": 24.5879844 },
+    { "lat": 46.5992357, "lon": 24.5880273 },
+    { "lat": 46.5992873, "lon": 24.5880997 },
+    { "lat": 46.5993389, "lon": 24.5881909 },
+    { "lat": 46.5994126, "lon": 24.5883331 },
+    { "lat": 46.5995140, "lon": 24.5885423 },
+    { "lat": 46.5996098, "lon": 24.5887086 },
+    { "lat": 46.5996872, "lon": 24.5888507 },
+    { "lat": 46.5997554, "lon": 24.5889929 },
+    { "lat": 46.5997830, "lon": 24.5890975 },
+    { "lat": 46.5998310, "lon": 24.5892665 },
+    { "lat": 46.5998826, "lon": 24.5894328 },
+    { "lat": 46.5999268, "lon": 24.5895830 },
+    { "lat": 46.5999563, "lon": 24.5897359 },
+    { "lat": 46.6000042, "lon": 24.5899585 },
+    { "lat": 46.6000429, "lon": 24.5901811 },
+    { "lat": 46.6000834, "lon": 24.5904037 },
+    { "lat": 46.6001221, "lon": 24.5906210 },
+    { "lat": 46.6001442, "lon": 24.5907631 },
+    { "lat": 46.6001627, "lon": 24.5909482 },
+    { "lat": 46.6001682, "lon": 24.5911360 },
+    { "lat": 46.6001535, "lon": 24.5912862 },
+    { "lat": 46.6001055, "lon": 24.5914793 },
+    { "lat": 46.5999176, "lon": 24.5921177 },
+    { "lat": 46.5997259, "lon": 24.5926729 },
+    { "lat": 46.5996448, "lon": 24.5929384 },
+    { "lat": 46.5996190, "lon": 24.5931181 },
+    { "lat": 46.5995987, "lon": 24.5933649 },
+    { "lat": 46.5995435, "lon": 24.5937619 },
+    { "lat": 46.5994937, "lon": 24.5941293 },
+    { "lat": 46.5994808, "lon": 24.5943895 },
+    { "lat": 46.5994845, "lon": 24.5946577 },
+    { "lat": 46.5994458, "lon": 24.5950225 },
+    { "lat": 46.5993057, "lon": 24.5955643 },
+    { "lat": 46.5989906, "lon": 24.5966050 },
+    { "lat": 46.5986957, "lon": 24.5975438 },
+    { "lat": 46.5984580, "lon": 24.5983109 },
+    { "lat": 46.5983326, "lon": 24.5986783 },
+    { "lat": 46.5982884, "lon": 24.5988178 },
+    { "lat": 46.5982663, "lon": 24.5989010 },
+    { "lat": 46.5982608, "lon": 24.5989841 },
+    { "lat": 46.5982586, "lon": 24.5990638 },
+    { "lat": 46.5983474, "lon": 24.5990404 },
+    { "lat": 46.5985593, "lon": 24.5989680 },
+    { "lat": 46.5991675, "lon": 24.5988366 },
+    { "lat": 46.5994089, "lon": 24.5987695 },
+    { "lat": 46.5995840, "lon": 24.5987052 },
+    { "lat": 46.6002087, "lon": 24.5985094 },
+    { "lat": 46.6003875, "lon": 24.5984396 },
+    { "lat": 46.6007911, "lon": 24.5983699 },
+    { "lat": 46.6010768, "lon": 24.5983028 },
+    { "lat": 46.6013606, "lon": 24.5981526 },
+    { "lat": 46.6016315, "lon": 24.5979327 },
+    { "lat": 46.6018102, "lon": 24.5977637 },
+    { "lat": 46.6019447, "lon": 24.5975545 },
+    { "lat": 46.6020498, "lon": 24.5973024 },
+    { "lat": 46.6021714, "lon": 24.5969939 },
+    { "lat": 46.6025934, "lon": 24.5963502 },
+    { "lat": 46.6028017, "lon": 24.5959827 },
+    { "lat": 46.6032568, "lon": 24.5951056 },
+    { "lat": 46.6034595, "lon": 24.5947167 },
+    { "lat": 46.6036070, "lon": 24.5944566 },
+    { "lat": 46.6036880, "lon": 24.5943198 },
+    { "lat": 46.6037452, "lon": 24.5942554 },
+    { "lat": 46.6037802, "lon": 24.5942178 },
+    { "lat": 46.6038207, "lon": 24.5941937 },
+    { "lat": 46.6038594, "lon": 24.5942017 },
+    { "lat": 46.6039368, "lon": 24.5942286 },
+    { "lat": 46.6041874, "lon": 24.5943117 },
+    { "lat": 46.6044786, "lon": 24.5943734 },
+    { "lat": 46.6048342, "lon": 24.5944270 },
+    { "lat": 46.6050480, "lon": 24.5944566 },
+    { "lat": 46.6051715, "lon": 24.5944968 },
+    { "lat": 46.6052783, "lon": 24.5945826 },
+    { "lat": 46.6053650, "lon": 24.5947087 },
+    { "lat": 46.6054589, "lon": 24.5949367 },
+    { "lat": 46.6055548, "lon": 24.5952290 },
+    { "lat": 46.6056815, "lon": 24.5955086 },
+    { "lat": 46.6058035, "lon": 24.5956743 },
+    { "lat": 46.6059638, "lon": 24.5958942 },
+    { "lat": 46.6061610, "lon": 24.5961571 },
+    { "lat": 46.6064540, "lon": 24.5964655 },
+    { "lat": 46.6066143, "lon": 24.5966345 },
+    { "lat": 46.6067507, "lon": 24.5967311 },
+    { "lat": 46.6069202, "lon": 24.5968491 },
+    { "lat": 46.6070934, "lon": 24.5969537 },
+    { "lat": 46.6072334, "lon": 24.5970476 },
+    { "lat": 46.6073403, "lon": 24.5971414 },
+    { "lat": 46.6073735, "lon": 24.5972165 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "no",
+    "highway": "cycleway",
+    "note": "köszönjük Sófalvi Szabinak és társainak!",
+    "source": "BBB [with multi-Band GNSS receiver]",
+    "surface": "asphalt",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1570308213,
+  "bounds": {
+    "minlat": 46.5331962,
+    "minlon": 24.5723922,
+    "maxlat": 46.5333284,
+    "maxlon": 24.5732458
+  },
+  "geometry": [
+    { "lat": 46.5333284, "lon": 24.5723922 },
+    { "lat": 46.5332493, "lon": 24.5729125 },
+    { "lat": 46.5332447, "lon": 24.5729443 },
+    { "lat": 46.5331962, "lon": 24.5732458 }
+  ],
+  "tags": {
+    "cycleway": "lane",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "RO:urban",
+    "maxweight": "7.5",
+    "name": "Bulevardul Pandurilor",
+    "name:hu": "Pandúrok sugárút",
+    "name:ro": "Bulevardul Pandurilor",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}

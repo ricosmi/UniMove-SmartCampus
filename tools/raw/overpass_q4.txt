@@ -1,0 +1,7 @@
+[out:json][timeout:120];
+relation["route"="bus"](46.50,24.50,46.59,24.63)->.r;
+.r out body;
+way(r.r);
+out geom;
+node(r.r);
+out;

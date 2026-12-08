@@ -1,0 +1,10 @@
+[out:json][timeout:90];
+(
+  way["highway"="cycleway"](46.50,24.50,46.59,24.63);
+  way["cycleway"~"lane|track|shared_lane"](46.50,24.50,46.59,24.63);
+  way["cycleway:right"~"lane|track"](46.50,24.50,46.59,24.63);
+  way["cycleway:left"~"lane|track"](46.50,24.50,46.59,24.63);
+  way["cycleway:both"~"lane|track"](46.50,24.50,46.59,24.63);
+  way["bicycle"="designated"](46.50,24.50,46.59,24.63);
+);
+out geom tags;

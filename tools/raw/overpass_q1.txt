@@ -1,0 +1,7 @@
+[out:json][timeout:50];
+(
+  nwr["amenity"~"^(university|college)$"](46.50,24.50,46.59,24.63);
+  nwr["building"~"^(university|dormitory)$"](46.50,24.50,46.59,24.63);
+  nwr["building"="dormitory"](46.50,24.50,46.59,24.63);
+);
+out center tags;

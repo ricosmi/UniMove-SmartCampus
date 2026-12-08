@@ -1,0 +1,10 @@
+[out:json][timeout:90];
+(
+  node["highway"="bus_stop"](46.50,24.50,46.59,24.63);
+  node["public_transport"="platform"](46.50,24.50,46.59,24.63);
+)->.stops;
+.stops out tags;
+relation["route"="bus"](46.50,24.50,46.59,24.63);
+out tags;
+>;
+out skel qt;
