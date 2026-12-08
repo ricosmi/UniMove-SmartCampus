@@ -1,4 +1,5 @@
 import { createEngine, localAgent } from "./engine.js";
+import { createCampusBuildings } from "./campus-buildings.js";
 import { I18N } from "./i18n.js";
 import { icon } from "./icons.js";
 
@@ -28,7 +29,7 @@ const state = {
   schedule: [],
 };
 const t = () => I18N[state.lang];
-let engine, map, data, planSeq = 0, popup = null, btn3d = null;
+let engine, campusBuildings, map, data, planSeq = 0, popup = null, btn3d = null;
 const markers = {};
 let endMarkers = [];
 let meMarker = null, gpsWatch = null;
@@ -37,9 +38,16 @@ let FALLBACK_FROM = "camin1";
 // ---------- boot ----------
 (async function init() {
   readHash(true);
-  const [places, transit, poi] = await Promise.all(["places", "transit", "poi"].map((f) => fetch(`data/${f}.json`).then((r) => r.json())));
-  data = { places, transit, poi };
+  const [places, transit, poi, rooms, timetable] = await Promise.all([
+    fetch("data/places.json").then((r) => r.json()),
+    fetch("data/transit.json").then((r) => r.json()),
+    fetch("data/poi.json").then((r) => r.json()),
+    fetch("data/rooms.json").then((r) => (r.ok ? r.json() : { rooms: [] })).catch(() => ({ rooms: [] })),
+    fetch("data/timetable.json").then((r) => (r.ok ? r.json() : { events: [] })).catch(() => ({ events: [] })),
+  ]);
+  data = { places, transit, poi, rooms };
   engine = createEngine({ places, transit, poi });
+  campusBuildings = createCampusBuildings({ placesData: places, roomsData: rooms, timetableData: timetable, engine });
   hydrateIcons();
   bindUI();
   applyI18n();
@@ -54,7 +62,6 @@ let FALLBACK_FROM = "camin1";
 
 function readHash(initial = false) {
   const h = new URLSearchParams(location.hash.slice(1));
-  // On page load we always start from the user's GPS position; a "from" in the link is only the fallback.
   if (h.get("from")) {
     if (initial && h.get("from") !== "gps") FALLBACK_FROM = h.get("from");
     else state.from = h.get("from");
@@ -100,13 +107,31 @@ function applyI18n() {
 function fillSelects() {
   const L = t();
   const groups = ["dorm", "faculty", "hospital", "city"];
-  const html = groups.map((g) => `<optgroup label="${esc(L.groups[g])}">${engine.placeList.filter((p) => p.type === g).map((p) => `<option value="${p.id}">${esc(p.name[state.lang])}</option>`).join("")}</optgroup>`).join("");
+  const baseHtml = groups
+    .map((g) => `<optgroup label="${esc(L.groups[g])}">${engine.placeList.filter((p) => p.type === g).map((p) => `<option value="${p.id}">${esc(p.name[state.lang])}</option>`).join("")}</optgroup>`)
+    .join("");
+
+  const roomsList = campusBuildings?.allRooms || [];
+  const roomsGroupLabel = { ro: "Săli & Amfiteatre UMFST", hu: "Termek és Előadók", en: "Rooms & Amphitheaters" }[state.lang] || "Săli & Amfiteatre";
+  const roomsHtml = roomsList.length
+    ? `<optgroup label="${esc(roomsGroupLabel)}">${roomsList
+      .map((r) => {
+        const rName = r.name?.[state.lang] || r.name?.ro || r.code;
+        const bShort = engine.placeShort(r.building, state.lang);
+        const statusTag = r.isInferred ? " [corp dedus]" : "";
+        return `<option value="room:${esc(r.id)}">${esc(r.code)} – ${esc(rName)} (${esc(bShort)})${statusTag}</option>`;
+      })
+      .join("")}</optgroup>`
+    : "";
+
   const gpsLabel = state.gps.status === "ok" ? gpsOptionLabel() : L.myLocation;
   const gpsOpt = `<option value="gps">${esc(gpsLabel)}</option>`;
+
   for (const [sel, key] of [[$("#fromSel"), "from"], [$("#toSel"), "to"]]) {
+    const html = key === "to" ? baseHtml + roomsHtml : baseHtml;
     sel.innerHTML = (key === "from" || state[key] === "gps" ? gpsOpt : "") + html;
     const id = state[key];
-    if (id !== "gps" && !engine.placeById[id]) {
+    if (id !== "gps" && !id.startsWith("room:") && !engine.placeById[id]) {
       const p = engine.resolvePlace(id);
       if (p) sel.insertAdjacentHTML("afterbegin", `<option value="${esc(id)}">${esc(engine.placeName(p, state.lang))}</option>`);
     }
@@ -119,7 +144,11 @@ function bindUI() {
   $("#fromSel").addEventListener("change", (e) => { state.from = e.target.value; renderGps(); if (state.from === "gps") locate(); else plan(); });
   $("#gpsBtn").addEventListener("click", () => { state.from = "gps"; if (state.to === "gps") state.to = "umfst-main"; fillSelects(); locate(); });
   $("#toSel").addEventListener("change", (e) => { state.to = e.target.value; plan(); });
-  $("#swapBtn").addEventListener("click", () => { [state.from, state.to] = [state.to, state.from]; fillSelects(); renderGps(); plan(); });
+  $("#swapBtn").addEventListener("click", () => {
+    const cleanFrom = state.from.startsWith("room:") ? (campusBuildings?.resolveRoomDestination(state.from.slice(5))?.buildingId || "umfst-main") : state.from;
+    [state.from, state.to] = [state.to, cleanFrom];
+    fillSelects(); renderGps(); plan();
+  });
   $("#timeInp").addEventListener("change", (e) => { state.arriveBy = e.target.value || null; syncTimeUI(); plan(); });
   $$(".chip-sm[data-time]").forEach((b) => b.addEventListener("click", () => { state.arriveBy = b.dataset.time; syncTimeUI(); plan(); }));
   $("#asapBtn").addEventListener("click", () => { state.arriveBy = null; syncTimeUI(); plan(); });
@@ -180,7 +209,7 @@ function setSheet(s) {
   p.dataset.sheet = s;
   $("#sheetHandle").setAttribute("aria-expanded", String(s !== "min"));
   clearTimeout(setSheet.timer);
-  if (s !== "full" && state.plan) setSheet.timer = setTimeout(() => drawRoute(true), 300); // re-fit route above the sheet
+  if (s !== "full" && state.plan) setSheet.timer = setTimeout(() => drawRoute(true), 300);
 }
 function bindSheet() {
   const handle = $("#sheetHandle"), panel = $("#panel");
@@ -270,17 +299,29 @@ function renderEngineBadge() {
 }
 
 // ---------- planning ----------
+function resolveEndpointId(ref) {
+  if (typeof ref === "string" && ref.startsWith("room:")) {
+    const resolved = campusBuildings?.resolveRoomDestination(ref.slice(5), state.lang);
+    return resolved ? resolved.buildingId : "umfst-main";
+  }
+  return ref;
+}
+
 async function plan() {
   const seq = ++planSeq;
   writeHash();
   $("#options").innerHTML = '<div class="skeleton"></div>'.repeat(4);
   $("#distLabel").textContent = "";
-  if (state.from === state.to) { $("#options").innerHTML = ""; return; }
-  if ((state.from === "gps" || state.to === "gps") && state.gps.status !== "ok") return; // locate() will call plan()
+
+  const resolvedFrom = resolveEndpointId(state.from);
+  const resolvedTo = resolveEndpointId(state.to);
+
+  if (resolvedFrom === resolvedTo) { $("#options").innerHTML = ""; return; }
+  if ((resolvedFrom === "gps" || resolvedTo === "gps") && state.gps.status !== "ok") return;
   try {
     const p = await engine.planTrip({
-      from: state.from,
-      to: state.to,
+      from: resolvedFrom,
+      to: resolvedTo,
       arriveBy: state.arriveBy,
       conditions: conditions(),
       lang: state.lang,
@@ -288,6 +329,10 @@ async function plan() {
     });
     if (seq !== planSeq) return;
     if (p.error) throw new Error(p.error);
+    if (state.to.startsWith("room:")) {
+      const roomDest = campusBuildings?.resolveRoomDestination(state.to.slice(5), state.lang);
+      if (roomDest) p.roomDestination = roomDest;
+    }
     setPlan(p);
     logTrip(p, p.recommended);
   } catch (err) {
@@ -313,7 +358,9 @@ const lineChips = (refs) => (refs || []).map((r) => `<span class="line-chip" sty
 
 function renderOptions() {
   const L = t(), p = state.plan;
-  $("#distLabel").textContent = `${p.straightKm.toFixed(1)} km`;
+  const inferredWarn = p.roomDestination?.isInferred ? " • ⚠️ Corp dedus din prefix" : "";
+  const roomTag = p.roomDestination ? ` • 📍 ${p.roomDestination.code} (${p.roomDestination.floor})${inferredWarn}` : "";
+  $("#distLabel").textContent = `${p.straightKm.toFixed(1)} km${roomTag}`;
   $("#options").innerHTML = p.options.map((o) => {
     const badges = [];
     if (o.recommended) badges.push(`<span class="badge">${esc(L.recommended)}</span>`);
@@ -345,10 +392,11 @@ function renderSummary() {
   if (!o) { el.hidden = true; return; }
   const p = state.plan;
   const name = (pl) => engine.placeShort(engine.resolvePlace(pl.id) || pl, state.lang);
+  const toLabel = p.roomDestination ? `${p.roomDestination.code} (${name(p.to)})` : name(p.to);
   el.hidden = false;
   el.innerHTML = `<span class="ts-ic" style="background:${MODE_COLOR[o.mode]}">${icon(MODE_ICON[o.mode], 20)}</span>
     <span class="ts-main"><span class="ts-title">${esc(L.modes[o.mode])} ${o.mode === "bus" ? lineChips(o.lines) : ""}</span>
-    <span class="ts-sub" style="display:block">${esc(name(p.from))} → ${esc(name(p.to))} • ${o.duration} ${esc(L.min)}</span></span>
+    <span class="ts-sub" style="display:block">${esc(name(p.from))} → ${esc(toLabel)} • ${o.duration} ${esc(L.min)}</span></span>
     <span class="ts-time"><small>${esc(L.leaveAt)}</small>${o.departAt}</span>`;
 }
 
@@ -414,7 +462,7 @@ function add3dBuildings() {
 
 function addLayers() {
   const dark = state.theme === "dark";
-  if (state.is3d) add3dBuildings(); // only built when used
+  if (state.is3d) add3dBuildings();
   const T = data.transit, POI = data.poi;
   map.addSource("um-lines", { type: "geojson", data: fc(T.routes.map((r) => ({ type: "Feature", properties: { ref: r.ref, color: r.color, from: r.from, to: r.to }, geometry: { type: "LineString", coordinates: r.line } }))) });
   map.addSource("um-stops", { type: "geojson", data: fc(T.stops.map((s) => ({ type: "Feature", properties: { name: s.name, lines: s.lines.join(",") }, geometry: { type: "Point", coordinates: [s.lon, s.lat] } }))) });
@@ -497,7 +545,9 @@ function createPlaceMarkers() {
 }
 function placePopup(p) {
   const L = t();
-  openPopup([p.lon, p.lat], `<div class="pop-title">${esc(p.name[state.lang])}</div><div class="pop-sub">${esc(p.addr)}</div>
+  const rooms = campusBuildings?.getRoomsByBuilding(p.id) || [];
+  const roomsBadge = rooms.length ? `<div class="pop-sub" style="margin-top:4px;opacity:0.85;">🚪 ${rooms.map((r) => esc(r.code)).join(", ")}</div>` : "";
+  openPopup([p.lon, p.lat], `<div class="pop-title">${esc(p.name[state.lang])}</div><div class="pop-sub">${esc(p.addr)}</div>${roomsBadge}
     <div class="pop-actions"><button class="btn btn-soft" data-act="from">${esc(L.setFrom)}</button><button class="btn btn-primary" data-act="to">${esc(L.setTo)}</button></div>`);
   const node = popup.getElement();
   node.querySelector('[data-act="from"]').addEventListener("click", () => { popup.remove(); goPlace(p.id, "from"); });
@@ -518,7 +568,6 @@ function updatePlaceMarkers() {
   }
 }
 
-// keep the route visible next to the floating panel / above the bottom sheet
 function mapPadding() {
   if (isMobile()) {
     const sheetTop = $("#panel").getBoundingClientRect().top - $(".app").getBoundingClientRect().top;
@@ -528,7 +577,7 @@ function mapPadding() {
   const W = $(".app").getBoundingClientRect().width;
   const left = $("#panel").getBoundingClientRect().right + 40;
   let right = state.aiOpen ? 440 : 80;
-  if (W - left - right < 220) right = 60; // narrow window: let the route pass under the chat
+  if (W - left - right < 220) right = 60;
   return { top: 60, bottom: 60, left, right };
 }
 
@@ -613,9 +662,15 @@ async function sendChat(text) {
   typing.innerHTML = `<span class="typing"><i></i><i></i><i></i></span>`;
   $("#chatLog").appendChild(typing); scrollChat();
   let res;
-  const ctx = { lang: state.lang, from: state.from, to: state.to, arriveBy: state.arriveBy, conditions: conditions() };
+  const ctx = {
+    lang: state.lang,
+    from: resolveEndpointId(state.from),
+    to: resolveEndpointId(state.to),
+    arriveBy: state.arriveBy,
+    conditions: conditions(),
+  };
   try {
-    if (state.ai === "offline") throw new Error("static hosting: no API"); // plain web hosting -> run in browser
+    if (state.ai === "offline") throw new Error("static hosting: no API");
     const r = await fetch("api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: state.chat, ...ctx, gps: state.gps.status === "ok" ? { lat: state.gps.lat, lon: state.gps.lon, accuracy: state.gps.accuracy } : null }) });
     if (!r.ok) throw new Error(r.status);
     res = await r.json();
@@ -650,12 +705,33 @@ function showNearby(res) {
   if (target && map) map.flyTo({ center: [target.lon, target.lat], zoom: key === "bike" ? 14.6 : 16, pitch: state.is3d ? 50 : 0, duration: reducedMotion() ? 0 : 900 });
 }
 
-// ---------- places tab ----------
+// ---------- places tab (includes rooms & subjects search!) ----------
 function renderPlaces() {
   const L = t(), q = engine ? $("#placeSearch").value.trim() : "";
-  const nq = q.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const match = (p) => !nq || `${p.name.ro} ${p.name.hu} ${p.name.en} ${p.addr}`.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(nq);
-  const html = ["faculty", "dorm", "hospital", "city"].map((g) => {
+  const nq = q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const match = (p) => !nq || `${p.name.ro} ${p.name.hu} ${p.name.en} ${p.addr}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").includes(nq);
+
+  const matchingRooms = q && campusBuildings ? campusBuildings.searchRooms(q, 8) : [];
+  const roomsGroupLabel = { ro: "Săli & Amfiteatre", hu: "Termek és Előadók", en: "Rooms & Amphitheaters" }[state.lang] || "Săli";
+  const roomsHtml = matchingRooms.length
+    ? `<div class="pl-group">${esc(roomsGroupLabel)}</div>${matchingRooms
+      .map((r) => {
+        const rName = r.name?.[state.lang] || r.name?.ro || r.code;
+        const bName = engine.placeShort(r.building, state.lang);
+        return `
+      <div class="pl-item">
+        <span class="pm faculty" aria-hidden="true">${icon("cap", 15)}</span>
+        <button type="button" class="pl-text" data-fly="${esc(r.buildingId)}" title="${esc(L.flyTo)}">
+          <span class="pl-name">${esc(r.code)} • ${esc(rName)}${r.isInferred ? " ⚠️" : ""}</span>
+          <span class="pl-addr">${esc(bName)} • ${esc(r.floor)}${r.matchedSubjects?.length ? ` • 📚 ${esc(r.matchedSubjects.join(", "))}` : ""}</span>
+        </button>
+        <button type="button" class="btn btn-primary pl-go" data-to="room:${esc(r.id)}">${esc(L.go)}</button>
+      </div>`;
+      })
+      .join("")}`
+    : "";
+
+  const placesHtml = ["faculty", "dorm", "hospital", "city"].map((g) => {
     const items = engine.placeList.filter((p) => p.type === g && match(p));
     if (!items.length) return "";
     return `<div class="pl-group">${esc(L.groups[g])}</div>${items.map((p) => `
@@ -665,10 +741,13 @@ function renderPlaces() {
         <button type="button" class="btn btn-primary pl-go" data-to="${p.id}">${esc(L.go)}</button>
       </div>`).join("")}`;
   }).join("");
+
+  const html = roomsHtml + placesHtml;
   const list = $("#placeList");
   list.innerHTML = html || `<div class="empty">${esc(L.notFoundPlace)}</div>`;
   $$("[data-fly]", list).forEach((b) => b.addEventListener("click", () => {
     const p = engine.placeById[b.dataset.fly];
+    if (!p) return;
     if (isMobile()) setSheet("min");
     map.flyTo({ center: [p.lon, p.lat], zoom: 16.3, pitch: state.is3d ? 55 : 0, duration: reducedMotion() ? 0 : 900 });
     placePopup(p);
@@ -942,7 +1021,10 @@ function parseIcsText(text) {
     const loc = (/LOCATION[^:]*:(.+)/.exec(b)?.[1] || "UMFST Corp Central").trim();
     const dt = /DTSTART[^:]*:\d{8}T(\d{2})(\d{2})/.exec(b);
     const time = dt ? `${dt[1]}:${dt[2]}` : "08:00";
-    const resolved = engine.resolvePlace(loc) || engine.placeById["umfst-main"];
+    const roomMatch = campusBuildings?.resolveRoomDestination(loc, state.lang);
+    const resolved = roomMatch
+      ? { id: roomMatch.buildingId }
+      : engine.resolvePlace(loc) || engine.placeById["umfst-main"];
     events.push({ course: sum, room: loc, toId: resolved.id, time });
   }
   return events.length ? events.slice(0, 8) : PRESET_SCHEDULES.med.mon;

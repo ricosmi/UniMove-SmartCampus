@@ -308,19 +308,53 @@
     {
       "id": "umfst-iorga",
       "type": "faculty",
-      "lat": 46.54718,
-      "lon": 24.56824,
+      "lat": 46.54750,
+      "lon": 24.56850,
+      "addr": "Str. Nicolae Iorga nr. 1 (Corp A), Târgu Mureș",
       "name": {
-        "ro": "UMFST – Campus N. Iorga (Corp R / Inginerie & Litere)",
-        "hu": "MOGYTTE – N. Iorga campus (R épület / Mérnöki)",
-        "en": "UMFST – N. Iorga Campus (Building R / Eng & IT)"
+        "ro": "UMFST – Campus N. Iorga – Corp A",
+        "hu": "MOGYTTE – N. Iorga Campusz – A épület",
+        "en": "UMFST – N. Iorga Campus – Building A"
       },
       "short": {
-        "ro": "UMFST Iorga (Corp R)",
-        "hu": "MOGYTTE Iorga (R)",
-        "en": "UMFST Iorga (Bldg R)"
+        "ro": "Iorga Corp A",
+        "hu": "Iorga A épület",
+        "en": "Iorga Bldg A"
+      }
+    },
+    {
+      "id": "iorga-l",
+      "type": "faculty",
+      "lat": 46.54695,
+      "lon": 24.56818,
+      "addr": "Str. Nicolae Iorga nr. 1 (Corp L – Laboratoare), Târgu Mureș",
+      "name": {
+        "ro": "UMFST – Campus N. Iorga – Corp L (Laboratoare)",
+        "hu": "MOGYTTE – N. Iorga Campusz – L épület (Laborok)",
+        "en": "UMFST – N. Iorga Campus – Building L (Labs)"
       },
-      "addr": "Str. Nicolae Iorga 1",
+      "short": {
+        "ro": "Iorga Corp L",
+        "hu": "Iorga L épület",
+        "en": "Iorga Bldg L"
+      }
+    },
+    {
+      "id": "iorga-r",
+      "type": "faculty",
+      "lat": 46.54690,
+      "lon": 24.56850,
+      "addr": "Str. Nicolae Iorga nr. 1 (Corp R), Târgu Mureș",
+      "name": {
+        "ro": "UMFST – Campus N. Iorga – Corp R",
+        "hu": "MOGYTTE – N. Iorga Campusz – R épület",
+        "en": "UMFST – N. Iorga Campus – Building R"
+      },
+      "short": {
+        "ro": "Iorga Corp R",
+        "hu": "Iorga R épület",
+        "en": "Iorga Bldg R"
+      },
       "aliases": [
         "nicolae iorga",
         "iorga",

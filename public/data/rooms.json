@@ -1,0 +1,755 @@
+{
+  "meta": {
+    "source": "Orare oficiale UMFST 2025-2026 (H1-H4) + Registru campus",
+    "warning": "Sălile cu identity='inferred_from_prefix' au corpul dedus din prefix și necesită verificare în teren."
+  },
+  "rooms": [
+    {
+      "id": "med-a01",
+      "code": "A-01",
+      "buildingId": "umfst-main",
+      "floor": "Parter",
+      "identity": "verified",
+      "name": {
+        "ro": "Amfiteatrul Gheorghe Marinescu",
+        "hu": "Gheorghe Marinescu Előadóterem",
+        "en": "Gheorghe Marinescu Amphitheater"
+      },
+      "aliases": [
+        "Amfiteatrul Mare",
+        "Marinescu",
+        "A01"
+      ]
+    },
+    {
+      "id": "med-a102",
+      "code": "A-102",
+      "buildingId": "umfst-main",
+      "floor": "Etaj 1",
+      "identity": "verified",
+      "name": {
+        "ro": "Amfiteatrul George Emil Palade",
+        "hu": "George Emil Palade Előadóterem",
+        "en": "George Emil Palade Amphitheater"
+      },
+      "aliases": [
+        "Palade",
+        "A102"
+      ]
+    },
+    {
+      "id": "med-a05",
+      "code": "A-05",
+      "buildingId": "umfst-main",
+      "floor": "Parter",
+      "identity": "verified",
+      "name": {
+        "ro": "Secretariat Facultatea de Medicină",
+        "hu": "Orvostudományi Kar Titkárság",
+        "en": "Faculty of Medicine Secretariat"
+      },
+      "aliases": [
+        "Secretariat Medicina",
+        "A05"
+      ]
+    },
+    {
+      "id": "med-b1",
+      "code": "A-B1",
+      "buildingId": "umfst-main",
+      "floor": "Etaj 1",
+      "identity": "verified",
+      "name": {
+        "ro": "Biblioteca Centrală UMFST",
+        "hu": "Központi Könyvtár",
+        "en": "UMFST Central Library"
+      },
+      "aliases": [
+        "Biblioteca",
+        "B1"
+      ]
+    },
+    {
+      "id": "med-l01",
+      "code": "L-01",
+      "buildingId": "umfst-labs",
+      "floor": "Parter",
+      "identity": "verified",
+      "name": {
+        "ro": "Amfiteatrul L1 (Clădirea L Medicină)",
+        "hu": "L1 Előadóterem",
+        "en": "L1 Amphitheater (Medical)"
+      },
+      "aliases": [
+        "Amfiteatrul L1",
+        "L01"
+      ]
+    },
+    {
+      "id": "med-l104",
+      "code": "L-104",
+      "buildingId": "umfst-labs",
+      "floor": "Etaj 1",
+      "identity": "verified",
+      "name": {
+        "ro": "Laborator Anatomie și Embriologie",
+        "hu": "Anatómiai Laboratórium",
+        "en": "Anatomy & Embryology Lab"
+      },
+      "aliases": [
+        "Anatomie",
+        "L104"
+      ]
+    },
+    {
+      "id": "ing-a006",
+      "code": "A006",
+      "buildingId": "umfst-iorga",
+      "floor": "Subsol / Parter (neconfirmat)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A006 (Corp A – Iorga)",
+        "hu": "A006 terem (A épület)",
+        "en": "Room A006 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A006",
+        "Sala A006",
+        "Corp A A006"
+      ]
+    },
+    {
+      "id": "ing-a008",
+      "code": "A008",
+      "buildingId": "umfst-iorga",
+      "floor": "Subsol / Parter (neconfirmat)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A008 (Corp A – Iorga)",
+        "hu": "A008 terem (A épület)",
+        "en": "Room A008 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A008",
+        "Sala A008",
+        "Corp A A008"
+      ]
+    },
+    {
+      "id": "ing-a012",
+      "code": "A012",
+      "buildingId": "umfst-iorga",
+      "floor": "Subsol / Parter (neconfirmat)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A012 (Corp A – Iorga)",
+        "hu": "A012 terem (A épület)",
+        "en": "Room A012 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A012",
+        "Sala A012",
+        "Corp A A012"
+      ]
+    },
+    {
+      "id": "ing-a013",
+      "code": "A013",
+      "buildingId": "umfst-iorga",
+      "floor": "Subsol / Parter (neconfirmat)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A013 (Corp A – Iorga)",
+        "hu": "A013 terem (A épület)",
+        "en": "Room A013 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A013",
+        "Sala A013",
+        "Corp A A013"
+      ]
+    },
+    {
+      "id": "ing-a103",
+      "code": "A103",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A103 (Corp A – Iorga)",
+        "hu": "A103 terem (A épület)",
+        "en": "Room A103 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A103",
+        "Sala A103",
+        "Corp A A103"
+      ]
+    },
+    {
+      "id": "ing-a104",
+      "code": "A104",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A104 (Corp A – Iorga)",
+        "hu": "A104 terem (A épület)",
+        "en": "Room A104 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A104",
+        "Sala A104",
+        "Corp A A104"
+      ]
+    },
+    {
+      "id": "ing-a108",
+      "code": "A108",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A108 (Corp A – Iorga)",
+        "hu": "A108 terem (A épület)",
+        "en": "Room A108 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A108",
+        "Sala A108",
+        "Corp A A108"
+      ]
+    },
+    {
+      "id": "ing-a109",
+      "code": "A109",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A109 (Corp A – Iorga)",
+        "hu": "A109 terem (A épület)",
+        "en": "Room A109 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A109",
+        "Sala A109",
+        "Corp A A109"
+      ]
+    },
+    {
+      "id": "ing-a112",
+      "code": "A112",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A112 (Corp A – Iorga)",
+        "hu": "A112 terem (A épület)",
+        "en": "Room A112 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A112",
+        "Sala A112",
+        "Corp A A112"
+      ]
+    },
+    {
+      "id": "ing-a113",
+      "code": "A113",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A113 (Corp A – Iorga)",
+        "hu": "A113 terem (A épület)",
+        "en": "Room A113 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A113",
+        "Sala A113",
+        "Corp A A113"
+      ]
+    },
+    {
+      "id": "ing-a204",
+      "code": "A204",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A204 (Corp A – Iorga)",
+        "hu": "A204 terem (A épület)",
+        "en": "Room A204 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A204",
+        "Sala A204",
+        "Corp A A204"
+      ]
+    },
+    {
+      "id": "ing-a207",
+      "code": "A207",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A207 (Corp A – Iorga)",
+        "hu": "A207 terem (A épület)",
+        "en": "Room A207 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A207",
+        "Sala A207",
+        "Corp A A207"
+      ]
+    },
+    {
+      "id": "ing-a208",
+      "code": "A208",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A208 (Corp A – Iorga)",
+        "hu": "A208 terem (A épület)",
+        "en": "Room A208 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A208",
+        "Sala A208",
+        "Corp A A208"
+      ]
+    },
+    {
+      "id": "ing-a210",
+      "code": "A210",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A210 (Corp A – Iorga)",
+        "hu": "A210 terem (A épület)",
+        "en": "Room A210 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A210",
+        "Sala A210",
+        "Corp A A210"
+      ]
+    },
+    {
+      "id": "ing-a211",
+      "code": "A211",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A211 (Corp A – Iorga)",
+        "hu": "A211 terem (A épület)",
+        "en": "Room A211 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A211",
+        "Sala A211",
+        "Corp A A211"
+      ]
+    },
+    {
+      "id": "ing-a214",
+      "code": "A214",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A214 (Corp A – Iorga)",
+        "hu": "A214 terem (A épület)",
+        "en": "Room A214 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A214",
+        "Sala A214",
+        "Corp A A214"
+      ]
+    },
+    {
+      "id": "ing-a306",
+      "code": "A306",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A306 (Corp A – Iorga)",
+        "hu": "A306 terem (A épület)",
+        "en": "Room A306 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A306",
+        "Sala A306",
+        "Corp A A306"
+      ]
+    },
+    {
+      "id": "ing-a307",
+      "code": "A307",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A307 (Corp A – Iorga)",
+        "hu": "A307 terem (A épület)",
+        "en": "Room A307 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A307",
+        "Sala A307",
+        "Corp A A307"
+      ]
+    },
+    {
+      "id": "ing-a308",
+      "code": "A308",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A308 (Corp A – Iorga)",
+        "hu": "A308 terem (A épület)",
+        "en": "Room A308 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A308",
+        "Sala A308",
+        "Corp A A308"
+      ]
+    },
+    {
+      "id": "ing-a309",
+      "code": "A309",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A309 (Corp A – Iorga)",
+        "hu": "A309 terem (A épület)",
+        "en": "Room A309 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A309",
+        "Sala A309",
+        "Corp A A309"
+      ]
+    },
+    {
+      "id": "ing-a310",
+      "code": "A310",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A310 (Corp A – Iorga)",
+        "hu": "A310 terem (A épület)",
+        "en": "Room A310 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A310",
+        "Sala A310",
+        "Corp A A310"
+      ]
+    },
+    {
+      "id": "ing-a316",
+      "code": "A316",
+      "buildingId": "umfst-iorga",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Sala A316 (Corp A – Iorga)",
+        "hu": "A316 terem (A épület)",
+        "en": "Room A316 (Building A – Iorga)"
+      },
+      "aliases": [
+        "A316",
+        "Sala A316",
+        "Corp A A316"
+      ]
+    },
+    {
+      "id": "ing-l11",
+      "code": "L11",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L11 (Corp L – Iorga)",
+        "hu": "L11 labor / terem (L épület)",
+        "en": "Lab / Room L11 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L11",
+        "Lab L11",
+        "Sala L11",
+        "Corp L L11"
+      ]
+    },
+    {
+      "id": "ing-l12",
+      "code": "L12",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L12 (Corp L – Iorga)",
+        "hu": "L12 labor / terem (L épület)",
+        "en": "Lab / Room L12 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L12",
+        "Lab L12",
+        "Sala L12",
+        "Corp L L12"
+      ]
+    },
+    {
+      "id": "ing-l14",
+      "code": "L14",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L14 (Corp L – Iorga)",
+        "hu": "L14 labor / terem (L épület)",
+        "en": "Lab / Room L14 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L14",
+        "Lab L14",
+        "Sala L14",
+        "Corp L L14"
+      ]
+    },
+    {
+      "id": "ing-l15",
+      "code": "L15",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 1 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L15 (Corp L – Iorga)",
+        "hu": "L15 labor / terem (L épület)",
+        "en": "Lab / Room L15 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L15",
+        "Lab L15",
+        "Sala L15",
+        "Corp L L15"
+      ]
+    },
+    {
+      "id": "ing-l21",
+      "code": "L21",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L21 (Corp L – Iorga)",
+        "hu": "L21 labor / terem (L épület)",
+        "en": "Lab / Room L21 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L21",
+        "Lab L21",
+        "Sala L21",
+        "Corp L L21"
+      ]
+    },
+    {
+      "id": "ing-l24",
+      "code": "L24",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L24 (Corp L – Iorga)",
+        "hu": "L24 labor / terem (L épület)",
+        "en": "Lab / Room L24 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L24",
+        "Lab L24",
+        "Sala L24",
+        "Corp L L24"
+      ]
+    },
+    {
+      "id": "ing-l25",
+      "code": "L25",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L25 (Corp L – Iorga)",
+        "hu": "L25 labor / terem (L épület)",
+        "en": "Lab / Room L25 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L25",
+        "Lab L25",
+        "Sala L25",
+        "Corp L L25"
+      ]
+    },
+    {
+      "id": "ing-l30",
+      "code": "L30",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L30 (Corp L – Iorga)",
+        "hu": "L30 labor / terem (L épület)",
+        "en": "Lab / Room L30 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L30",
+        "Lab L30",
+        "Sala L30",
+        "Corp L L30"
+      ]
+    },
+    {
+      "id": "ing-l31",
+      "code": "L31",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L31 (Corp L – Iorga)",
+        "hu": "L31 labor / terem (L épület)",
+        "en": "Lab / Room L31 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L31",
+        "Lab L31",
+        "Sala L31",
+        "Corp L L31"
+      ]
+    },
+    {
+      "id": "ing-l32",
+      "code": "L32",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L32 (Corp L – Iorga)",
+        "hu": "L32 labor / terem (L épület)",
+        "en": "Lab / Room L32 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L32",
+        "Lab L32",
+        "Sala L32",
+        "Corp L L32"
+      ]
+    },
+    {
+      "id": "ing-l33",
+      "code": "L33",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L33 (Corp L – Iorga)",
+        "hu": "L33 labor / terem (L épület)",
+        "en": "Lab / Room L33 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L33",
+        "Lab L33",
+        "Sala L33",
+        "Corp L L33"
+      ]
+    },
+    {
+      "id": "ing-l34",
+      "code": "L34",
+      "buildingId": "iorga-l",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Laborator / Sala L34 (Corp L – Iorga)",
+        "hu": "L34 labor / terem (L épület)",
+        "en": "Lab / Room L34 (Building L – Iorga)"
+      },
+      "aliases": [
+        "L34",
+        "Lab L34",
+        "Sala L34",
+        "Corp L L34"
+      ]
+    },
+    {
+      "id": "ing-r21",
+      "code": "R21",
+      "buildingId": "iorga-r",
+      "floor": "Etaj 2 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Amfiteatru / Sala R21 (Corp R – Iorga)",
+        "hu": "R21 előadó / terem (R épület)",
+        "en": "Room R21 (Building R – Iorga)"
+      },
+      "aliases": [
+        "R21",
+        "Sala R21",
+        "Corp R R21"
+      ]
+    },
+    {
+      "id": "ing-r33",
+      "code": "R33",
+      "buildingId": "iorga-r",
+      "floor": "Etaj 3 (dedus)",
+      "identity": "inferred_from_prefix",
+      "name": {
+        "ro": "Amfiteatru / Sala R33 (Corp R – Iorga)",
+        "hu": "R33 előadó / terem (R épület)",
+        "en": "Room R33 (Building R – Iorga)"
+      },
+      "aliases": [
+        "R33",
+        "Sala R33",
+        "Corp R R33"
+      ]
+    }
+  ],
+  "sportsPoi": [
+    {
+      "id": "poi-sala-pongracz",
+      "type": "sports_poi",
+      "lat": 46.5553,
+      "lon": 24.5798,
+      "addr": "Str. Gheorghe Marinescu nr. 38 (Campus Medical), Târgu Mureș",
+      "name": {
+        "ro": "Sala de Sport „Dr. Anton Pongracz”",
+        "hu": "Dr. Anton Pongracz Sportcsarnok",
+        "en": "Dr. Anton Pongracz Sports Hall"
+      }
+    },
+    {
+      "id": "poi-sala-republicii",
+      "type": "sports_poi",
+      "lat": 46.5472,
+      "lon": 24.5638,
+      "addr": "Piața Republicii / Str. Republicii, Târgu Mureș",
+      "name": {
+        "ro": "Sala de Sport Republicii",
+        "hu": "Republicii Sportcsarnok",
+        "en": "Republicii Sports Hall"
+      }
+    }
+  ]
+}
