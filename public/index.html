@@ -25,6 +25,29 @@
       document.documentElement.dataset.theme = t;
     })();
   </script>
+  <style>
+    html[data-theme="dark"],
+    html[data-theme="dark"] select {
+      color-scheme: dark !important;
+    }
+
+    html[data-theme="light"],
+    html[data-theme="light"] select {
+      color-scheme: light !important;
+    }
+
+    html[data-theme="dark"] select option,
+    html[data-theme="dark"] select optgroup {
+      background-color: #131c31 !important;
+      color: #f8fafc !important;
+    }
+
+    html[data-theme="light"] select option,
+    html[data-theme="light"] select optgroup {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+    }
+  </style>
 </head>
 
 <body>
